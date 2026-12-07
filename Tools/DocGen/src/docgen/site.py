@@ -356,7 +356,6 @@ def cover_page(doc: Optional[Document], root: str = "./") -> str:
         '<div class="print-cover-sponsors">',
         '<div class="print-cover-sponsors-label">Supported by</div>',
         '<div class="print-cover-sponsor-logos">',
-        '<img src="https://cdn.trustedparts.com/company/dd042a20-7bd6-4e96-92c0-203775acde0d-mouser-logo.svg" alt="Mouser Electronics">',
         '<img src="https://upload.wikimedia.org/wikipedia/commons/1/10/Mitsubishi_Electric_logo.svg" alt="Mitsubishi Electric">',
         '<img src="https://sendcutsend.com/wp-content/uploads/2022/11/scs-logo-text-1-1.svg" alt="SendCutSend">',
         '</div>',
