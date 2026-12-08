@@ -20,6 +20,8 @@ normative_refs:
 
 This report records a one-hour no-load run of the TECO MAX-IE3 7.5 kW induction motor powered by the C2 chassis inverter at 120 VDC. The objective is to validate gate-driver switching, confirm stable V/Hz operation, and capture a thermal baseline for the power stage and motor under light load.
 
+The TECO MAX-IE3 induction motor used in this report was provided by [John's Electric Motor Service](https://johnselectricmotorservice.com/).
+
 ## Test setup
 
 - **Motor:** TECO Westinghouse MAX-IE3 3-phase induction motor, 10 HP / 7.5 kW, 208 V, 60 Hz

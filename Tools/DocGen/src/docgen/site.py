@@ -358,6 +358,7 @@ def cover_page(doc: Optional[Document], root: str = "./") -> str:
         '<div class="print-cover-sponsor-logos">',
         '<img src="https://upload.wikimedia.org/wikipedia/commons/1/10/Mitsubishi_Electric_logo.svg" alt="Mitsubishi Electric">',
         '<img src="https://sendcutsend.com/wp-content/uploads/2022/11/scs-logo-text-1-1.svg" alt="SendCutSend">',
+        f'<img src="{root}brand/johns-electric-motor-service.png" alt="John&apos;s Electric Motor Service">',
         '</div>',
         '</div>',
         '</footer>',

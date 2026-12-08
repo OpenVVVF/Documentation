@@ -21,6 +21,8 @@ normative_refs:
 
 This report records a 20-minute reversal endurance run of the TECO MAX-IE3 induction motor on the C2 power stage at 180 VDC. The motor was commanded to alternate between +60 Hz and −60 Hz every ~45 s to exercise direction-change sequencing, DC-link regulation, and current control under repeated inrush conditions.
 
+The TECO MAX-IE3 induction motor used in this report was provided by [John's Electric Motor Service](https://johnselectricmotorservice.com/).
+
 ## Test setup
 
 - **Motor:** TECO Westinghouse MAX-IE3 3-phase induction motor, 10 HP / 7.5 kW, 208 V, 60 Hz

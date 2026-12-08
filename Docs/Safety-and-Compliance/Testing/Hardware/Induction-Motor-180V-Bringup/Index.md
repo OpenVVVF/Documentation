@@ -21,6 +21,8 @@ normative_refs:
 
 This report records the first time the C2 power stage was operated with 200 V DC-link capacitors at elevated bus voltage. The TECO MAX-IE3 induction motor was used as a load while the DC bus was stepped from ~140 V up to ~180 V to validate capacitor hold-off, gate-drive operation, and current regulation at the higher rail.
 
+The TECO MAX-IE3 induction motor used in this report was provided by [John's Electric Motor Service](https://johnselectricmotorservice.com/).
+
 ## Test setup
 
 - **Motor:** TECO Westinghouse MAX-IE3 3-phase induction motor, 10 HP / 7.5 kW, 208 V, 60 Hz

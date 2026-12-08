@@ -1085,6 +1085,10 @@ body.mobile-nav-open .mobile-nav-backdrop {
   transition: filter 0.15s, opacity 0.15s;
 }
 
+.footer-sponsor-logos img.sponsor-logo-jems {
+  height: 44px;
+}
+
 .footer-sponsor-logos img:hover {
   filter: none;
   opacity: 1;

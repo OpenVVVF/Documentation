@@ -63,4 +63,6 @@ A special thank you to our sponsors for helping make this project possible:
   <a href="https://www.mitsubishielectric.com/semiconductors/powerdevices/"><img src="https://upload.wikimedia.org/wikipedia/commons/1/10/Mitsubishi_Electric_logo.svg" height="36" alt="Mitsubishi Electric"></a>
   &nbsp;&nbsp;
   <a href="https://sendcutsend.com/"><img src="https://sendcutsend.com/wp-content/uploads/2022/11/scs-logo-text-1-1.svg" height="36" alt="SendCutSend"></a>
+  &nbsp;&nbsp;
+  <a href="https://johnselectricmotorservice.com/"><img src="Tools/DocGen/src/docgen/templates/brand/johns-electric-motor-service.png" height="48" alt="John's Electric Motor Service"></a>
 </p>
