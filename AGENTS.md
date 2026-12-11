@@ -22,6 +22,7 @@ This is the OpenVVVF documentation and hardware-data hub. It does **not** contai
 4. **KiCad DNP grouping quirk**: KiCad's BOM `--group-by` marks an entire grouped row as DNP if **any** symbol in the group is DNP, so kicad-cli BOM exports must group by `Value,DNP` (not `Value` alone) or BOMManager's parser drops populated rows too. After touching the BOM export, regenerate `Data/Releases/` with `hwrelease update --force`.
 5. **iBOM version quirk**: InteractiveHtmlBom's `version.py` runs `git describe` in its own site-packages directory; with the plugin's venv inside the tagged hardware repo, that leaks a hardware release tag (e.g. `C2-DCDC-A-10-g342f-*`) into `pcbdata.ibom_version`, and the iBOM page crashes on its `/^v\d+\.\d+/` regex (blank page, empty component list). HWRelease therefore runs the generator with `GIT_CEILING_DIRECTORIES` set to the venv root (see `export_ibom` in `Tools/HWRelease/hwrelease/kicad.py`).
 6. Run `pytest` before committing changes to tools.
+7. **ERP** (`Tools/ERP`) is the manufacturing operations and public build portal. Git remains authoritative for engineering data; ERP release imports are immutable snapshots. Local development defaults to SQLite, while production uses PostgreSQL through `ERP_DATABASE_URL`. Never commit the local database, credentials, or private builder evidence.
 
 ## Data conventions
 

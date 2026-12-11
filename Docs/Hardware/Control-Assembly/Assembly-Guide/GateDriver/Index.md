@@ -5,8 +5,9 @@ title: Gate Driver Assembly
 product_line: openvvvf
 applies_to:
   - openvvvf-control-module
-version: "0.1"
-date: "2026-08-17"
+pcb_part_number: HW-C2-PCB-GD-A
+version: "0.2"
+date: "2026-12-08"
 description: Populate and solder the gate driver board for the OpenVVVF control module.
 nav_order: 133
 normative_refs:
@@ -48,8 +49,6 @@ This guide covers populating and soldering the gate driver board (`HW-C2-PCB-GD-
 ## Step 1 - Open the board in the PCB Tool
 
 Before placing any parts, open the board in the PCB Tool. Keep the interactive assembly view visible throughout the build; it is the primary reference for part values, placements, and orientations. Use **Fullscreen** for a larger view or **Open Interactive Assembly** to launch it in a new tab.
-
-<a class="tool-button" href="../../../../Tools/PCB-Tool/pcb-tool.html#HW-C2-PCB-GD-A">Open HW-C2-PCB-GD-A in the PCB Tool</a>
 
 ![PCB Tool showing the gate driver board renders and interactive assembly view](../../../../Tools/PCB-Tool/pcb-tool-board-view.jpg)
 

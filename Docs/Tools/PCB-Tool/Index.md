@@ -6,8 +6,8 @@ product_line: openvvvf
 applies_to:
   - openvvvf-control-module
   - chassis-size-2
-version: "0.2"
-date: "2026-08-17"
+version: "0.3"
+date: "2026-12-08"
 description: "Browse released PCBs by part number: renders, interactive assembly, schematics, and fabrication files."
 nav_order: 602
 normative_refs:
@@ -27,6 +27,8 @@ The PCB Tool lists every released board revision by part number (e.g. `HW-C2-PCB
 3. Browse the board renders and the embedded interactive assembly view; use **Fullscreen** for a larger view, or **Open Interactive Assembly** to launch it in a new tab.
 
 Direct links work too: append `#<part-number>` to the URL, e.g. `pcb-tool.html#HW-C2-PCB-CTRL-A`.
+
+Board-assembly chapters embed the tool directly with the correct board preselected. Authors enable this by setting `pcb_part_number: HW-...` in the chapter frontmatter. The embedded tool is hidden in generated PDFs and replaced by its direct link.
 
 ## Available per board
 

@@ -95,6 +95,7 @@ Every `Index.md` must begin with YAML frontmatter. Required and optional fields:
 | `profile_for` | no | On an Application Profile document: the profile key from `Config/Products.yaml` `application_profiles`, e.g. `motorcycle`. |
 | `standard` | no | On an Application Profile document: the standard applied by the analysis, e.g. `ISO 26262:2018`. |
 | `temp` | no | Operating-temperature range the analysis covers, e.g. `−40 °C to +85 °C`. |
+| `pcb_part_number` | no | Released PCB part number for a board-assembly chapter. DocGen embeds the PCB Tool with this board preselected near the start of the guide. |
 | `mcus` | no | Microcontroller(s) covered by the analysis, e.g. `STM32H723ZG + STM32G474RCTx`. |
 
 Document maturity is conveyed by `version` plus the `placeholder` flag. There is deliberately no `status` or `reviewed` field; bump `version` when a document changes materially.

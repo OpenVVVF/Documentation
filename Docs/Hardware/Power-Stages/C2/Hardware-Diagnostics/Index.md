@@ -5,7 +5,7 @@ title: Gen7 C2 Hardware Diagnostic Firmware
 product_line: openvvvf
 applies_to:
   - chassis-size-2
-version: "1.1"
+version: "1.3"
 date: "2026-12-10"
 description: Flash and use the Gen7 C2 diagnostic image to bring up gate drivers, DESAT, sensors, and power-stage hardware.
 nav_order: 239
@@ -137,6 +137,7 @@ The CAN test requires the matching diagnostic-capable coprocessor image. Flash t
 | `CORE.COPROCESSOR_LINK` | Fresh coprocessor safety frames are arriving | Coprocessor is fault-free |
 | `CORE.MCU_SUPPLY` | VOSRDY is set and PVD/AVD are inactive | External rail voltages are correct |
 | `CURREF.U/V/DCLINK` | Each current-sensor reference is within 1.4-1.9 V | Signal scaling or offset accuracy |
+| `IGBT_TEMP.1/2/3` | Each analog IGBT temperature channel is enabled, not open/short, and yields a plausible temperature | Temperature accuracy or connector mapping |
 | `MAX22530.SPI_PRODUCT_ID` | Product ID decodes to MAX22530 | Analog measurements are accurate |
 | `MAX22530.BURST_READ` | Four-channel SPI burst completes | Conversion interrupts are working |
 | `MAX22530.CONVERSION_STREAM` | IRQ and DMA counters advance without new DMA errors | Divider calibration |
@@ -205,6 +206,20 @@ gaterst 1    # assert reset again
 ```
 
 Check the actual pin with a meter or scope rather than relying only on the printed state.
+
+### Coprocessor digital pin readback
+
+Send `PINS` to the coprocessor control USB port at 115200 baud. It returns an independent view of all six phase-drive pins plus READY, FAULT, power feedback, reset, boot/sync, comparator inputs, user inputs, and raw GPIO IDR registers.
+
+Phase-drive mapping:
+
+| Logical signal | Main MCU pin | Coprocessor input |
+|----------------|--------------|-------------------|
+| U high / low | PE8 / PE9, TIM1_CH1N / CH1 | PA9 / PA8 |
+| V high / low | PE10 / PE11, TIM1_CH2N / CH2 | PB13 / PB12 |
+| W high / low | PE12 / PE13, TIM1_CH3N / CH3 | PB15 / PB14 |
+
+For a static high-side hold, expect `x_H=1 x_L=0`; for a low-side hold, expect `x_H=0 x_L=1`. Both high indicates an interlock/inhibit condition and can identify a short between the phase logic lines.
 
 ## Restore gate power after a fault
 
@@ -387,6 +402,20 @@ A 20 ms command is a bounded burst, not a static output left on indefinitely. At
 - A successful command printout proves the MCU ran the sequence. It does not prove a gate waveform reached the driver output; scope the output directly.
 - Do not claim DESAT protection is validated until an open-collector test produces a real fault response and the fault path is observed.
 
+## Static phase hold for probing
+
+`c2hold` drives the phase pins directly as push-pull GPIO rather than relying on TIM1 static PWM endpoints:
+
+```text
+c2hold 0 1    # U high until c2off
+c2hold 1 1    # V high
+c2hold 2 1    # W high
+c2hold 1 0    # V low
+c2off         # all off, restore TIM1 pin functions and guarded mode
+```
+
+Only one phase logic output is asserted; all others are driven inactive. This command is useful with coprocessor `PINS` and MAX22530 phase-voltage readout. It refuses override mode 2 and does not disable the normal FAULT/BKIN path.
+
 ## Individual switch and conduction-pair tests
 
 For an installed power-stage test, restore guarded mode first:
@@ -427,6 +456,7 @@ If MAX22530 product ID or raw telemetry is invalid, do not use bus/phase voltage
 | `c2max 1` | Reinitialize MAX22530, then print its state |
 | `c2freq [hz]` | Read or set diagnostic PWM frequency, 100-16000 Hz |
 | `c2fire <phase> <side> <on_pct> [ms]` | Pulse one selected switch |
+| `c2hold <phase> <side>` | Hold one switch statically on through direct GPIO until `c2off`; guarded modes only |
 | `c2scan [on_pct] [ms]` | Pulse all six switches individually |
 | `c2pair <high> <low> <on_pct> [ms]` | Pulse a directed high-side/low-side pair on different phases |
 | `c2pairscan [on_pct] [ms]` | Test all six directed phase pairs |
@@ -467,6 +497,44 @@ These observations are retained because they distinguish several faults that ini
 - The actual failure was soldering: SCK and INT were not properly connected.
 - After rework, `PROD_ID=0x0001`, IRQ/DMA counters were active, and there were no DMA or CRC errors.
 
+### Example issue: V phase did not switch because its logic inputs were shorted
+
+Observed symptoms:
+
+- U-high and W-high produced the expected phase voltage, but V-high did not.
+- The MAX22530 mapping initially looked suspect because the V channel stayed at zero.
+- Coprocessor `PINS` showed `V_H=1 V_L=1` whenever V was selected.
+
+How it was isolated:
+
+1. U-high and W-high produced correct high/low input combinations, ruling out a common TIM1 configuration error.
+2. Direct push-pull GPIO holds bypassed TIM1 and `phase_swap` entirely.
+3. Driving either V input low while the other was high still left both reading high, identifying a control-board short rather than a software mapping problem.
+4. Reworking the PE10/PE11 short cleared the fault.
+
+Confirmed result after repair:
+
+- V-high: `V_H=1 V_L=0`, MAX V channel rises to bus voltage while U/W stay near zero.
+- V-low: `V_H=0 V_L=1`, MAX V channel returns near zero.
+- Repeated U/V/W high-side holds confirmed U-to-U, V-to-V, and W-to-W voltage sensing.
+
+### Example issue: bus voltage read low because the divider bottom resistor was wrong
+
+Observed symptoms:
+
+- A roughly 60 V bus read approximately 42.67 V.
+- MAX22530 communications, conversion interrupts, and channel mapping were already proven good.
+
+How it was isolated:
+
+1. The intended divider is 1 MΩ on top (four 250 kΩ resistors) and 1 kΩ on the bottom, giving a 1001:1 ratio.
+2. The measured low reading implied an effective bottom resistance near 711 Ω.
+3. Inspection found approximately 700 Ω fitted instead of 1 kΩ. The separate 2 kΩ parallel position is DNP.
+
+Confirmed result after fitting the correct bottom resistor:
+
+- Bus telemetry read approximately 62 V on the same test setup, consistent with the expected 60 V-class source and 1001:1 firmware scaling.
+
 ### DESAT remains unverified on that unit
 
 Before the supply repairs, every channel failed to assert FAULT with open collector-emitter connections. After READY was repaired, the available W open-circuit checks still printed `fault=N`. This is not a passing DESAT result. Scope the gate output, DESAT pin, and local FAULT pin during a pulse before relying on DESAT protection.
@@ -496,8 +564,8 @@ For the scalar induction example, the console sequence after healthy hardware ch
 
 ```text
 swfreq 1000
-var set TargetHz 1
 control start
+var set TargetHz 1
 ```
 
-Use `control stop` to stop. A 1 Hz target is a low-speed electrical output request, not a guarantee of useful loaded-motor torque. Increase frequency and modulation only through controlled testing with valid sensors.
+`control start` resets generated graph variables, so set `TargetHz` **after** starting. Use `control stop` to stop. A 1 Hz target is a low-speed electrical output request, not a guarantee of useful loaded-motor torque. Increase frequency and modulation only through controlled testing with valid sensors.

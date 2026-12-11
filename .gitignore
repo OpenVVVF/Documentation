@@ -31,6 +31,8 @@ Config.yaml
 Inventory.json
 *.local
 .env
+Tools/ERP/db.sqlite3
+Tools/ERP/staticfiles/
 
 # Build outputs
 build/

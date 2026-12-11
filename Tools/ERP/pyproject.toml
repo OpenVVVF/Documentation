@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openvvvf-erp"
+version = "0.1.0"
+description = "OpenVVVF manufacturing operations and public build portal"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "Django>=5.2,<5.3",
+    "beautifulsoup4>=4.12.0",
+    "markdown>=3.5",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+postgres = [
+    "psycopg[binary]>=3.2,<4",
+]
+dev = [
+    "pytest>=7.0",
+    "pytest-django>=4.9,<5",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["config*", "core*", "catalog*"]
+
+[tool.black]
+line-length = 100
+target-version = ['py310']
+
+[tool.ruff]
+line-length = 100
+select = ["E", "F", "W", "I", "N", "UP", "B", "C4", "SIM"]
+ignore = ["E501"]

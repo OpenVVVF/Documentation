@@ -18,7 +18,8 @@ Hardware designs remain in [`../InverterGen5`](../InverterGen5). Firmware and ho
 ├── Tools/         # Documentation and fabrication tooling
 │   ├── BOMManager/    # Generalized BOM / fabrication package manager
 │   ├── DocGen/        # Document validation and static site generator
-│   └── HWRelease/     # Hardware release exporter (InverterGen5 tags -> Data/Releases)
+│   ├── HWRelease/     # Hardware release exporter (InverterGen5 tags -> Data/Releases)
+│   └── ERP/           # Manufacturing operations and public build portal
 ├── Config/        # Repo-level configuration (product registry)
 ├── README.md
 └── pyproject.toml
@@ -40,6 +41,9 @@ python -m docgen validate
 # Build the static site
 python -m docgen site --output-dir site
 ```
+
+For the local ERP and public build portal, see `Tools/ERP/README.md`. The quick path is
+`make erp-import` followed by `make erp-serve`, then open `http://127.0.0.1:8010/`.
 
 ## Documentation map
 

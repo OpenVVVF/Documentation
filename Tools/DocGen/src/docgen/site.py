@@ -3,6 +3,7 @@
 import os
 import re
 import shutil
+from html import escape
 from pathlib import Path
 from typing import Any, Dict, List, Optional
 
@@ -141,6 +142,40 @@ def md_to_html(text: str) -> str:
     html = _apply_callout_classes(html)
     html = _wrap_figures(html)
     return html
+
+
+def pcb_tool_embed(doc: Document, root: str) -> str:
+    part_number = doc.frontmatter.get("pcb_part_number")
+    if not part_number:
+        return ""
+    part_number = str(part_number)
+    url = f"{root}Tools/PCB-Tool/pcb-tool.html#{part_number}"
+    label = f"Interactive assembly for {part_number}"
+    return (
+        '<section class="pcb-tool-embed">'
+        '<div class="pcb-tool-embed-header">'
+        "<div><h2>Interactive PCB assembly</h2>"
+        "<p>Check values, placement, polarity, and mounting side against the released board data. "
+        "Mark placements complete as you solder them.</p></div>"
+        f'<a class="tool-button" href="{escape(url, quote=True)}" target="_blank" rel="noopener">'
+        "Open full tool</a></div>"
+        f'<iframe src="{escape(url, quote=True)}" title="{escape(label, quote=True)}" '
+        'loading="lazy" allowfullscreen></iframe>'
+        f'<p class="pcb-tool-print-link"><a href="{escape(url, quote=True)}">'
+        f'Open {escape(part_number)} in the PCB Tool</a></p>'
+        "</section>"
+    )
+
+
+def add_pcb_tool_embed(body_html: str, doc: Optional[Document], root: str) -> str:
+    if doc is None:
+        return body_html
+    embed = pcb_tool_embed(doc, root)
+    if not embed:
+        return body_html
+    first_section = re.search(r"<h2\b", body_html)
+    insertion_point = first_section.start() if first_section else len(body_html)
+    return body_html[:insertion_point] + embed + body_html[insertion_point:]
 
 
 _FIGURE_RE = re.compile(r'<p><img alt="([^"]*)" src="([^"]+)"\s*/></p>')
@@ -725,7 +760,8 @@ def render_page(
         crumbs = '<a href="{root}index.html">Index</a>'.format(root=root)
 
     banner = _placeholder_banner(doc)
-    body = banner + body_html if banner else body_html
+    body = add_pcb_tool_embed(body_html, doc, root)
+    body = banner + body if banner else body
 
     content_class = ""
     if doc and "Assembly-Guide" in doc.path.parts:

@@ -30,6 +30,7 @@ OPTIONAL_FIELDS = {
     "standard",
     "menu_only",
     "test_id",
+    "pcb_part_number",
 }
 
 ALLOWED_DOCTYPES = {

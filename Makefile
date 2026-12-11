@@ -1,4 +1,4 @@
-.PHONY: help install test test-bom test-docgen test-hwrelease hw-update hw-list hw-viewer validate site pdfs manuals serve clean check-clean
+.PHONY: help install test test-bom test-docgen test-hwrelease test-erp hw-update hw-list hw-viewer validate site pdfs manuals serve erp-setup erp-import erp-serve clean check-clean
 
 VENV := .venv
 PYTHON := $(VENV)/bin/python
@@ -21,6 +21,8 @@ help:
 	@echo "  pdfs         build the site and generate per-document PDFs into site/pdfs"
 	@echo "  manuals      generate umbrella manual PDFs (e.g. full C2 assembly guide)"
 	@echo "  serve        serve the built site locally on port 8000"
+	@echo "  erp-import   migrate the local ERP and import C2-C"
+	@echo "  erp-serve    serve the local ERP on port 8010"
 	@echo "  clean        remove build artifacts and venv"
 	@echo "  check-clean  fail if *.egg-info files are tracked in git"
 	@echo "  ci_cd        full pre-CI gate (validate + tests + viewer regen + clean checks)"
@@ -30,8 +32,9 @@ install:
 	$(PIP) install -e Tools/BOMManager -q
 	$(PIP) install -e Tools/DocGen -q
 	$(PIP) install -e Tools/HWRelease -q
+	$(PIP) install -e 'Tools/ERP[dev]' -q
 
-test: test-bom test-docgen test-hwrelease
+test: test-bom test-docgen test-hwrelease test-erp
 
 test-bom:
 	$(PYTHON) -m pytest Tools/BOMManager/tests -q
@@ -41,6 +44,9 @@ test-docgen:
 
 test-hwrelease:
 	$(PYTHON) -m pytest Tools/HWRelease/tests -q
+
+test-erp:
+	cd Tools/ERP && ../../$(PYTHON) -m pytest -q
 
 hw-update:
 	$(PYTHON) -m hwrelease.cli update
@@ -64,7 +70,16 @@ manuals: site
 	$(PYTHON) -m docgen pdf --manual OV-C2-AG-INDEX --output-dir site/pdfs
 
 serve:
-	cd site && $(PYTHON) -m http.server 8000
+	cd site && ../$(PYTHON) -m http.server 8000
+
+erp-setup:
+	$(PYTHON) Tools/ERP/manage.py migrate
+
+erp-import: erp-setup
+	$(PYTHON) Tools/ERP/manage.py import_release CHASSIS-C2-C
+
+erp-serve: erp-setup
+	$(PYTHON) Tools/ERP/manage.py runserver 127.0.0.1:8010
 
 clean:
 	rm -rf $(VENV) build dist site .pytest_cache

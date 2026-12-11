@@ -677,6 +677,53 @@ body.mobile-nav-open .mobile-nav-backdrop {
   margin-bottom: 1rem;
 }
 
+.pcb-tool-embed {
+  margin: 2rem 0;
+  overflow: hidden;
+  border: 1px solid var(--border-light);
+  border-radius: 8px;
+  background: var(--surface);
+}
+
+.pcb-tool-embed-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+}
+
+.pcb-tool-embed-header h2 {
+  margin: 0 0 .35rem;
+  padding: 0;
+  border: 0;
+  font-size: 1.25rem;
+}
+
+.pcb-tool-embed-header p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: .9rem;
+}
+
+.pcb-tool-embed-header .tool-button {
+  flex-shrink: 0;
+}
+
+.pcb-tool-embed iframe {
+  display: block;
+  width: 100%;
+  height: min(75vh, 900px);
+  min-height: 560px;
+  border: 0;
+  border-top: 1px solid var(--border-light);
+  background: #fff;
+}
+
+.pcb-tool-print-link {
+  display: none;
+}
+
 .content table {
   width: 100%;
   border-collapse: collapse;
@@ -1210,6 +1257,15 @@ body.mobile-nav-open .mobile-nav-backdrop {
 }
 
 @media (max-width: 900px) {
+  .pcb-tool-embed-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .pcb-tool-embed iframe {
+    min-height: 480px;
+  }
+
   html.mobile-nav-open,
   html.mobile-nav-open body {
     overflow: hidden;
