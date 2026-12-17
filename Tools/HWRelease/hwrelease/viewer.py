@@ -847,8 +847,10 @@ function extraCompatibilityLabel(extra) {{
 
 function renderOptionalExtras() {{
   const container = document.getElementById("optional-extras");
-  const extras = OPTIONAL_EXTRAS.filter(extra => extra.chassis === state.chassis);
   const selectedOptions = currentBuildOptions() || {{}};
+  const extras = OPTIONAL_EXTRAS.filter(extra =>
+    extra.chassis === state.chassis && extraCompatible(extra, selectedOptions) &&
+    (extra.available === true || (extra.status || "").toLowerCase() === "released"));
   state.addons = state.addons.filter(code => extras.some(extra =>
     extra.code === code && extraCompatible(extra, selectedOptions) &&
     (!extra.build_suffix || state.variant.endsWith("-" + extra.build_suffix)) &&

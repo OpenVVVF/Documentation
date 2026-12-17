@@ -628,6 +628,14 @@ def test_bom_tool_optional_extras():
     assert "In development" in html
 
 
+def test_bom_tool_optional_extras_filters_by_package():
+    from hwrelease import viewer
+
+    html = viewer.render_bom_tool_html({})
+    assert "extra.chassis === state.chassis && extraCompatible(extra, selectedOptions)" in html
+    assert '(extra.available === true || (extra.status || "").toLowerCase() === "released")' in html
+
+
 def test_build_viewer(hw_repo, docs_root, fake_kicad):
     from hwrelease import viewer
 
