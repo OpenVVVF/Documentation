@@ -1,0 +1,5 @@
+Quantity,Internal P/N,Description,Customer Part No.,Manufacturer Part No.,Vendor,Vendor P/N
+1,HW-C2-PCB-BIPCS-A,BipolarCurrentSensorAddOn,,BipolarCurrentSensorAddOn,pcb,BipolarCurrentSensorAddOn
+1,HW-C2-PCB-CTRL-A,ControlBoard,,ControlBoard,pcb,ControlBoard
+1,HW-C2-PCB-GD-A,GateDriver,,GateDriver,pcb,GateDriver
+1,HW-C2-PCB-IOA-A,IOBoard-Automotive,,IOBoard-Automotive,pcb,IOBoard-Automotive

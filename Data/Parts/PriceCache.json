@@ -217,7 +217,7 @@
     "stock": "",
     "source": "sendcutsend_folder",
     "url": "",
-    "last_updated": "2026-12-17T20:57:54.742984Z"
+    "last_updated": "2026-12-17T21:24:48.638097Z"
   },
   "sendcutsend:hw-c2-pbb-a": {
     "vendor": "sendcutsend",
@@ -227,7 +227,7 @@
     "stock": "",
     "source": "sendcutsend_folder",
     "url": "",
-    "last_updated": "2026-12-17T20:57:54.742999Z"
+    "last_updated": "2026-12-17T21:24:48.638109Z"
   },
   "sendcutsend:hw-c2-bsp-a": {
     "vendor": "sendcutsend",
@@ -237,7 +237,7 @@
     "stock": "",
     "source": "sendcutsend_folder",
     "url": "",
-    "last_updated": "2026-12-17T20:57:54.743369Z"
+    "last_updated": "2026-12-17T21:24:48.638434Z"
   },
   "sendcutsend:hw-c2-chsp-a": {
     "vendor": "sendcutsend",
@@ -1427,7 +1427,7 @@
     "stock": "",
     "source": "sendcutsend_folder",
     "url": "",
-    "last_updated": "2026-12-17T20:57:54.743379Z"
+    "last_updated": "2026-12-17T21:24:48.638442Z"
   },
   "sendcutsend:hw-c2-dclmh-30mm-printed-a": {
     "vendor": "sendcutsend",
@@ -1918,5 +1918,15 @@
     "source": "unknown",
     "url": "",
     "last_updated": "2026-12-17T20:57:53.153867Z"
+  },
+  "digikey:10116381-nd": {
+    "vendor": "digikey",
+    "part_number": "10116381-ND",
+    "unit_price": null,
+    "currency": "USD",
+    "stock": "",
+    "source": "unknown",
+    "url": "",
+    "last_updated": "2026-12-17T21:24:47.110947Z"
   }
 }
