@@ -5,9 +5,9 @@ title: IO Board Assembly
 product_line: openvvvf
 applies_to:
   - openvvvf-control-module
-version: "0.2"
-date: "2026-08-17"
-description: Populate and solder the IO board for the OpenVVVF control module.
+version: "0.3"
+date: "2026-12-16"
+description: Populate and solder the automotive or industrial IO board for the OpenVVVF control module.
 nav_order: 132
 normative_refs:
   - OV-CA-INDEX
@@ -16,9 +16,9 @@ normative_refs:
 
 # IO Board Assembly
 
-This guide covers populating and soldering the IO board for the OpenVVVF control module. It is written as general guidance for experienced assemblers; it does not describe every individual component placement.
+This guide covers populating and soldering an IO board for the OpenVVVF control module. It is written as general guidance for experienced assemblers; it does not describe every individual component placement.
 
-> **Important:** Use the PCB Tool for this board. Open the [PCB Tool](../../../../Tools/PCB-Tool/pcb-tool.html) (`OV-TOOLS-PCB-TOOL`), select the IO board part number, and use the embedded interactive assembly view. It shows the exact placement and orientation of every part and is the authoritative reference for the build. The steps below highlight key techniques and gotchas, but the tool should be followed for the full bill of materials and placement sequence.
+> **Important:** Use the PCB Tool for the selected board variant. Automotive builds use `HW-C2-PCB-IOA-A`; industrial builds use `HW-C2-PCB-IOI-A`. The interactive assembly view shows the exact placement and orientation of every part and is the authoritative reference for that variant. The steps below highlight key techniques and gotchas, but the tool should be followed for the full bill of materials and placement sequence.
 
 > **Errata:** Some parts may appear missing from the photographs in this guide. They were not available when the photos were taken; the parts list in the interactive BOM is the authoritative source.
 
@@ -31,7 +31,7 @@ This guide covers populating and soldering the IO board for the OpenVVVF control
 
 | Item | Qty | Notes |
 |------|-----|-------|
-| IO board PCB | 1 | Control module IO board |
+| Selected IO board PCB | 1 | Automotive: HW-C2-PCB-IOA-A; industrial: HW-C2-PCB-IOI-A |
 | Components per interactive BOM | as listed | See the PCB Tool for the full bill of materials |
 | Solder | as needed | Leaded or lead-free, flux-core |
 | Flux | as needed | No-clean or water-washable |
@@ -49,7 +49,10 @@ This guide covers populating and soldering the IO board for the OpenVVVF control
 
 Before placing any parts, open the board in the PCB Tool. Keep the interactive assembly view visible throughout the build; it is the primary reference for part values, placements, and orientations. Use **Fullscreen** for a larger view or **Open Interactive Assembly** to launch it in a new tab.
 
-<a class="tool-button" href="../../../../Tools/PCB-Tool/pcb-tool.html#HW-C2-PCB-IO-A">Open HW-C2-PCB-IO-A in the PCB Tool</a>
+<a class="tool-button" href="../../../../Tools/PCB-Tool/pcb-tool.html#HW-C2-PCB-IOA-A">Open automotive IO board (HW-C2-PCB-IOA-A)</a>
+<a class="tool-button" href="../../../../Tools/PCB-Tool/pcb-tool.html#HW-C2-PCB-IOI-A">Open industrial IO board (HW-C2-PCB-IOI-A)</a>
+
+The board page includes the schematic, interactive assembly, Gerber ZIP, assembly BOM, placement CPL, and combined PCBA package.
 
 ![PCB Tool showing board renders and the interactive assembly view](../../../../Tools/PCB-Tool/pcb-tool-board-view.jpg)
 

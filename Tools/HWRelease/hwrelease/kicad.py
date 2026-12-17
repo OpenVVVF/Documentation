@@ -5,6 +5,8 @@ Mirrors the export commands used by the hardware repo's BOMManager
 KiCad runs via flatpak (org.kicad.KiCad) with a plain ``kicad-cli`` fallback.
 """
 
+import csv
+import re
 import shutil
 import subprocess
 import sys
@@ -72,6 +74,106 @@ def export_gerber_zip(pcb: Path, out_zip: Path) -> bool:
     return ok and out_zip.is_file()
 
 
+def export_pos(pcb: Path, out_csv: Path) -> bool:
+    """Export pick-and-place positions as CSV in millimetres."""
+    r = kicad([
+        "pcb", "export", "pos", str(pcb), "-o", str(out_csv),
+        "--format", "csv", "--units", "mm",
+    ])
+    return r.returncode == 0 and out_csv.is_file()
+
+
+def _expand_refs(spec: str) -> List[str]:
+    refs = []
+    for token in spec.split(","):
+        token = token.strip().strip('"')
+        if not token:
+            continue
+        match = re.match(r"^([A-Za-z]+)(\d+)-([A-Za-z]*)(\d+)$", token)
+        if match:
+            prefix, start, end = match.group(1), int(match.group(2)), int(match.group(4))
+            refs.extend(f"{prefix}{number}" for number in range(start, end + 1))
+        else:
+            refs.append(token)
+    return refs
+
+
+def _ref_sort(ref: str):
+    match = re.match(r"([A-Za-z]+)(\d+)", ref)
+    return (match.group(1), int(match.group(2))) if match else (ref, 0)
+
+
+def _excluded(row: dict) -> bool:
+    flags = {"1", "true", "yes", "y", "dnp", "exclude", "excluded"}
+    return any((row.get(field) or "").strip().lower() in flags
+               for field in ("DNP", "Exclude from BOM"))
+
+
+def export_pcba(pcb: Path, bom_csv: Path, out_zip: Path,
+                assembly_csv: Path, placement_csv: Path, db=None) -> bool:
+    """Generate matched JLCPCB assembly BOM/CPL files and a combined PCBA zip."""
+    raw_pos = placement_csv.with_name(placement_csv.stem + "-kicad.csv")
+    if not export_pos(pcb, raw_pos):
+        return False
+
+    bom_parts = {}
+    with open(bom_csv, encoding="utf-8", newline="") as handle:
+        for row in csv.DictReader(handle):
+            if _excluded(row):
+                continue
+            value = (row.get("Designation") or row.get("Value") or "").strip()
+            footprint = (row.get("Footprint") or "").strip().split(":")[-1]
+            for ref in _expand_refs(row.get("Designator") or ""):
+                bom_parts[ref] = (value, footprint)
+
+    positions = {}
+    with open(raw_pos, encoding="utf-8", newline="") as handle:
+        for row in csv.DictReader(handle):
+            ref = (row.get("Ref") or row.get("Designator") or "").strip().strip('"')
+            if not ref:
+                continue
+            layer = (row.get("Side") or row.get("Layer") or "").strip().strip('"')
+            layer = {"top": "Top", "bottom": "Bottom",
+                     "front": "Top", "back": "Bottom"}.get(layer.lower(), layer)
+            positions[ref] = (
+                (row.get("PosX") or row.get("Mid X") or "").strip().strip('"'),
+                (row.get("PosY") or row.get("Mid Y") or "").strip().strip('"'),
+                layer,
+                (row.get("Rot") or row.get("Rotation") or "").strip().strip('"'),
+            )
+    raw_pos.unlink(missing_ok=True)
+
+    matched = sorted(set(bom_parts) & set(positions), key=_ref_sort)
+    if not matched:
+        return False
+
+    groups = {}
+    for ref in matched:
+        value, footprint = bom_parts[ref]
+        entry = db.lookup(footprint, value) if db is not None else None
+        lcsc = (entry or {}).get("lcsc_part", "") or ""
+        comment = (entry or {}).get("mpn", "") or value
+        groups.setdefault((comment, footprint, lcsc), []).append(ref)
+
+    assembly_csv.parent.mkdir(parents=True, exist_ok=True)
+    with open(assembly_csv, "w", encoding="utf-8", newline="") as handle:
+        writer = csv.writer(handle)
+        writer.writerow(["Comment", "Designator", "Footprint", "LCSC Part #"])
+        for (comment, footprint, lcsc), refs in sorted(groups.items(), key=lambda item: item[0][0].lower()):
+            writer.writerow([comment, ",".join(refs), footprint, lcsc])
+
+    with open(placement_csv, "w", encoding="utf-8", newline="") as handle:
+        writer = csv.writer(handle)
+        writer.writerow(["Designator", "Mid X", "Mid Y", "Layer", "Rotation"])
+        for ref in matched:
+            writer.writerow([ref, *positions[ref]])
+
+    with zipfile.ZipFile(out_zip, "w", zipfile.ZIP_DEFLATED) as archive:
+        archive.write(assembly_csv, assembly_csv.name)
+        archive.write(placement_csv, placement_csv.name)
+    return out_zip.is_file()
+
+
 def run_drc(pcb: Path, out_txt: Path) -> Optional[int]:
     """Run DRC. Returns violation count, or None on failure."""
     r = kicad(["pcb", "drc", str(pcb), "--refill-zones", "--severity-error",
@@ -107,10 +209,16 @@ def export_ibom(pcb: Path, out_html: Path, generator: Path) -> bool:
     site = generator.parent.parent
     out_html.parent.mkdir(parents=True, exist_ok=True)
     dest_dir = out_html.parent
+    # InteractiveHtmlBom/version.py resolves its version via `git describe`
+    # from the plugin dir; if the venv lives inside a git repo with tags
+    # (documentation or hardware repo), the tag (e.g. "C2-DCDC-A-10-g342f")
+    # is embedded as pcbdata.ibom_version and iBOM's own JS crashes on
+    # /^v\d+\.\d+/ mismatch, leaving the page with no parts rendered.
     cmd = [
         "flatpak", "run",
         f"--env=PYTHONPATH={site}",
         "--env=INTERACTIVE_HTML_BOM_NO_DISPLAY=1",
+        f"--env=GIT_CEILING_DIRECTORIES={site}",
         "--command=python3", "org.kicad.KiCad",
         str(generator),
         "--no-browser",

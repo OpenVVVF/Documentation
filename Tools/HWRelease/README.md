@@ -28,7 +28,8 @@ versioned, per-board artifacts under `Data/Releases/`, indexed by part number
    (the hardware repo's working tree is never touched), reads each board's
    revision from its KiCad files, and regenerates, via `kicad-cli` (KiCad
    flatpak), the schematic PDF, BOM CSV, gerber+drill zip, DRC report, STEP
-   model, and the interactive assembly HTML (iBOM). Only board revisions not
+   model, matched PCBA assembly BOM + placement CSV + combined ZIP, and the
+   interactive assembly HTML (iBOM). Only board revisions not
    yet in the manifest are generated; existing ones are kept as-is.
 
 3. Commit the new `Data/Releases/` content. The revision is now part of the

@@ -217,7 +217,7 @@
     "stock": "",
     "source": "sendcutsend_folder",
     "url": "",
-    "last_updated": "2026-09-11T04:32:52.866243Z"
+    "last_updated": "2026-12-17T00:15:18.011951Z"
   },
   "sendcutsend:hw-c2-pbb-a": {
     "vendor": "sendcutsend",
@@ -227,7 +227,7 @@
     "stock": "",
     "source": "sendcutsend_folder",
     "url": "",
-    "last_updated": "2026-09-11T04:32:52.866257Z"
+    "last_updated": "2026-12-17T00:15:18.011963Z"
   },
   "sendcutsend:hw-c2-bsp-a": {
     "vendor": "sendcutsend",
@@ -237,7 +237,7 @@
     "stock": "",
     "source": "sendcutsend_folder",
     "url": "",
-    "last_updated": "2026-09-11T04:32:52.866607Z"
+    "last_updated": "2026-12-17T00:15:18.012265Z"
   },
   "sendcutsend:hw-c2-chsp-a": {
     "vendor": "sendcutsend",
@@ -1427,7 +1427,7 @@
     "stock": "",
     "source": "sendcutsend_folder",
     "url": "",
-    "last_updated": "2026-09-11T04:32:52.866616Z"
+    "last_updated": "2026-12-17T00:15:18.012272Z"
   },
   "sendcutsend:hw-c2-dclmh-450-printed-a": {
     "vendor": "sendcutsend",
@@ -1678,5 +1678,45 @@
     "source": "sendcutsend_folder",
     "url": "",
     "last_updated": "2026-09-05T09:25:14.525723Z"
+  },
+  "sendcutsend:hw-c2-fr-dcdc-205-hldr-a": {
+    "vendor": "sendcutsend",
+    "part_number": "HW-C2-FR-DCDC-205-HLDR-A",
+    "unit_price": null,
+    "currency": "USD",
+    "stock": "",
+    "source": "sendcutsend_folder",
+    "url": "",
+    "last_updated": "2026-12-17T00:15:17.907263Z"
+  },
+  "pcb:ioboard-automotive": {
+    "vendor": "pcb",
+    "part_number": "IOBoard-Automotive",
+    "unit_price": null,
+    "currency": "USD",
+    "stock": "",
+    "source": "unknown",
+    "url": "",
+    "last_updated": "2026-12-17T00:15:17.907364Z"
+  },
+  "sendcutsend:hw-c2-fr-bsp-205-a": {
+    "vendor": "sendcutsend",
+    "part_number": "HW-C2-FR-BSP-205-A",
+    "unit_price": null,
+    "currency": "USD",
+    "stock": "",
+    "source": "sendcutsend_folder",
+    "url": "",
+    "last_updated": "2026-12-17T00:15:17.907386Z"
+  },
+  "pcb:ioboard-industrial": {
+    "vendor": "pcb",
+    "part_number": "IOBoard-Industrial",
+    "unit_price": null,
+    "currency": "USD",
+    "stock": "",
+    "source": "unknown",
+    "url": "",
+    "last_updated": "2026-12-17T00:15:17.939807Z"
   }
 }

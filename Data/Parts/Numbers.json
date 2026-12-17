@@ -469,15 +469,32 @@
     "key": "c2|pcb|pcb|gatedriver",
     "chassis": "C2"
   },
-  "c2|pcb|pcb|ioboard": {
-    "part_number": "HW-C2-PCB-IO-A",
+  "c2|pcb|pcb|ioboard-automotive": {
+    "part_number": "HW-C2-PCB-IOA-A",
     "category": "pcb",
     "category_prefix": "PCB",
-    "descriptor": "IO",
+    "descriptor": "IOA",
     "revision": "A",
-    "description": "IOBoard",
-    "key": "c2|pcb|pcb|ioboard",
+    "description": "IOBoard-Automotive",
+    "key": "c2|pcb|pcb|ioboard-automotive",
     "chassis": "C2"
+  },
+  "c2|pcb|pcb|ioboard-industrial": {
+    "part_number": "HW-C2-PCB-IOI-A",
+    "category": "pcb",
+    "category_prefix": "PCB",
+    "descriptor": "IOI",
+    "revision": "A",
+    "description": "IOBoard-Industrial",
+    "key": "c2|pcb|pcb|ioboard-industrial",
+    "chassis": "C2",
+    "history": [
+      {
+        "rev": "A",
+        "date": "2026-12-14",
+        "note": "created"
+      }
+    ]
   },
   "c2|plate|fab:hw-c2-bsp-a": {
     "part_number": "HW-C2-PLT-BSP-A",
@@ -2742,5 +2759,124 @@
     "description": "HW-C2-CHSP-A",
     "key": "c2|plate|fab:hw-c2-chsp-b",
     "chassis": "C2"
+  },
+  "c2|other|fab:hw-c2-fr-dcdc-205-hldr-a": {
+    "part_number": "HW-C2-HW-HW-C2-FR-DCDC-205-HLDR-A-A",
+    "category": "other",
+    "category_prefix": "HW",
+    "descriptor": "HW-C2-FR-DCDC-205-HLDR-A",
+    "revision": "A",
+    "description": "HW-C2-FR-DCDC-205-HLDR-A",
+    "key": "c2|other|fab:hw-c2-fr-dcdc-205-hldr-a",
+    "chassis": "C2",
+    "history": [
+      {
+        "rev": "A",
+        "date": "2026-12-17",
+        "note": "created"
+      }
+    ]
+  },
+  "c2|plate|fab:hw-c2-fr-bsp-205-a": {
+    "part_number": "HW-C2-PLT-FR-BSP-205-A",
+    "category": "plate",
+    "category_prefix": "PLT",
+    "descriptor": "FR-BSP-205",
+    "revision": "A",
+    "description": "HW-C2-FR-BSP-205-A",
+    "key": "c2|plate|fab:hw-c2-fr-bsp-205-a",
+    "chassis": "C2",
+    "history": [
+      {
+        "rev": "A",
+        "date": "2026-12-17",
+        "note": "created"
+      }
+    ]
+  },
+  "c2|wiring|solderjumper-2_p1.3mm_open_pad1.0x1.5mm|jumper_2_open": {
+    "part_number": "HW-C2-WH-JUMPER_2_OPEN-A",
+    "category": "wiring",
+    "category_prefix": "WH",
+    "descriptor": "JUMPER_2_OPEN",
+    "revision": "A",
+    "description": "Jumper_2_Open",
+    "key": "c2|wiring|solderjumper-2_p1.3mm_open_pad1.0x1.5mm|jumper_2_open",
+    "chassis": "C2",
+    "history": [
+      {
+        "rev": "A",
+        "date": "2026-12-17",
+        "note": "created"
+      }
+    ]
+  },
+  "c2|other|rec30k-z|rec30k-4812dz": {
+    "part_number": "HW-C2-HW-REC30K-4812DZ-A",
+    "category": "other",
+    "category_prefix": "HW",
+    "descriptor": "REC30K-4812DZ",
+    "revision": "A",
+    "description": "REC30K-4812DZ",
+    "key": "c2|other|rec30k-z|rec30k-4812dz",
+    "chassis": "C2",
+    "history": [
+      {
+        "rev": "A",
+        "date": "2026-12-17",
+        "note": "created"
+      }
+    ]
+  },
+  "c2|other|rlp2012h05mf2f|rlp20-12h05mf2f": {
+    "part_number": "HW-C2-HW-RLP20-12H05MF2F-A",
+    "category": "other",
+    "category_prefix": "HW",
+    "descriptor": "RLP20-12H05MF2F",
+    "revision": "A",
+    "description": "RLP20-12H05MF2F",
+    "key": "c2|other|rlp2012h05mf2f|rlp20-12h05mf2f",
+    "chassis": "C2",
+    "history": [
+      {
+        "rev": "A",
+        "date": "2026-12-17",
+        "note": "created"
+      }
+    ]
+  },
+  "c2|other|tbp01r2w50802be|tbp01r2w-508-02be": {
+    "part_number": "HW-C2-HW-TBP01R2W-508-02BE-A",
+    "category": "other",
+    "category_prefix": "HW",
+    "descriptor": "TBP01R2W-508-02BE",
+    "revision": "A",
+    "description": "TBP01R2W-508-02BE",
+    "key": "c2|other|tbp01r2w50802be|tbp01r2w-508-02be",
+    "chassis": "C2",
+    "history": [
+      {
+        "rev": "A",
+        "date": "2026-12-17",
+        "note": "created"
+      }
+    ]
+  },
+  "c2|other|tbp02r2w38108be|tbp02r2w-381-08be": {
+    "part_number": "HW-C2-HW-TBP02R2W-381-08BE-A",
+    "category": "other",
+    "category_prefix": "HW",
+    "descriptor": "TBP02R2W-381-08BE",
+    "revision": "A",
+    "description": "TBP02R2W-381-08BE",
+    "key": "c2|other|tbp02r2w38108be|tbp02r2w-381-08be",
+    "chassis": "C2",
+    "history": [
+      {
+        "rev": "A",
+        "date": "2026-12-17",
+        "note": "created"
+      }
+    ]
   }
 }

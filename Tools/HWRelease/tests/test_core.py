@@ -106,13 +106,18 @@ def fake_kicad(monkeypatch):
     monkeypatch.setattr(core.kicad, "export_sch_pdf", lambda sch, out: touch(out))
     monkeypatch.setattr(core.kicad, "export_bom", lambda sch, out: touch(out))
     monkeypatch.setattr(core.kicad, "export_gerber_zip", lambda pcb, out: touch(out))
+    def pcba(pcb, bom, out_zip, assembly, placement, db=None):
+        touch(assembly)
+        touch(placement)
+        return touch(out_zip)
+    monkeypatch.setattr(core.kicad, "export_pcba", pcba)
     monkeypatch.setattr(core.kicad, "run_drc", lambda pcb, out: touch(out) and 0)
     monkeypatch.setattr(core.kicad, "export_step", lambda pcb, out: touch(out))
     monkeypatch.setattr(core.kicad, "export_ibom", lambda pcb, out, gen: touch(out))
     monkeypatch.setattr(core.kicad, "find_ibom_generator", lambda roots: Path("/fake/gen.py"))
     monkeypatch.setattr(core, "fetch_tags", lambda repo: None)
     monkeypatch.setattr(core, "regenerate_vendor_boms",
-                        lambda hw: {"Chassis2": {"standard": "2,241.19"}})
+                        lambda hw, chassis=None: {"Chassis2": {"standard": "2,241.19"}})
 
 
 def test_parse_rev(tmp_path):
@@ -125,6 +130,16 @@ def test_parse_rev(tmp_path):
 
 def test_part_number():
     assert core.part_number("C2", "CTRL", "A") == "HW-C2-PCB-CTRL-A"
+
+
+def test_chassis_for_release_tag():
+    products = {
+        "chassis": {"Chassis2": {"short_code": "C2"}},
+        "release_families": {"C2-DCDC": {"chassis": "Chassis2"}},
+    }
+    assert core.chassis_for_release_tag(products, "C2-D") == "Chassis2"
+    assert core.chassis_for_release_tag(products, "C2-DCDC-A") == "Chassis2"
+    assert core.chassis_for_release_tag(products, "hw-rev-a") is None
 
 
 def test_find_boards(hw_repo, tmp_path):
@@ -170,6 +185,8 @@ def test_export_chassis_boms_copies_build_variants(tmp_path):
     # Consolidated_BOM.csv (base JSON absent here -> no "base" key).
     assert artifacts["subassembly_pricing"] == {
         "builds": {"450v": "Builds/450v/BOMs/Subassembly_Pricing.json"}}
+    assert artifacts["builds"]["450v"]["mouser"] == "Builds/450v/BOMs/mouser_bom.csv"
+    assert artifacts["price_estimate"]["variants"]["450v"] == "99.00"
     assert (out / "Builds" / "450v" / "BOMs" / "Subassembly_Pricing.json").is_file()
 
 
@@ -218,6 +235,26 @@ def test_pricing_totals_reads_subassembly_json(tmp_path):
         "subassemblies": {}, "total": "2450.86", "unpriced": 0}))
     assert core._pricing_totals(fab) == {"base": "2,397.20",
                                          "standard": "2,450.86"}
+
+
+def test_variant_vendor_totals_allows_unpriced_csv(tmp_path):
+    path = tmp_path / "Consolidated_BOM.csv"
+    path.write_text("Quantity,Internal P/N,Vendor\n1,HW-C2-PCB-IOA-A,pcb\n")
+    assert core._variant_vendor_totals(path) == {}
+
+
+def test_regenerate_vendor_boms_scopes_tagged_chassis(tmp_path, monkeypatch):
+    captured = {}
+
+    def fake_run(argv, ctx):
+        captured["argv"] = argv
+        return 0
+
+    monkeypatch.setattr("bom_manager.context.build_context", lambda **kwargs: object())
+    monkeypatch.setattr("bom_manager.generate.run", fake_run)
+    assert core.regenerate_vendor_boms(tmp_path, chassis="Chassis2") is None
+    assert captured["argv"] == [
+        "--no-prompt", "--variants", "--no-pcb-zips", "--chassis", "Chassis2"]
 
 
 def test_scrape_variant_totals_matches_generate_output():
@@ -325,6 +362,9 @@ def test_update_exports_each_revision_once(hw_repo, docs_root, fake_kicad):
     entry = manifest["HW-C2-PCB-CTRL-A"]
     assert entry["source_tag"] == "hw-rev-a"
     assert entry["artifacts"]["ibom"] == "ibom.html"
+    assert entry["artifacts"]["pcba_zip"] == "HW-C2-PCB-CTRL-A-pcba.zip"
+    assert entry["artifacts"]["assembly_bom"] == "HW-C2-PCB-CTRL-A-assembly-bom.csv"
+    assert entry["artifacts"]["placement_csv"] == "HW-C2-PCB-CTRL-A-placement.csv"
     assert entry["artifacts"]["renders"] == ["ControlBoard.png"]
     out = docs_root / entry["dir"]
     assert (out / "ibom.html").is_file()
@@ -567,6 +607,8 @@ def test_build_viewer(hw_repo, docs_root, fake_kicad):
     assert "HW-C2-PCB-CTRL-A" in html
     assert "PCB Tool" in html
     assert "Open Interactive Assembly" in html
+    assert "PCBA Package (ZIP)" in html
+    assert "Placement / CPL (CSV)" in html
     bom_html = (out_path.parent.parent / "BOM-Tool" / "bom-tool.html").read_text()
     assert "BOM Tool" in bom_html
     assert "CHASSIS-C2-A" in bom_html

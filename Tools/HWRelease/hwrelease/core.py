@@ -139,6 +139,19 @@ def match_release_family(products: dict, tag: str):
     return None
 
 
+def chassis_for_release_tag(products: dict, tag: str) -> Optional[str]:
+    """Return the chassis directory selected by a chassis or family tag."""
+    family = match_release_family(products, tag)
+    if family:
+        return family[1]
+    match = re.fullmatch(r"([A-Z]\d+)-[A-Z][A-Z0-9]*", tag)
+    if not match:
+        return None
+    short = match.group(1)
+    return next((name for name, cfg in (products.get("chassis") or {}).items()
+                 if cfg.get("short_code") == short), None)
+
+
 def board_descriptor(descriptors_path: Path, chassis: str, board: str) -> Optional[str]:
     descriptors = json.loads(descriptors_path.read_text())
     return descriptors.get(f"{chassis}|pcb|{board.lower()}")
@@ -213,7 +226,7 @@ def _variant_vendor_totals(consolidated: Path) -> Dict[str, float]:
     with open(consolidated, newline="", errors="replace") as f:
         for row in _csv.DictReader(f):
             try:
-                amount = float(row["Line Total"])
+                amount = float(row.get("Line Total"))
             except (TypeError, ValueError):
                 continue
             vendor = (row.get("Vendor") or "unknown").strip()
@@ -276,15 +289,40 @@ def export_chassis_boms(chassis_dir: Path, out_dir: Path) -> dict:
         for gitignore in dest_builds.rglob(".gitignore"):
             gitignore.unlink()
         pricing_builds: Dict[str, str] = {}
+        build_boms: Dict[str, Dict[str, str]] = {}
+        build_totals: Dict[str, str] = {}
         for bdir in sorted(dest_builds.iterdir()):
+            if not bdir.is_dir():
+                continue
+            bom_dir = bdir / "BOMs"
+            build_boms[bdir.name] = _scan_bom_dir(bom_dir, out_dir)
+            paste = bdir / "McMaster_Order_Paste.txt"
+            if paste.is_file():
+                bom_dir.mkdir(exist_ok=True)
+                shutil.copy2(paste, bom_dir / paste.name)
+                build_boms[bdir.name]["mcmaster_paste"] = str(
+                    (bom_dir / paste.name).relative_to(out_dir))
             src_pricing = bdir / PRICING_JSON
-            if bdir.is_dir() and src_pricing.is_file():
+            if src_pricing.is_file():
                 # The tree copy leaves the JSON one level above the build's
                 # BOMs/; copy it next to the build's Consolidated_BOM.csv.
-                (bdir / "BOMs").mkdir(exist_ok=True)
-                shutil.copy2(src_pricing, bdir / "BOMs" / PRICING_JSON)
+                bom_dir.mkdir(exist_ok=True)
+                shutil.copy2(src_pricing, bom_dir / PRICING_JSON)
                 pricing_builds[bdir.name] = str(
-                    (bdir / "BOMs" / PRICING_JSON).relative_to(out_dir))
+                    (bom_dir / PRICING_JSON).relative_to(out_dir))
+                try:
+                    total = json.loads(src_pricing.read_text()).get("total")
+                    if total is not None:
+                        build_totals[bdir.name] = f"{float(total):,.2f}"
+                except (ValueError, TypeError):
+                    pass
+            totals = _variant_vendor_totals(bom_dir / "Consolidated_BOM.csv")
+            if totals:
+                variant_vendors[bdir.name] = {
+                    vendor: f"{amount:,.2f}" for vendor, amount in sorted(totals.items())
+                }
+        if build_boms:
+            artifacts["builds"] = build_boms
         if pricing_builds:
             pricing["builds"] = pricing_builds
     if pricing:
@@ -306,6 +344,9 @@ def export_chassis_boms(chassis_dir: Path, out_dir: Path) -> dict:
         estimate = parse_price_estimate(report)
         if estimate:
             artifacts["price_estimate"] = estimate
+    if builds.is_dir() and build_totals:
+        artifacts.setdefault("price_estimate", {}).setdefault(
+            "variants", {}).update(build_totals)
     if variant_vendors:
         artifacts.setdefault("price_estimate", {})[
             "variant_vendors"] = variant_vendors
@@ -370,7 +411,7 @@ def _pricing_totals(fab_dir: Path) -> Dict[str, str]:
     return totals
 
 
-def regenerate_vendor_boms(hardware_root: Path) -> Optional[Dict[str, Dict[str, str]]]:
+def regenerate_vendor_boms(hardware_root: Path, chassis: Optional[str] = None) -> Optional[Dict[str, Dict[str, str]]]:
     """Regenerate vendor BOMs + pricing from the exported KiCad sources using
     this repo's BOMManager, so exports never ship stale committed BOMs.
 
@@ -390,7 +431,10 @@ def regenerate_vendor_boms(hardware_root: Path) -> Optional[Dict[str, Dict[str, 
     buf = io.StringIO()
     try:
         with contextlib.redirect_stdout(buf):
-            rc = generate.run(["--no-prompt", "--variants", "--no-pcb-zips"], ctx)
+            argv = ["--no-prompt", "--variants", "--no-pcb-zips"]
+            if chassis:
+                argv += ["--chassis", chassis]
+            rc = generate.run(argv, ctx)
     except Exception as exc:  # generation failure must not kill the export
         print(f"  warning: vendor BOM generation failed ({exc}); copying committed BOMs")
         return None
@@ -540,7 +584,7 @@ def _ibom_search_roots(hw_repo: Path) -> List[Path]:
 
 
 def export_board(board: Board, out_dir: Path, ibom_generator: Optional[Path],
-                 pn: str) -> dict:
+                 pn: str, db=None) -> dict:
     """Generate all artifacts for one board into out_dir. Returns artifact map.
 
     Files are named after the part number (e.g. HW-C2-PCB-CTRL-A-schematic.pdf)
@@ -570,6 +614,16 @@ def export_board(board: Board, out_dir: Path, ibom_generator: Optional[Path],
         marks.append(f"gerbers {'✓' if ok else '✗'}")
         if ok:
             artifacts["gerber_zip"] = gz.name
+        if board.sch and bom.is_file():
+            pcba = out_dir / f"{pn}-pcba.zip"
+            assembly_bom = out_dir / f"{pn}-assembly-bom.csv"
+            placement = out_dir / f"{pn}-placement.csv"
+            ok = kicad.export_pcba(board.pcb, bom, pcba, assembly_bom, placement, db=db)
+            marks.append(f"pcba {'✓' if ok else '✗'}")
+            if ok:
+                artifacts["pcba_zip"] = pcba.name
+                artifacts["assembly_bom"] = assembly_bom.name
+                artifacts["placement_csv"] = placement.name
         drc = out_dir / f"{pn}-drc.txt"
         violations = kicad.run_drc(board.pcb, drc)
         marks.append("drc clean" if violations == 0 else
@@ -678,10 +732,21 @@ def update(hw_repo: Path, tag_pattern: str = "*", only_tag: Optional[str] = None
                     for note in fcextract.merge_mcmaster(chassis_dir):
                         print(note)
                     extracted_by_chassis[chassis_dir.name] = extracted
-            variant_totals = regenerate_vendor_boms(tmp_path / "Hardware")
+            release_chassis = chassis_for_release_tag(products, tag)
+            variant_totals = regenerate_vendor_boms(
+                tmp_path / "Hardware", chassis=release_chassis)
             ibom_gen = kicad.find_ibom_generator(_ibom_search_roots(hw_repo))
             print(f"Tag {tag}: {len(boards)} board(s)"
                   + ("" if ibom_gen else " (iBOM generator not found)"))
+            try:
+                from bom_manager.db import PartDatabase
+                db_path = (tmp_path / "Hardware" / "BOMManager" / "bom_manager" /
+                           "data" / "part_database.json")
+                if not db_path.is_file():
+                    db_path = REPO_ROOT / "Data" / "Parts" / "Database.json"
+                part_db = PartDatabase(db_path)
+            except ImportError:
+                part_db = None
             for board in boards:
                 short = chassis_short_code(products, board.chassis)
                 desc = board_descriptor(descriptors_path, board.chassis, board.name)
@@ -694,7 +759,7 @@ def update(hw_repo: Path, tag_pattern: str = "*", only_tag: Optional[str] = None
                     print(f"  {pn}: already exported, skipped.")
                     continue
                 out_dir = releases_dir / short / board.rev / board.name
-                artifacts = export_board(board, out_dir, ibom_gen, pn)
+                artifacts = export_board(board, out_dir, ibom_gen, pn, db=part_db)
                 entry = {
                     "part_number": pn,
                     "chassis": short,
@@ -758,8 +823,8 @@ def update(hw_repo: Path, tag_pattern: str = "*", only_tag: Optional[str] = None
                     continue
                 chassis_totals = (variant_totals or {}).get(chassis)
                 if chassis_totals and had_boms:
-                    artifacts.setdefault("price_estimate", {})[
-                        "variants"] = chassis_totals
+                    artifacts.setdefault("price_estimate", {}).setdefault(
+                        "variants", {}).update(chassis_totals)
                 extracted = extracted_by_chassis.get(chassis, [])
                 if extracted:
                     for w in fcextract.check_part_qty(tmp_path / "Hardware" / chassis):

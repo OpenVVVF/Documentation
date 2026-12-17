@@ -163,8 +163,9 @@ variants:
 
 - `exclude` drops items matching a designation (case-insensitive exact) or a
   source (board name / `Mechanical/Fab/` folder name). `setqty` changes only a
-  line's quantity. A rule that matches nothing is an error: typos never
-  silently no-op.
+  line's quantity. `only: {sources: [BoardA, BoardB]}` keeps just the listed
+  sources, which is useful for standalone control-module packages. A rule that
+  matches nothing is an error: typos never silently no-op.
 - `add` injects a synthetic part; the `add: {fab: FOLDER-NAME, quantity: N}`
   form pulls a `Mechanical/Fab/` folder (specs from its `info.txt`). Such a
   folder is **variant-only**: it stays out of the base BOM and appears only in
@@ -174,8 +175,8 @@ variants:
 `generate` with no `--variant` flag builds **all declared variants at once**.
 The `default` variant writes to the usual `FabricationData/` root (paths and
 bytes unchanged vs. a chassis with no variants.yaml); other variants write the
-same file set to `FabricationData/Builds/<variant>/` (PCB zips skipped: the
-boards are identical). Use `--variant 450v` (or a comma list) to build a
+same file set to `FabricationData/Builds/<variant>/`. PCB zips stay at the
+root and include both IO board variants. Use `--variant 450v` (or a comma list) to build a
 subset. The release PDF/QC/labels are built once, for the default variant (or
 the single `--variant` if given).
 

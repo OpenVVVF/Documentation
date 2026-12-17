@@ -132,6 +132,9 @@ const ARTIFACTS = [
   ["schematic_pdf", "Schematic PDF", true],
   ["bom_csv", "BOM (CSV)", true],
   ["gerber_zip", "Gerbers (ZIP)", true],
+  ["pcba_zip", "PCBA Package (ZIP)", true],
+  ["assembly_bom", "Assembly BOM (CSV)", true],
+  ["placement_csv", "Placement / CPL (CSV)", true],
   ["drc", "DRC Report", true],
   ["step", "STEP Model", false],
 ];
@@ -625,9 +628,17 @@ function onChassis() {{
 function onRev() {{
   state.rev = document.getElementById("rev").value;
   const e = current();
-  const variants = ["base"].concat(Object.keys((e.artifacts || {{}}).variants || {{}}));
+  const artifacts = e.artifacts || {{}};
+  const builds = Object.keys(artifacts.builds || {{}});
+  const spares = Object.keys(artifacts.variants || {{}});
+  const variants = ["base"].concat(builds, spares);
   state.variant = "base";
   fill(document.getElementById("variant"), variants, state.variant);
+  for (const option of document.getElementById("variant").options) {{
+    if (option.value === "base") option.textContent = "base — default build";
+    else if (builds.includes(option.value)) option.textContent = option.value + " — build package";
+    else option.textContent = option.value + " — spares tier";
+  }}
   onVariant();
 }}
 
@@ -645,7 +656,8 @@ function onVariant() {{
 function boms() {{
   const e = current();
   const a = (e && e.artifacts) || {{}};
-  return state.variant === "base" ? (a.vendor_boms || {{}}) : ((a.variants || {{}})[state.variant] || {{}});
+  if (state.variant === "base") return a.vendor_boms || {{}};
+  return (a.builds || {{}})[state.variant] || (a.variants || {{}})[state.variant] || {{}};
 }}
 
 // Per-subassembly pricing: mirrors the boms() resolution, keyed off the
@@ -654,7 +666,8 @@ function subassemblyPath() {{
   const e = current();
   const sp = (e && e.artifacts && e.artifacts.subassembly_pricing) || null;
   if (!sp) return null;
-  return state.variant === "base" ? (sp.base || null) : ((sp.tiers || {{}})[state.variant] || null);
+  if (state.variant === "base") return sp.base || null;
+  return (sp.builds || {{}})[state.variant] || (sp.tiers || {{}})[state.variant] || null;
 }}
 
 async function loadSubassemblies() {{
@@ -923,15 +936,21 @@ async function loadPreview() {{
     return;  // selection changed mid-fetch; leave the newer view in place
   previewRows = rows;
   previewKey = selected;
-  // On the PCBs view, append a gerber-zip download column and a notes column.
-  let gerberFor = null, notesFor = {{}}, stepFor = null;
+  // On the PCBs view, append fabrication and assembly downloads per board.
+  let gerberFor = null, pcbaFor = null, notesFor = {{}}, stepFor = null;
   if (state.vendor === "pcb") {{
     gerberFor = {{}};
+    pcbaFor = {{}};
+    const release = current();
     for (const b of Object.values(MANIFEST)) {{
-      if (b.board && b.chassis === state.chassis && b.rev === state.rev &&
-          b.artifacts) {{
+      if (b.board && b.source_tag === release.source_tag && b.artifacts) {{
         if (b.artifacts.gerber_zip)
           gerberFor[b.part_number] = ROOT + b.dir + "/" + b.artifacts.gerber_zip;
+        pcbaFor[b.part_number] = {{
+          zip: b.artifacts.pcba_zip ? ROOT + b.dir + "/" + b.artifacts.pcba_zip : null,
+          bom: b.artifacts.assembly_bom ? ROOT + b.dir + "/" + b.artifacts.assembly_bom : null,
+          placement: b.artifacts.placement_csv ? ROOT + b.dir + "/" + b.artifacts.placement_csv : null,
+        }};
         const spec = b.artifacts.fab_spec;
         if (spec && (spec.notes || []).length)
           notesFor[b.part_number] = spec.notes.join(" ");
@@ -949,7 +968,7 @@ async function loadPreview() {{
   }}
   let html = "<table><thead><tr>";
   for (const h of rows[0]) html += "<th>" + h + "</th>";
-  if (gerberFor) html += "<th>Gerbers</th><th>Notes</th>";
+  if (gerberFor) html += "<th>Gerbers</th><th>PCBA</th><th>Notes</th>";
   if (stepFor) html += "<th>STEP</th>";
   html += "</tr></thead><tbody>";
   for (const row of rows.slice(1, 501)) {{
@@ -958,6 +977,12 @@ async function loadPreview() {{
     if (gerberFor) {{
       const url = gerberFor[row[1]];
       html += "<td>" + (url ? '<a href="' + url + '" download>Download zip</a>' : "") + "</td>";
+      const pcba = pcbaFor[row[1]] || {{}};
+      const links = [];
+      if (pcba.zip) links.push('<a href="' + pcba.zip + '" download>PCBA zip</a>');
+      if (pcba.bom) links.push('<a href="' + pcba.bom + '" download>Assembly BOM</a>');
+      if (pcba.placement) links.push('<a href="' + pcba.placement + '" download>Placement CPL</a>');
+      html += "<td>" + links.join(" · ") + "</td>";
       html += "<td>" + (notesFor[row[1]] || "") + "</td>";
     }}
     if (stepFor) {{
