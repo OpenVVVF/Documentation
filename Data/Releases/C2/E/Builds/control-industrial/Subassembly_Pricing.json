@@ -715,9 +715,9 @@
     },
     "io-board-industrial": {
       "name": "IO Board-Industrial",
-      "total": "23.86",
+      "total": "64.09",
       "vendors": {
-        "mouser": "23.86",
+        "mouser": "64.09",
         "pcb": "0.00"
       },
       "lines": [
@@ -766,20 +766,20 @@
           "description": "REC30K-4812DZ",
           "qty": 1,
           "order_qty": 1,
-          "unit": null,
-          "total": "0.00",
+          "unit": "27.80",
+          "total": "27.80",
           "vendor": "mouser",
-          "vendor_pn": ""
+          "vendor_pn": "919-REC30K-4812DZ"
         },
         {
           "pn": "HW-C2-HW-RLP20-12H05MF2F-A",
           "description": "RLP20-12H05MF2F",
           "qty": 4,
           "order_qty": 4,
-          "unit": null,
-          "total": "0.00",
+          "unit": "0.98",
+          "total": "3.92",
           "vendor": "mouser",
-          "vendor_pn": ""
+          "vendor_pn": "640-RLP20-12H05MF2F"
         },
         {
           "pn": "HW-C2-HW-S3N-A",
@@ -806,20 +806,20 @@
           "description": "TBP01R2W-508-02BE",
           "qty": 1,
           "order_qty": 1,
-          "unit": null,
-          "total": "0.00",
+          "unit": "0.65",
+          "total": "0.65",
           "vendor": "mouser",
-          "vendor_pn": ""
+          "vendor_pn": "490-TBP01R2W-50802BE"
         },
         {
           "pn": "HW-C2-HW-TBP02R2W-381-08BE-A",
           "description": "TBP02R2W-381-08BE",
           "qty": 6,
           "order_qty": 6,
-          "unit": null,
-          "total": "0.00",
+          "unit": "1.31",
+          "total": "7.86",
           "vendor": "mouser",
-          "vendor_pn": ""
+          "vendor_pn": "490-TBP02R2W-38108BE"
         },
         {
           "pn": "HW-C2-HW-TSW-103-18-G-D-A",
@@ -884,6 +884,6 @@
       ]
     }
   },
-  "total": "385.73",
-  "unpriced": 7
+  "total": "425.96",
+  "unpriced": 3
 }

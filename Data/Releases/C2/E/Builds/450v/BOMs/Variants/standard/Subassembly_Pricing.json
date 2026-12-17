@@ -1084,10 +1084,10 @@
     },
     "mechanical-hardware": {
       "name": "Mechanical Hardware",
-      "total": "1165.45",
+      "total": "635.45",
       "vendors": {
-        "mcmaster": "162.17",
-        "mouser": "1003.28"
+        "mcmaster": "598.97",
+        "mouser": "36.48"
       },
       "lines": [
         {
@@ -1103,10 +1103,10 @@
         {
           "pn": "HW-C2-MECH-1821A55-A",
           "description": "1821A55",
-          "qty": 3,
-          "order_qty": 3,
-          "unit": null,
-          "total": "0.00",
+          "qty": 1,
+          "order_qty": 1,
+          "unit": "7.13",
+          "total": "7.13",
           "vendor": "mcmaster",
           "vendor_pn": "1821A55"
         },
@@ -1123,30 +1123,30 @@
         {
           "pn": "HW-C2-MECH-6926K352-A",
           "description": "6926K352",
-          "qty": 10,
-          "order_qty": 10,
-          "unit": null,
-          "total": "0.00",
+          "qty": 8,
+          "order_qty": 8,
+          "unit": "14.86",
+          "total": "118.88",
           "vendor": "mcmaster",
           "vendor_pn": "6926K352"
         },
         {
           "pn": "HW-C2-MECH-6926K56-A",
           "description": "6926K56",
-          "qty": 7,
-          "order_qty": 7,
-          "unit": null,
-          "total": "0.00",
+          "qty": 5,
+          "order_qty": 5,
+          "unit": "7.00",
+          "total": "35.00",
           "vendor": "mcmaster",
           "vendor_pn": "6926K56"
         },
         {
           "pn": "HW-C2-MECH-7381K23-A",
           "description": "7381K23",
-          "qty": 3,
-          "order_qty": 3,
-          "unit": null,
-          "total": "0.00",
+          "qty": 1,
+          "order_qty": 1,
+          "unit": "3.35",
+          "total": "3.35",
           "vendor": "mcmaster",
           "vendor_pn": "7381K23"
         },
@@ -1193,10 +1193,10 @@
         {
           "pn": "HW-C2-MECH-91292A108-A",
           "description": "91292A108",
-          "qty": 6,
-          "order_qty": 6,
-          "unit": null,
-          "total": "0.00",
+          "qty": 4,
+          "order_qty": 4,
+          "unit": "9.69",
+          "total": "38.76",
           "vendor": "mcmaster",
           "vendor_pn": "91292A108"
         },
@@ -1223,10 +1223,10 @@
         {
           "pn": "HW-C2-MECH-91458A112-A",
           "description": "91458A112",
-          "qty": 3,
-          "order_qty": 3,
-          "unit": null,
-          "total": "0.00",
+          "qty": 1,
+          "order_qty": 1,
+          "unit": "18.80",
+          "total": "18.80",
           "vendor": "mcmaster",
           "vendor_pn": "91458A112"
         },
@@ -1263,20 +1263,20 @@
         {
           "pn": "HW-C2-MECH-92125A228-A",
           "description": "92125A228",
-          "qty": 6,
-          "order_qty": 6,
-          "unit": null,
-          "total": "0.00",
+          "qty": 4,
+          "order_qty": 4,
+          "unit": "16.69",
+          "total": "66.76",
           "vendor": "mcmaster",
           "vendor_pn": "92125A228"
         },
         {
           "pn": "HW-C2-MECH-94180A351-A",
           "description": "94180A351",
-          "qty": 6,
-          "order_qty": 6,
-          "unit": null,
-          "total": "0.00",
+          "qty": 4,
+          "order_qty": 4,
+          "unit": "21.82",
+          "total": "87.28",
           "vendor": "mcmaster",
           "vendor_pn": "94180A351"
         },
@@ -1293,10 +1293,10 @@
         {
           "pn": "HW-C2-MECH-94669A193-A",
           "description": "94669A193",
-          "qty": 8,
-          "order_qty": 8,
-          "unit": null,
-          "total": "0.00",
+          "qty": 6,
+          "order_qty": 6,
+          "unit": "1.76",
+          "total": "10.56",
           "vendor": "mcmaster",
           "vendor_pn": "94669A193"
         },
@@ -1313,10 +1313,10 @@
         {
           "pn": "HW-C2-MECH-96738A257-A",
           "description": "96738A257",
-          "qty": 15,
-          "order_qty": 15,
-          "unit": null,
-          "total": "0.00",
+          "qty": 12,
+          "order_qty": 12,
+          "unit": "4.19",
+          "total": "50.28",
           "vendor": "mcmaster",
           "vendor_pn": "96738A257"
         },
@@ -1335,18 +1335,18 @@
           "description": "Bergquist GP1500 thermal gap pad, 80x80mm",
           "qty": 1,
           "order_qty": 1,
-          "unit": "32.78",
-          "total": "32.78",
+          "unit": "36.48",
+          "total": "36.48",
           "vendor": "mouser",
           "vendor_pn": "951-GP1500-080-02"
         },
         {
           "pn": "HW-C2-HW-CM600DY-24T-A",
           "description": "CM600DY-24T",
-          "qty": 3,
-          "order_qty": 3,
-          "unit": "323.50",
-          "total": "970.50",
+          "qty": 5,
+          "order_qty": 5,
+          "unit": null,
+          "total": "0.00",
           "vendor": "mouser",
           "vendor_pn": "CM600DY-24T"
         }
@@ -1523,6 +1523,6 @@
       ]
     }
   },
-  "total": "2538.66",
-  "unpriced": 31
+  "total": "2008.66",
+  "unpriced": 22
 }

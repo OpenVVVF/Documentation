@@ -485,21 +485,21 @@
     },
     "dc-link-capacitor-board": {
       "name": "DC-Link Capacitor Board",
-      "total": "29.21",
+      "total": "278.09",
       "vendors": {
-        "mouser": "14.13",
+        "mouser": "263.01",
         "pcb": "15.08"
       },
       "lines": [
         {
           "pn": "HW-C2-HW-450LXW150MEFR18X35-A",
           "description": "450LXW150MEFR18X35",
-          "qty": 90,
-          "order_qty": 90,
-          "unit": null,
-          "total": "0.00",
+          "qty": 61,
+          "order_qty": 61,
+          "unit": "4.08",
+          "total": "248.88",
           "vendor": "mouser",
-          "vendor_pn": ""
+          "vendor_pn": "450LXW150MEFR18X35"
         },
         {
           "pn": "HW-C2-HW-9774030592R-A",
@@ -1084,10 +1084,10 @@
     },
     "mechanical-hardware": {
       "name": "Mechanical Hardware",
-      "total": "205.28",
+      "total": "1550.99",
       "vendors": {
-        "mcmaster": "172.50",
-        "mouser": "32.78"
+        "mcmaster": "702.27",
+        "mouser": "848.72"
       },
       "lines": [
         {
@@ -1103,10 +1103,10 @@
         {
           "pn": "HW-C2-MECH-1821A55-A",
           "description": "1821A55",
-          "qty": 6,
-          "order_qty": 6,
-          "unit": null,
-          "total": "0.00",
+          "qty": 2,
+          "order_qty": 2,
+          "unit": "7.13",
+          "total": "14.26",
           "vendor": "mcmaster",
           "vendor_pn": "1821A55"
         },
@@ -1123,30 +1123,30 @@
         {
           "pn": "HW-C2-MECH-6926K352-A",
           "description": "6926K352",
-          "qty": 13,
-          "order_qty": 13,
-          "unit": null,
-          "total": "0.00",
+          "qty": 9,
+          "order_qty": 9,
+          "unit": "14.86",
+          "total": "133.74",
           "vendor": "mcmaster",
           "vendor_pn": "6926K352"
         },
         {
           "pn": "HW-C2-MECH-6926K56-A",
           "description": "6926K56",
-          "qty": 10,
-          "order_qty": 10,
-          "unit": null,
-          "total": "0.00",
+          "qty": 6,
+          "order_qty": 6,
+          "unit": "7.00",
+          "total": "42.00",
           "vendor": "mcmaster",
           "vendor_pn": "6926K56"
         },
         {
           "pn": "HW-C2-MECH-7381K23-A",
           "description": "7381K23",
-          "qty": 6,
-          "order_qty": 6,
-          "unit": null,
-          "total": "0.00",
+          "qty": 2,
+          "order_qty": 2,
+          "unit": "3.35",
+          "total": "6.70",
           "vendor": "mcmaster",
           "vendor_pn": "7381K23"
         },
@@ -1193,10 +1193,10 @@
         {
           "pn": "HW-C2-MECH-91292A108-A",
           "description": "91292A108",
-          "qty": 9,
-          "order_qty": 9,
-          "unit": null,
-          "total": "0.00",
+          "qty": 5,
+          "order_qty": 5,
+          "unit": "9.69",
+          "total": "48.45",
           "vendor": "mcmaster",
           "vendor_pn": "91292A108"
         },
@@ -1223,10 +1223,10 @@
         {
           "pn": "HW-C2-MECH-91458A112-A",
           "description": "91458A112",
-          "qty": 6,
-          "order_qty": 6,
-          "unit": null,
-          "total": "0.00",
+          "qty": 2,
+          "order_qty": 2,
+          "unit": "18.80",
+          "total": "37.60",
           "vendor": "mcmaster",
           "vendor_pn": "91458A112"
         },
@@ -1263,20 +1263,20 @@
         {
           "pn": "HW-C2-MECH-92125A228-A",
           "description": "92125A228",
-          "qty": 9,
-          "order_qty": 9,
-          "unit": null,
-          "total": "0.00",
+          "qty": 5,
+          "order_qty": 5,
+          "unit": "16.69",
+          "total": "83.45",
           "vendor": "mcmaster",
           "vendor_pn": "92125A228"
         },
         {
           "pn": "HW-C2-MECH-94180A351-A",
           "description": "94180A351",
-          "qty": 9,
-          "order_qty": 9,
-          "unit": null,
-          "total": "0.00",
+          "qty": 5,
+          "order_qty": 5,
+          "unit": "21.82",
+          "total": "109.10",
           "vendor": "mcmaster",
           "vendor_pn": "94180A351"
         },
@@ -1313,10 +1313,10 @@
         {
           "pn": "HW-C2-MECH-96738A257-A",
           "description": "96738A257",
-          "qty": 18,
-          "order_qty": 18,
-          "unit": null,
-          "total": "0.00",
+          "qty": 13,
+          "order_qty": 13,
+          "unit": "4.19",
+          "total": "54.47",
           "vendor": "mcmaster",
           "vendor_pn": "96738A257"
         },
@@ -1333,10 +1333,10 @@
         {
           "pn": "HW-C2-HW-195C100-A",
           "description": "195C100",
-          "qty": 7,
-          "order_qty": 7,
-          "unit": null,
-          "total": "0.00",
+          "qty": 2,
+          "order_qty": 2,
+          "unit": "406.12",
+          "total": "812.24",
           "vendor": "mouser",
           "vendor_pn": "195C100"
         },
@@ -1345,8 +1345,8 @@
           "description": "Bergquist GP1500 thermal gap pad, 80x80mm",
           "qty": 1,
           "order_qty": 1,
-          "unit": "32.78",
-          "total": "32.78",
+          "unit": "36.48",
+          "total": "36.48",
           "vendor": "mouser",
           "vendor_pn": "951-GP1500-080-02"
         },
@@ -1364,10 +1364,10 @@
     },
     "wiring-harnesses": {
       "name": "Wiring Harnesses",
-      "total": "34.48",
+      "total": "136.93",
       "vendors": {
         "assembly": "0.00",
-        "mouser": "34.48"
+        "mouser": "136.93"
       },
       "lines": [
         {
@@ -1483,12 +1483,12 @@
         {
           "pn": "HW-C2-HW-LA37S500S05KM-A",
           "description": "LA37S500S05KM",
-          "qty": 9,
-          "order_qty": 9,
-          "unit": null,
-          "total": "0.00",
+          "qty": 5,
+          "order_qty": 5,
+          "unit": "20.49",
+          "total": "102.45",
           "vendor": "mouser",
-          "vendor_pn": ""
+          "vendor_pn": "LA37S500S05KM"
         },
         {
           "pn": "HW-C2-HW-NXFT15XH103FEAB021-A",
@@ -1533,6 +1533,6 @@
       ]
     }
   },
-  "total": "1563.83",
-  "unpriced": 34
+  "total": "3260.87",
+  "unpriced": 22
 }

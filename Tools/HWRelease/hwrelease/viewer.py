@@ -424,6 +424,24 @@ tr.unpriced td {{ color: var(--text-muted); }}
 .config-step {{ display: flex; align-items: center; gap: 12px; margin: 12px 0; }}
 .config-step label {{ min-width: 240px; font-weight: 600; }}
 .config-step select {{ max-width: 520px; }}
+.release-controls {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-bottom: 18px; padding-bottom: 16px; border-bottom: 1px solid var(--border-light); }}
+header h1 a {{ color: inherit; text-decoration: none; }}
+#config-view {{ width: 100%; max-width: 960px; margin: 0 auto; }}
+#config-view .configurator, #config-view .config-code {{ max-width: none; }}
+.config-home aside, .config-home #results-view {{ display: none; }}
+.config-home main {{ padding-top: 40px; }}
+body:not(.config-home) #config-view {{ display: none; }}
+.config-home-actions {{ display: flex; justify-content: flex-end; }}
+#view-results {{ padding: 11px 20px; border: 1px solid var(--accent); border-radius: 6px; background: var(--accent); color: #fff; font-weight: 600; cursor: pointer; }}
+#view-results:hover {{ background: var(--accent-dark); }}
+#view-results:disabled {{ opacity: .5; cursor: default; }}
+.results-summary {{ display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-bottom: 14px; padding: 12px 14px; border: 1px solid var(--border-light); border-radius: 8px; background: var(--surface); }}
+.results-code {{ flex: 1; min-width: 240px; }}
+.results-code span {{ display: block; margin-bottom: 3px; color: var(--text-muted); font-size: 10px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }}
+#result-config-code {{ overflow-wrap: anywhere; font-size: 13px; }}
+#result-price {{ font-size: 14px; white-space: nowrap; }}
+.results-summary button {{ padding: 7px 10px; border: 1px solid var(--border); border-radius: 6px; background: #fff; color: var(--text); cursor: pointer; white-space: nowrap; }}
+.results-summary button:hover {{ border-color: var(--accent); }}
 @media (max-width: 800px) {{
   .layout {{ flex-direction: column; }}
   aside {{ width: 100%; border-right: none; border-bottom: 1px solid var(--border-light); }}
@@ -435,49 +453,64 @@ tr.unpriced td {{ color: var(--text-muted); }}
 }}
 </style>
 </head>
-<body>
+<body class="config-home">
 <header>
   <a href="{root}index.html"><img src="{root}brand/logo.png" alt="OpenVVVF"></a>
-  <h1><span class="sep">/</span>BOM Tool</h1>
+  <h1><span class="sep">/</span><a href="?view=home" onclick="showConfiguration(); return false;">BOM Tool</a></h1>
 </header>
 <div class="layout">
   <aside>
-    <div class="sel"><label>Chassis</label><select id="chassis" onchange="onChassis()"></select></div>
-    <div class="sel"><label>Revision</label><select id="rev" onchange="onRev()"></select></div>
     <div class="sel"><label for="subassembly">Board / subassembly</label><select id="subassembly" onchange="onSubassembly()"></select></div>
     <div class="vendors-label">Vendors</div>
     <div id="vendors"></div>
   </aside>
   <main>
-    <section class="configurator">
-      <h2>Configure your Gen7 C2</h2>
-      <p>Choose the hardware you need. The BOM, price, and manufacturing files update below.</p>
-      <div id="build-options"></div>
-      <div id="optional-extras"></div>
-      <div id="power-options"></div>
-      <div class="sel config-step" id="spares-wrap"><span class="step-num">6</span><label>Add spare parts</label><select id="spares" onchange="onSpares()"></select></div>
-    </section>
-    <div class="meta" id="meta"></div>
-    <div class="actions" id="actions"></div>
-    <section class="config-code" id="config-code-section">
-      <label for="config-code">Configuration code</label>
-      <div class="config-code-row">
-        <input id="config-code" spellcheck="false" autocomplete="off">
-        <button onclick="copyConfigCode()">Copy</button>
-        <button onclick="applyConfigCode()">Apply</button>
-      </div>
-      <p id="config-code-help">Copy this configuration or paste a code to restore it.</p>
-    </section>
-    <div id="content">
-      <div id="preview"><p class="empty">Select a vendor on the left to preview its BOM.</p></div>
-      <div class="guide-col" id="guide-col" style="display:none">
-        <div class="guide-bar">
-          <button id="guide-toggle" onclick="toggleGuide()">Hide walkthrough</button>
-          <a id="guide-order-link" target="_blank" rel="noopener" style="display:none"></a>
+    <section id="config-view">
+      <section class="configurator">
+        <h2>Configure your Gen7 C2</h2>
+        <p>Choose the hardware you need, then review pricing and manufacturing files.</p>
+        <div class="release-controls">
+          <div class="sel"><label for="chassis">Chassis</label><select id="chassis" onchange="onChassis()"></select></div>
+          <div class="sel"><label for="rev">Revision</label><select id="rev" onchange="onRev()"></select></div>
         </div>
-        <div class="guide" id="guide"></div>
+        <div id="build-options"></div>
+        <div id="optional-extras"></div>
+        <div id="power-options"></div>
+        <div class="sel config-step" id="spares-wrap"><span class="step-num">6</span><label>Add spare parts</label><select id="spares" onchange="onSpares()"></select></div>
+      </section>
+      <section class="config-code" id="config-code-section">
+        <label for="config-code">Save or restore a configuration</label>
+        <div class="config-code-row">
+          <input id="config-code" spellcheck="false" autocomplete="off">
+          <button onclick="copyConfigCode()">Copy</button>
+          <button onclick="applyConfigCode()">Apply</button>
+        </div>
+        <p id="config-code-help">Copy this configuration or paste a code to restore it.</p>
+      </section>
+      <div class="config-home-actions">
+        <button id="view-results" onclick="showResults()">View parts &amp; pricing</button>
       </div>
-    </div>
+    </section>
+    <section id="results-view">
+      <div class="results-summary">
+        <div class="results-code"><span>Configuration</span><code id="result-config-code"></code></div>
+        <strong id="result-price"></strong>
+        <button onclick="copyConfigCode(this)">Copy code</button>
+        <button onclick="showConfiguration()">Change configuration</button>
+      </div>
+      <div class="meta" id="meta"></div>
+      <div class="actions" id="actions"></div>
+      <div id="content">
+        <div id="preview"><p class="empty">Select a vendor on the left to preview its BOM.</p></div>
+        <div class="guide-col" id="guide-col" style="display:none">
+          <div class="guide-bar">
+            <button id="guide-toggle" onclick="toggleGuide()">Hide walkthrough</button>
+            <a id="guide-order-link" target="_blank" rel="noopener" style="display:none"></a>
+          </div>
+          <div class="guide" id="guide"></div>
+        </div>
+      </div>
+    </section>
   </main>
 </div>
 <script>
@@ -583,7 +616,7 @@ const SHARED_CART_LABELS = {{
   digikey: "Open shared DigiKey list \\u2197",
 }};
 
-let state = {{chassis: null, rev: null, variant: "base", spares: "none", addons: [], vendor: null, subassembly: "all"}};
+let state = {{chassis: null, rev: null, variant: "base", spares: "none", addons: [], vendor: null, subassembly: "all", view: "home"}};
 let subDoc = null;  // Subassembly_Pricing.json for the current chassis/rev/variant
 const subDocCache = {{}};
 let sharedCarts = null;  // null until fetched; {{}} when the file is absent
@@ -642,18 +675,23 @@ function init() {{
     document.getElementById("meta").textContent = "No chassis BOM exports yet - run: hwrelease update";
     return;
   }}
+  const params = new URLSearchParams(location.search);
+  const h = location.hash.slice(1);
+  state.view = params.get("view") === "home" ? "home" :
+    (params.get("view") === "results" || params.has("variant") || VENDOR_LABELS[h] ? "results" : "home");
   loadSharedCarts().then(() => renderVendors());
   state.chassis = state.chassis || rel[0].chassis;
   fill(document.getElementById("chassis"), [...new Set(rel.map(e => e.chassis))].sort(), state.chassis);
-  const config = new URLSearchParams(location.search).get("config");
   onChassis();
+  setView(state.view, false);
+  const config = params.get("config");
   if (config) {{
     try {{
       restoreConfigCode(config);
       document.getElementById("config-code-help").textContent = "Restored: " + currentConfigCode();
+      setView("results", false);
     }} catch (error) {{ document.getElementById("config-code-help").textContent = error.message; }}
   }}
-  const h = location.hash.slice(1);
   if (VENDOR_LABELS[h]) {{
     state.vendor = h;
     renderVendors();
@@ -671,7 +709,13 @@ window.addEventListener("hashchange", () => {{
     renderVendors();
     renderGuide();
     renderPreview();
+    setView("results");
   }}
+}});
+
+window.addEventListener("popstate", () => {{
+  const view = new URLSearchParams(location.search).get("view");
+  setView(view === "results" ? "results" : "home", false);
 }});
 
 function onChassis() {{
@@ -877,9 +921,28 @@ function onRev() {{
   onVariant();
 }}
 
+function setView(view, push = true) {{
+  state.view = view === "results" ? "results" : "home";
+  document.body.classList.toggle("config-home", state.view === "home");
+  const url = new URL(location.href);
+  url.searchParams.set("view", state.view);
+  if (push) history.pushState(null, "", url);
+  else history.replaceState(null, "", url);
+}}
+
+function showResults() {{
+  if (!currentConfigCode()) return;
+  setView("results");
+}}
+
+function showConfiguration() {{
+  setView("home");
+}}
+
 function updateShareURL() {{
   const url = new URL(location.href);
   url.searchParams.delete("config");
+  url.searchParams.set("view", state.view);
   if (state.variant === "base") url.searchParams.delete("variant");
   else url.searchParams.set("variant", state.variant);
   if (state.spares === "none") url.searchParams.delete("spares");
@@ -953,13 +1016,18 @@ function renderConfigCode() {{
   section.style.display = code ? "block" : "none";
   const input = document.getElementById("config-code");
   if (document.activeElement !== input) input.value = code;
+  document.getElementById("result-config-code").textContent = code;
+  document.getElementById("view-results").disabled = !code;
 }}
 
-async function copyConfigCode() {{
+async function copyConfigCode(button) {{
   const code = currentConfigCode();
   if (!code) return;
   await navigator.clipboard.writeText(code);
-  document.getElementById("config-code-help").textContent = "Copied: " + code;
+  if (button) {{
+    button.textContent = "Copied!";
+    setTimeout(() => button.textContent = "Copy code", 1500);
+  }} else document.getElementById("config-code-help").textContent = "Copied: " + code;
 }}
 
 function availableSparesFor(variant) {{
@@ -1019,6 +1087,7 @@ function applyConfigCode() {{
   try {{
     restoreConfigCode(document.getElementById("config-code").value);
     help.textContent = "Restored: " + currentConfigCode();
+    showResults();
   }} catch (error) {{ help.textContent = error.message; }}
 }}
 
@@ -1226,9 +1295,9 @@ function renderVendors() {{
   let meta = "Chassis " + e.chassis + " · Rev " + e.rev + " · source tag <code>" + e.source_tag + "</code>" +
     (e.source_url ? ' · <a href="' + e.source_url + '" target="_blank" rel="noopener">source \\u2197</a>' : "");
   const varTotal = priceKey === "base" ? (est.total || estVariants.base) : estVariants[priceKey];
-  if (varTotal)
-    meta += " · <strong>Est. total (" + (est.qty || 1) + " unit" + ((est.qty || 1) > 1 ? "s" : "") +
-            ", " + priceKey + "): $" + varTotal + "</strong>";
+  document.getElementById("result-price").textContent = varTotal ?
+    "Est. total (" + (est.qty || 1) + " unit" + ((est.qty || 1) > 1 ? "s" : "") +
+    ", " + priceKey + "): $" + varTotal : "";
   document.getElementById("meta").innerHTML = meta;
   for (const [key, label] of Object.entries(VENDOR_LABELS)) {{
     if (!map[key] && !(key === "printed" && mechParts("3d_print").length)) continue;

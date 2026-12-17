@@ -715,9 +715,9 @@
     },
     "io-board-industrial": {
       "name": "IO Board-Industrial",
-      "total": "43.55",
+      "total": "121.04",
       "vendors": {
-        "mouser": "43.55",
+        "mouser": "121.04",
         "pcb": "0.00"
       },
       "lines": [
@@ -764,22 +764,22 @@
         {
           "pn": "HW-C2-HW-REC30K-4812DZ-A",
           "description": "REC30K-4812DZ",
-          "qty": 6,
-          "order_qty": 6,
-          "unit": null,
-          "total": "0.00",
+          "qty": 2,
+          "order_qty": 2,
+          "unit": "27.80",
+          "total": "55.60",
           "vendor": "mouser",
-          "vendor_pn": ""
+          "vendor_pn": "919-REC30K-4812DZ"
         },
         {
           "pn": "HW-C2-HW-RLP20-12H05MF2F-A",
           "description": "RLP20-12H05MF2F",
           "qty": 9,
           "order_qty": 9,
-          "unit": null,
-          "total": "0.00",
+          "unit": "0.98",
+          "total": "8.82",
           "vendor": "mouser",
-          "vendor_pn": ""
+          "vendor_pn": "640-RLP20-12H05MF2F"
         },
         {
           "pn": "HW-C2-HW-S3N-A",
@@ -806,20 +806,20 @@
           "description": "TBP01R2W-508-02BE",
           "qty": 6,
           "order_qty": 6,
-          "unit": null,
-          "total": "0.00",
+          "unit": "0.65",
+          "total": "3.90",
           "vendor": "mouser",
-          "vendor_pn": ""
+          "vendor_pn": "490-TBP01R2W-50802BE"
         },
         {
           "pn": "HW-C2-HW-TBP02R2W-381-08BE-A",
           "description": "TBP02R2W-381-08BE",
-          "qty": 11,
-          "order_qty": 11,
-          "unit": null,
-          "total": "0.00",
+          "qty": 7,
+          "order_qty": 7,
+          "unit": "1.31",
+          "total": "9.17",
           "vendor": "mouser",
-          "vendor_pn": ""
+          "vendor_pn": "490-TBP02R2W-38108BE"
         },
         {
           "pn": "HW-C2-HW-TSW-103-18-G-D-A",
@@ -884,6 +884,6 @@
       ]
     }
   },
-  "total": "625.48",
-  "unpriced": 7
+  "total": "702.97",
+  "unpriced": 3
 }

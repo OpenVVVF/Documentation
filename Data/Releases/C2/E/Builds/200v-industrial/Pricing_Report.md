@@ -1,6 +1,6 @@
 # Hardware BOM Pricing Report
 
-Generated: 2026-12-17T06:36:24.779271Z
+Generated: 2026-12-17T09:13:23.899969Z
 
 Base quantity: 1 unit(s)
 
@@ -24,31 +24,31 @@ Base quantity: 1 unit(s)
 | Qty | Order | Internal P/N | Description | Part Number | Unit Price | Line Total | Source |
 |-----|-------|--------------|-------------|-------------|------------|------------|--------|
 | 2 |  | HW-C2-MECH-1568A52-A | 1568A52 | 1568A52 | N/A | N/A | mcmaster_scrape |
-| 1 |  | HW-C2-MECH-1821A55-A | 1821A55 | 1821A55 | N/A | N/A | mcmaster_scrape |
+| 1 |  | HW-C2-MECH-1821A55-A | 1821A55 | 1821A55 | $7.1300 | $7.13 | mcmaster_order_import |
 | 1 |  | HW-C2-MECH-5891T56-A | 5891T56 | 5891T56 | N/A | N/A | mcmaster_scrape |
-| 8 |  | HW-C2-MECH-6926K352-A | 6926K352 | 6926K352 | N/A | N/A | mcmaster_scrape |
-| 5 |  | HW-C2-MECH-6926K56-A | 6926K56 | 6926K56 | N/A | N/A | mcmaster_scrape |
-| 1 |  | HW-C2-MECH-7381K23-A | 7381K23 | 7381K23 | N/A | N/A | mcmaster_scrape |
+| 8 |  | HW-C2-MECH-6926K352-A | 6926K352 | 6926K352 | $14.8600 | $118.88 | mcmaster_order_import |
+| 5 |  | HW-C2-MECH-6926K56-A | 6926K56 | 6926K56 | $7.0000 | $35.00 | mcmaster_order_import |
+| 1 |  | HW-C2-MECH-7381K23-A | 7381K23 | 7381K23 | $3.3500 | $3.35 | mcmaster_order_import |
 | 8 | 1 pack x 100 (left 92) | HW-C2-MECH-90128A232-A | 90128A232 | 90128A232 | $10.5500/pk | $10.55 | mcmaster_order_import |
 | 6 |  | HW-C2-MECH-90166A718-A | 90166A718 | 90166A718 | N/A | N/A | mcmaster_scrape |
 | 5 | 1 pack x 50 (left 45) | HW-C2-MECH-90225A102-A | 90225A102 | 90225A102 | $12.8000/pk | $12.80 | mcmaster_order_import |
 | 14 |  | HW-C2-MECH-90720A550-A | 90720A550 | 90720A550 | N/A | N/A | mcmaster_scrape |
-| 4 |  | HW-C2-MECH-91292A108-A | 91292A108 | 91292A108 | N/A | N/A | mcmaster_scrape |
+| 4 |  | HW-C2-MECH-91292A108-A | 91292A108 | 91292A108 | $9.6900 | $38.76 | mcmaster_order_import |
 | 1 |  | HW-C2-MECH-91292A117-A | 91292A117 | 91292A117 | N/A | N/A | mcmaster_scrape |
 | 18 | 1 pack x 50 (left 32) | HW-C2-MECH-91292A134-A | 91292A134 | 91292A134 | $11.7200/pk | $11.72 | mcmaster_order_import |
-| 1 |  | HW-C2-MECH-91458A112-A | 91458A112 | 91458A112 | N/A | N/A | mcmaster_scrape |
+| 1 |  | HW-C2-MECH-91458A112-A | 91458A112 | 91458A112 | $18.8000 | $18.80 | mcmaster_order_import |
 | 1 |  | HW-C2-MECH-91477A141-A | 91477A141 | 91477A141 | N/A | N/A | mcmaster_scrape |
 | 6 | 1 pack x 25 (left 19) | HW-C2-MECH-91502A180-A | 91502A180 | 91502A180 | $19.6500/pk | $19.65 | mcmaster_order_import |
 | 6 | 1 pack x 10 (left 4) | HW-C2-MECH-91502A183-A | 91502A183 | 91502A183 | $17.2700/pk | $17.27 | mcmaster_order_import |
-| 4 |  | HW-C2-MECH-92125A228-A | 92125A228 | 92125A228 | N/A | N/A | mcmaster_scrape |
-| 4 |  | HW-C2-MECH-94180A351-A | 94180A351 | 94180A351 | N/A | N/A | mcmaster_scrape |
+| 4 |  | HW-C2-MECH-92125A228-A | 92125A228 | 92125A228 | $16.6900 | $66.76 | mcmaster_order_import |
+| 4 |  | HW-C2-MECH-94180A351-A | 94180A351 | 94180A351 | $21.8200 | $87.28 | mcmaster_order_import |
 | 6 |  | HW-C2-MECH-94669A190-A | 94669A190 | 94669A190 | $1.3900 | $8.34 | mcmaster_order_import |
 | 6 |  | HW-C2-MECH-94669A196-A | 94669A196 | 94669A196 | $2.9600 | $17.76 | mcmaster_order_import |
 | 12 |  | HW-C2-MECH-94669A199-A | 94669A199 | 94669A199 | $3.1000 | $37.20 | mcmaster_order_import |
-| 12 |  | HW-C2-MECH-96738A257-A | 96738A257 | 96738A257 | N/A | N/A | mcmaster_scrape |
+| 12 |  | HW-C2-MECH-96738A257-A | 96738A257 | 96738A257 | $4.1900 | $50.28 | mcmaster_order_import |
 | 25 | 1 pack x 25 (left 0) | HW-C2-MECH-98044A224-A | 98044A224 | 98044A224 | $14.8800/pk | $14.88 | mcmaster_order_import |
 
-**McMaster-Carr subtotal:** $150.17
+**McMaster-Carr subtotal:** $576.41
 
 
 ## Mouser
@@ -72,6 +72,7 @@ Base quantity: 1 unit(s)
 | 1 |  | HW-C2-IC-STM32H723ZGT6-A | STM32H723ZGT6 | 511-STM32H723ZGT6 | $13.2500 | $13.25 | mouser_cart_import |
 | 1 |  | HW-C2-CONN-SSW-110-01-F-D-A | SSW-110-01-F-D | 200-SSW11001FD | $2.4100 | $2.41 | mouser_cart_import |
 | 1 |  | HW-C2-CONN-TSW-110-21-L-D-LL-A | TSW-110-21-L-D-LL | 200-TSW11021LDLL | $2.2700 | $2.27 | mouser_cart_import |
+| 3 |  | HW-C2-MECH-FF800R12KE7-A | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 | mouser_cart_import |
 | 8 |  | HW-C2-HW-0022011042-A | 0022011042 |  | N/A | N/A | manual |
 | 32 |  | HW-C2-HW-08-50-0113-A | 08-50-0113 |  | N/A | N/A | manual |
 | 4 |  | HW-C2-HW-22-04-1041-A | 22-04-1041 | 538-22-04-1041 | $0.8900 | $3.56 | mouser_cart_import |
@@ -87,9 +88,8 @@ Base quantity: 1 unit(s)
 | 3 |  | HW-C2-HW-B2B-XH-AM_LF__SN_-A | B2B-XH-AM_LF__SN_ | 306-B2B-XH-AMLFSNP | $0.1000 | $0.30 | mouser_cart_import |
 | 12 |  | HW-C2-HW-B58031U9254M062-A | B58031U9254M062 | 871-B58031U9254M062 | $4.6500 | $55.80 | mouser_cart_import |
 | 12 |  | HW-C2-HW-BAT54WS-7-F-A | BAT54WS-7-F | 621-BAT54WS-F | $0.1240 | $1.49 | mouser_cart_import |
-| 1 |  | HW-C2-HW-BERGQUIST-GP1500-THERMAL-A | Bergquist GP1500 thermal gap pad, 80x80mm | 951-GP1500-080-02 | $32.7800 | $32.78 | manual |
+| 1 |  | HW-C2-HW-BERGQUIST-GP1500-THERMAL-A | Bergquist GP1500 thermal gap pad, 80x80mm | 951-GP1500-080-02 | $36.4800 | $36.48 | mouser_cart_import |
 | 4 |  | HW-C2-HW-BTS462TATMA1-A | BTS462TATMA1 | 726-BTS462TATMA1 | $2.6600 | $10.64 | mouser_cart_import |
-| 3 |  | HW-C2-HW-CM600DY-24T-A | CM600DY-24T | CM600DY-24T | $323.5000 | $970.50 | mouser_cart_import |
 | 2 |  | HW-C2-HW-DRDNB21D-7-A | DRDNB21D-7 | 621-DRDNB21D-7 | $0.5600 | $1.12 | mouser_cart_import |
 | 12 |  | HW-C2-HW-FDFNYD1-110-5-A | FDFNYD1-110(5) | 161-FDFNYD1-1105 | $0.4800 | $5.76 | mouser_cart_import |
 | 4 |  | HW-C2-HW-LA37S600S05KM-A | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 | mouser_cart_import |
@@ -102,9 +102,9 @@ Base quantity: 1 unit(s)
 | 5 |  | HW-C2-HW-MM3Z3V0ST1G-A | MM3Z3V0ST1G | 863-MM3Z3V0ST1G | $0.1700 | $0.85 | mouser_cart_import |
 | 1 |  | HW-C2-HW-NXFT15XH103FEAB021-A | NXFT15XH103FEAB021 | 81-NXFT15XH103FEAB21 | $0.3400 | $0.34 | mouser_cart_import |
 | 1 |  | HW-C2-HW-RD7-12S033R-A | RD7-12S033R | 737-RD7-12S033R | $6.7700 | $6.77 | mouser_cart_import |
-| 1 |  | HW-C2-HW-REC30K-4812DZ-A | REC30K-4812DZ |  | N/A | N/A | manual |
+| 1 |  | HW-C2-HW-REC30K-4812DZ-A | REC30K-4812DZ | 919-REC30K-4812DZ | $27.8000 | $27.80 | mouser_cart_import |
 | 3 |  | HW-C2-HW-RKE-1205S_H-A | RKE-1205S_H | 919-RKE-1205S/H | $5.1700 | $15.51 | mouser_cart_import |
-| 4 |  | HW-C2-HW-RLP20-12H05MF2F-A | RLP20-12H05MF2F |  | N/A | N/A | manual |
+| 4 |  | HW-C2-HW-RLP20-12H05MF2F-A | RLP20-12H05MF2F | 640-RLP20-12H05MF2F | $0.9800 | $3.92 | mouser_cart_import |
 | 2 |  | HW-C2-HW-RTS103C1R2M6L201-A | RTS103C1R2M6L201 | 527-RTS103C1R2M6L201 | $2.2700 | $4.54 | mouser_cart_import |
 | 2 |  | HW-C2-HW-S3N-A | S3N | 512-S3N | $0.6700 | $1.34 | mouser_cart_import |
 | 2 |  | HW-C2-HW-SSW-103-01-L-D-A | SSW-103-01-L-D | 200-SSW10301LD | $1.3400 | $2.68 | mouser_cart_import |
@@ -115,8 +115,8 @@ Base quantity: 1 unit(s)
 | 6 |  | HW-C2-HW-STTH112A-A | STTH112A | 511-STTH112A | $0.5900 | $3.54 | mouser_cart_import |
 | 6 |  | HW-C2-HW-SXH-001T-P0-6-A | SXH-001T-P0.6 | 306-SXH-001T-P0.6 | $0.1000 | $0.60 | mouser_cart_import |
 | 4 |  | HW-C2-HW-SZMMSZ4678T1G-A | SZMMSZ4678T1G | 863-SZMMSZ4678T1G | $0.4300 | $1.72 | mouser_cart_import |
-| 1 |  | HW-C2-HW-TBP01R2W-508-02BE-A | TBP01R2W-508-02BE |  | N/A | N/A | manual |
-| 6 |  | HW-C2-HW-TBP02R2W-381-08BE-A | TBP02R2W-381-08BE |  | N/A | N/A | manual |
+| 1 |  | HW-C2-HW-TBP01R2W-508-02BE-A | TBP01R2W-508-02BE | 490-TBP01R2W-50802BE | $0.6500 | $0.65 | mouser_cart_import |
+| 6 |  | HW-C2-HW-TBP02R2W-381-08BE-A | TBP02R2W-381-08BE | 490-TBP02R2W-38108BE | $1.3100 | $7.86 | mouser_cart_import |
 | 21 |  | HW-C2-HW-TESTPOINT-TH-RED-A | Testpoint TH, RED | 534-5000 | $0.2930 | $6.15 | mouser_cart_import |
 | 1 |  | HW-C2-HW-TPS389006ADJRTER-A | TPS389006ADJRTER | 595-TPS389006ADJRTER | $5.1000 | $5.10 | mouser_cart_import |
 | 2 |  | HW-C2-HW-TS40-66-50-R-260-SMT-TR-A | TS40-66-50-R-260-SMT-TR | 179-TS406650R260S | $0.4800 | $0.96 | mouser_cart_import |
@@ -141,7 +141,7 @@ Base quantity: 1 unit(s)
 | 2 |  | HW-C2-RES-2K-A | Thick Film Resistors - SMD 1210 2Kohms 0.5W 5% AEC-Q200 | 667-ERJ-P14J202U | $0.2300 | $0.46 | mouser_cart_import |
 | 2 |  | HW-C2-WH-JUMPER_2_OPEN-A | Jumper_2_Open |  | N/A | N/A | manual |
 
-**Mouser subtotal:** $1709.38
+**Mouser subtotal:** $1371.74
 
 
 ## PCB Fabrication
@@ -183,26 +183,26 @@ Base quantity: 1 unit(s)
 | DC-Link Filter Board | - | - | $113.79 | $8.44 | - | $122.23 |
 | Fabricated / Printed Parts | - | - | - | - | $416.42 | $416.42 |
 | Gate Driver | - | - | $124.21 | $11.66 | - | $135.87 |
-| IO Board-Industrial | - | - | $23.86 | $0.00 | - | $23.86 |
-| Mechanical Hardware | - | $150.17 | $1003.28 | - | - | $1153.45 |
+| IO Board-Industrial | - | - | $64.09 | $0.00 | - | $64.09 |
+| Mechanical Hardware | - | $576.41 | $625.41 | - | - | $1201.82 |
 | Wiring Harnesses | $0.00 | - | $101.31 | - | - | $101.31 |
 
-**Subassembly Totals:** $2328.84 (per-subassembly pack rounding; differs from consolidated order totals) (34 unpriced line(s))
+**Subassembly Totals:** $2417.44 (per-subassembly pack rounding; differs from consolidated order totals) (21 unpriced line(s))
 
 
 ---
 
-## Grand Total (1 unit): **$2328.85**
+## Grand Total (1 unit): **$2417.45**
 
 
 ## Quantity Scaling
 
 | Quantity | Estimated Total |
 |----------|----------------|
-| 3 | $6871.55 |
-| 5 | $11422.18 |
-| 10 | $22801.36 |
-| 25 | $56963.33 |
+| 3 | $7137.35 |
+| 5 | $11865.18 |
+| 10 | $23687.36 |
+| 25 | $59178.33 |
 
 
 ## Pack Rounding & Stock
@@ -224,28 +224,15 @@ Base quantity: 1 unit(s)
 - GDVSHarness (assembly)
 - TempSenseHarness (assembly)
 - 1568A52 (mcmaster)
-- 1821A55 (mcmaster)
 - 5891T56 (mcmaster)
-- 6926K352 (mcmaster)
-- 6926K56 (mcmaster)
-- 7381K23 (mcmaster)
 - 90166A718 (mcmaster)
 - 90720A550 (mcmaster)
-- 91292A108 (mcmaster)
 - 91292A117 (mcmaster)
-- 91458A112 (mcmaster)
 - 91477A141 (mcmaster)
-- 92125A228 (mcmaster)
-- 94180A351 (mcmaster)
-- 96738A257 (mcmaster)
 - 0022011042 (mouser)
 - 08-50-0113 (mouser)
 - 544959-E (mouser)
-- REC30K-4812DZ (mouser)
-- RLP20-12H05MF2F (mouser)
 - SSW-110-01-F-D (mouser)
-- TBP01R2W-508-02BE (mouser)
-- TBP02R2W-381-08BE (mouser)
 - Jumper_2_Open (mouser)
 - IOBoard-Industrial (pcb)
 - DC Link Module Holder Spacer - Printed (sendcutsend)

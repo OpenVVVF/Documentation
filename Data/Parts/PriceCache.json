@@ -207,7 +207,7 @@
     "stock": "",
     "source": "mouser_cart_import",
     "url": "",
-    "last_updated": "2026-07-16T06:22:47.095194Z"
+    "last_updated": "2026-12-17T08:38:19.600149Z"
   },
   "sendcutsend:hw-c2-dclbb-a": {
     "vendor": "sendcutsend",
@@ -217,7 +217,7 @@
     "stock": "",
     "source": "sendcutsend_folder",
     "url": "",
-    "last_updated": "2026-12-17T06:36:25.603122Z"
+    "last_updated": "2026-12-17T09:13:24.436145Z"
   },
   "sendcutsend:hw-c2-pbb-a": {
     "vendor": "sendcutsend",
@@ -227,7 +227,7 @@
     "stock": "",
     "source": "sendcutsend_folder",
     "url": "",
-    "last_updated": "2026-12-17T06:36:25.603142Z"
+    "last_updated": "2026-12-17T09:13:24.436158Z"
   },
   "sendcutsend:hw-c2-bsp-a": {
     "vendor": "sendcutsend",
@@ -237,7 +237,7 @@
     "stock": "",
     "source": "sendcutsend_folder",
     "url": "",
-    "last_updated": "2026-12-17T06:36:25.603526Z"
+    "last_updated": "2026-12-17T09:13:24.436418Z"
   },
   "sendcutsend:hw-c2-chsp-a": {
     "vendor": "sendcutsend",
@@ -277,7 +277,7 @@
     "stock": "",
     "source": "mcmaster_order_import",
     "url": "",
-    "last_updated": "2026-07-16T05:31:50.481445Z"
+    "last_updated": "2026-12-17T08:28:00.988564Z"
   },
   "mcmaster:90225a102": {
     "vendor": "mcmaster",
@@ -287,7 +287,7 @@
     "stock": "",
     "source": "mcmaster_order_import",
     "url": "",
-    "last_updated": "2026-07-16T05:31:50.481492Z"
+    "last_updated": "2026-12-17T08:28:00.988570Z"
   },
   "mcmaster:91292a134": {
     "vendor": "mcmaster",
@@ -297,7 +297,7 @@
     "stock": "",
     "source": "mcmaster_order_import",
     "url": "",
-    "last_updated": "2026-07-16T05:31:50.481513Z"
+    "last_updated": "2026-12-17T08:28:00.988580Z"
   },
   "mcmaster:91294a220": {
     "vendor": "mcmaster",
@@ -317,7 +317,7 @@
     "stock": "",
     "source": "mcmaster_order_import",
     "url": "",
-    "last_updated": "2026-07-16T05:31:50.481544Z"
+    "last_updated": "2026-12-17T08:28:00.988590Z"
   },
   "mcmaster:91502a183": {
     "vendor": "mcmaster",
@@ -327,7 +327,7 @@
     "stock": "",
     "source": "mcmaster_order_import",
     "url": "",
-    "last_updated": "2026-07-16T05:31:50.481559Z"
+    "last_updated": "2026-12-17T08:28:00.988595Z"
   },
   "mcmaster:94669a190": {
     "vendor": "mcmaster",
@@ -337,7 +337,7 @@
     "stock": "",
     "source": "mcmaster_order_import",
     "url": "",
-    "last_updated": "2026-07-16T05:31:50.481574Z"
+    "last_updated": "2026-12-17T08:28:00.988610Z"
   },
   "mcmaster:94669a196": {
     "vendor": "mcmaster",
@@ -347,7 +347,7 @@
     "stock": "",
     "source": "mcmaster_order_import",
     "url": "",
-    "last_updated": "2026-07-16T05:31:50.481588Z"
+    "last_updated": "2026-12-17T08:28:00.988620Z"
   },
   "mcmaster:94669a199": {
     "vendor": "mcmaster",
@@ -357,7 +357,7 @@
     "stock": "",
     "source": "mcmaster_order_import",
     "url": "",
-    "last_updated": "2026-07-16T05:31:50.481602Z"
+    "last_updated": "2026-12-17T08:28:00.988624Z"
   },
   "mcmaster:94669a202": {
     "vendor": "mcmaster",
@@ -377,7 +377,7 @@
     "stock": "",
     "source": "mcmaster_order_import",
     "url": "",
-    "last_updated": "2026-07-16T05:31:50.481630Z"
+    "last_updated": "2026-12-17T08:28:00.988634Z"
   },
   "mcmaster:3m156058-nd": {
     "vendor": "mcmaster",
@@ -512,12 +512,12 @@
   "mitsubishi:cm600dy-24t": {
     "vendor": "mitsubishi",
     "part_number": "CM600DY-24T",
-    "unit_price": 323.5,
+    "unit_price": null,
     "currency": "USD",
     "stock": "",
-    "source": "manual",
+    "source": "mouser_eol",
     "url": "",
-    "last_updated": "2026-07-16T23:50:13.613500Z"
+    "last_updated": "2026-12-17T08:57:33.599695+00:00"
   },
   "digikey:la37s600s05km": {
     "vendor": "digikey",
@@ -572,12 +572,12 @@
   "mouser:cm600dy-24t": {
     "vendor": "mouser",
     "part_number": "CM600DY-24T",
-    "unit_price": 323.5,
+    "unit_price": null,
     "currency": "USD",
     "stock": "",
-    "source": "mouser_cart_import",
+    "source": "mouser_eol",
     "url": "",
-    "last_updated": "2026-07-17T01:45:29.776589Z"
+    "last_updated": "2026-12-17T08:57:33.599695+00:00"
   },
   "mouser:161-fdfnyd1-1105": {
     "vendor": "mouser",
@@ -1162,22 +1162,22 @@
   "mcmaster:1821a55": {
     "vendor": "mcmaster",
     "part_number": "1821A55",
-    "unit_price": null,
+    "unit_price": 7.13,
     "currency": "USD",
     "stock": "",
-    "source": "mcmaster_scrape",
-    "url": "https://www.mcmaster.com/1821A55/",
-    "last_updated": "2026-08-16T20:47:51.978299Z"
+    "source": "mcmaster_order_import",
+    "url": "",
+    "last_updated": "2026-12-17T08:28:00.988516Z"
   },
   "mcmaster:91458a112": {
     "vendor": "mcmaster",
     "part_number": "91458A112",
-    "unit_price": null,
+    "unit_price": 18.8,
     "currency": "USD",
     "stock": "",
-    "source": "mcmaster_scrape",
-    "url": "https://www.mcmaster.com/91458A112/",
-    "last_updated": "2026-08-16T20:47:52.157095Z"
+    "source": "mcmaster_order_import",
+    "url": "",
+    "last_updated": "2026-12-17T08:28:00.988585Z"
   },
   "sendcutsend:dc link module holder - 200v class": {
     "vendor": "sendcutsend",
@@ -1202,12 +1202,12 @@
   "mouser:951-gp1500-080-02": {
     "vendor": "mouser",
     "part_number": "951-GP1500-080-02",
-    "unit_price": 32.78,
+    "unit_price": 36.48,
     "currency": "USD",
     "stock": "",
-    "source": "manual",
+    "source": "mouser_cart_import",
     "url": "",
-    "last_updated": "2026-08-17T01:05:03.489517Z"
+    "last_updated": "2026-12-17T08:38:19.600164Z"
   },
   "sendcutsend:hw-c2-dclspcr-printed-a": {
     "vendor": "sendcutsend",
@@ -1232,62 +1232,62 @@
   "mcmaster:6926k352": {
     "vendor": "mcmaster",
     "part_number": "6926K352",
-    "unit_price": null,
+    "unit_price": 14.86,
     "currency": "USD",
     "stock": "",
-    "source": "mcmaster_scrape",
-    "url": "https://www.mcmaster.com/6926K352/",
-    "last_updated": "2026-08-17T03:54:51.572480Z"
+    "source": "mcmaster_order_import",
+    "url": "",
+    "last_updated": "2026-12-17T08:28:00.988543Z"
   },
   "mcmaster:6926k56": {
     "vendor": "mcmaster",
     "part_number": "6926K56",
-    "unit_price": null,
+    "unit_price": 7.0,
     "currency": "USD",
     "stock": "",
-    "source": "mcmaster_scrape",
-    "url": "https://www.mcmaster.com/6926K56/",
-    "last_updated": "2026-08-17T03:54:51.798703Z"
+    "source": "mcmaster_order_import",
+    "url": "",
+    "last_updated": "2026-12-17T08:28:00.988552Z"
   },
   "mcmaster:7381k23": {
     "vendor": "mcmaster",
     "part_number": "7381K23",
-    "unit_price": null,
+    "unit_price": 3.35,
     "currency": "USD",
     "stock": "",
-    "source": "mcmaster_scrape",
-    "url": "https://www.mcmaster.com/7381K23/",
-    "last_updated": "2026-08-17T03:54:52.021513Z"
+    "source": "mcmaster_order_import",
+    "url": "",
+    "last_updated": "2026-12-17T08:28:00.988558Z"
   },
   "mcmaster:91292a108": {
     "vendor": "mcmaster",
     "part_number": "91292A108",
-    "unit_price": null,
+    "unit_price": 9.69,
     "currency": "USD",
     "stock": "",
-    "source": "mcmaster_scrape",
-    "url": "https://www.mcmaster.com/91292A108/",
-    "last_updated": "2026-08-17T03:54:52.237669Z"
+    "source": "mcmaster_order_import",
+    "url": "",
+    "last_updated": "2026-12-17T08:28:00.988575Z"
   },
   "mcmaster:94180a351": {
     "vendor": "mcmaster",
     "part_number": "94180A351",
-    "unit_price": null,
+    "unit_price": 21.82,
     "currency": "USD",
     "stock": "",
-    "source": "mcmaster_scrape",
-    "url": "https://www.mcmaster.com/94180A351/",
-    "last_updated": "2026-08-17T03:54:52.453978Z"
+    "source": "mcmaster_order_import",
+    "url": "",
+    "last_updated": "2026-12-17T08:28:00.988605Z"
   },
   "mcmaster:96738a257": {
     "vendor": "mcmaster",
     "part_number": "96738A257",
-    "unit_price": null,
+    "unit_price": 4.19,
     "currency": "USD",
     "stock": "",
-    "source": "mcmaster_scrape",
-    "url": "https://www.mcmaster.com/96738A257/",
-    "last_updated": "2026-08-17T03:54:52.669675Z"
+    "source": "mcmaster_order_import",
+    "url": "",
+    "last_updated": "2026-12-17T08:28:00.988629Z"
   },
   "sendcutsend:hw-c3-dclbb-cnpl-a": {
     "vendor": "sendcutsend",
@@ -1402,12 +1402,12 @@
   "mcmaster:92125a228": {
     "vendor": "mcmaster",
     "part_number": "92125A228",
-    "unit_price": null,
+    "unit_price": 16.69,
     "currency": "USD",
     "stock": "",
-    "source": "mcmaster_scrape",
-    "url": "https://www.mcmaster.com/92125A228/",
-    "last_updated": "2026-08-23T22:13:12.486392Z"
+    "source": "mcmaster_order_import",
+    "url": "",
+    "last_updated": "2026-12-17T08:28:00.988600Z"
   },
   "sendcutsend:thermal pad cutting stencil": {
     "vendor": "sendcutsend",
@@ -1427,7 +1427,7 @@
     "stock": "",
     "source": "sendcutsend_folder",
     "url": "",
-    "last_updated": "2026-12-17T06:36:25.603603Z"
+    "last_updated": "2026-12-17T09:13:24.436426Z"
   },
   "sendcutsend:hw-c2-dclmh-30mm-printed-a": {
     "vendor": "sendcutsend",
@@ -1462,12 +1462,12 @@
   "mcmaster:94669a193": {
     "vendor": "mcmaster",
     "part_number": "94669A193",
-    "unit_price": null,
+    "unit_price": 1.76,
     "currency": "USD",
     "stock": "",
-    "source": "mcmaster_scrape",
-    "url": "https://www.mcmaster.com/94669A193/",
-    "last_updated": "2026-08-29T04:05:49.044659Z"
+    "source": "mcmaster_order_import",
+    "url": "",
+    "last_updated": "2026-12-17T08:28:00.988615Z"
   },
   "sendcutsend:dc link module holder spacer - printed (450v class)": {
     "vendor": "sendcutsend",
@@ -1612,12 +1612,12 @@
   "mouser:195c100": {
     "vendor": "mouser",
     "part_number": "195C100",
-    "unit_price": null,
+    "unit_price": 406.12,
     "currency": "USD",
     "stock": "",
-    "source": "unknown",
+    "source": "mouser_cart_import",
     "url": "",
-    "last_updated": "2026-09-05T09:25:14.525384Z"
+    "last_updated": "2026-12-17T08:57:33.599695+00:00"
   },
   "mouser:416201u00000g": {
     "vendor": "mouser",
@@ -1758,5 +1758,145 @@
     "source": "unknown",
     "url": "",
     "last_updated": "2026-12-17T04:20:35.199941Z"
+  },
+  "mouser:450lxw150mefr18x35": {
+    "vendor": "mouser",
+    "part_number": "450LXW150MEFR18X35",
+    "unit_price": 4.08,
+    "currency": "USD",
+    "stock": "",
+    "source": "mouser_cart_import",
+    "url": "",
+    "last_updated": "2026-12-17T08:54:52.136641Z"
+  },
+  "mouser:490-tbp01p1w-50802be": {
+    "vendor": "mouser",
+    "part_number": "490-TBP01P1W-50802BE",
+    "unit_price": 1.02,
+    "currency": "USD",
+    "stock": "",
+    "source": "mouser_cart_import",
+    "url": "",
+    "last_updated": "2026-12-17T08:38:19.600104Z"
+  },
+  "mouser:490-tbp01r2w-50802be": {
+    "vendor": "mouser",
+    "part_number": "490-TBP01R2W-50802BE",
+    "unit_price": 0.65,
+    "currency": "USD",
+    "stock": "",
+    "source": "mouser_cart_import",
+    "url": "",
+    "last_updated": "2026-12-17T08:38:19.600117Z"
+  },
+  "mouser:490-tbp02p1w-38108be": {
+    "vendor": "mouser",
+    "part_number": "490-TBP02P1W-38108BE",
+    "unit_price": 2.62,
+    "currency": "USD",
+    "stock": "",
+    "source": "mouser_cart_import",
+    "url": "",
+    "last_updated": "2026-12-17T08:38:19.600125Z"
+  },
+  "mouser:490-tbp02r2w-38108be": {
+    "vendor": "mouser",
+    "part_number": "490-TBP02R2W-38108BE",
+    "unit_price": 1.31,
+    "currency": "USD",
+    "stock": "",
+    "source": "mouser_cart_import",
+    "url": "",
+    "last_updated": "2026-12-17T08:38:19.600134Z"
+  },
+  "mouser:640-rlp20-12h05mf2f": {
+    "vendor": "mouser",
+    "part_number": "640-RLP20-12H05MF2F",
+    "unit_price": 0.98,
+    "currency": "USD",
+    "stock": "",
+    "source": "mouser_cart_import",
+    "url": "",
+    "last_updated": "2026-12-17T08:38:19.600142Z"
+  },
+  "mouser:919-rec30k-4812dz": {
+    "vendor": "mouser",
+    "part_number": "919-REC30K-4812DZ",
+    "unit_price": 27.8,
+    "currency": "USD",
+    "stock": "",
+    "source": "mouser_cart_import",
+    "url": "",
+    "last_updated": "2026-12-17T08:38:19.600157Z"
+  },
+  "mouser:la37s500s05km": {
+    "vendor": "mouser",
+    "part_number": "LA37S500S05KM",
+    "unit_price": 20.49,
+    "currency": "USD",
+    "stock": "",
+    "source": "mouser_cart_import",
+    "url": "",
+    "last_updated": "2026-12-17T08:54:52.136671Z"
+  },
+  "mouser:ff450r12ke7hpsa1": {
+    "vendor": "mouser",
+    "part_number": "FF450R12KE7HPSA1",
+    "unit_price": 154.71,
+    "currency": "USD",
+    "stock": "",
+    "source": "mouser_cart_import",
+    "url": "",
+    "last_updated": "2026-12-17T08:54:52.136654Z"
+  },
+  "mouser:ff800r12ke7hpsa1": {
+    "vendor": "mouser",
+    "part_number": "FF800R12KE7HPSA1",
+    "unit_price": 196.31,
+    "currency": "USD",
+    "stock": "",
+    "source": "mouser_cart_import",
+    "url": "",
+    "last_updated": "2026-12-17T08:54:52.136663Z"
+  },
+  "mouser:la37s600s05km": {
+    "vendor": "mouser",
+    "part_number": "LA37S600S05KM",
+    "unit_price": 20.49,
+    "currency": "USD",
+    "stock": "",
+    "source": "mouser_cart_import",
+    "url": "",
+    "last_updated": "2026-12-17T08:54:52.136679Z"
+  },
+  "mouser:ucs2d331mhd": {
+    "vendor": "mouser",
+    "part_number": "UCS2D331MHD",
+    "unit_price": 2.36,
+    "currency": "USD",
+    "stock": "",
+    "source": "mouser_cart_import",
+    "url": "",
+    "last_updated": "2026-12-17T08:54:52.136686Z"
+  },
+  "mouser:ucs2w680mhd": {
+    "vendor": "mouser",
+    "part_number": "UCS2W680MHD",
+    "unit_price": 2.45,
+    "currency": "USD",
+    "stock": "",
+    "source": "mouser_cart_import",
+    "url": "",
+    "last_updated": "2026-12-17T08:54:52.136692Z"
+  },
+  "mouser:546-195c100": {
+    "vendor": "mouser",
+    "part_number": "546-195C100",
+    "unit_price": 406.12,
+    "currency": "USD",
+    "stock": "",
+    "source": "mouser_cart_import",
+    "url": "",
+    "last_updated": "2026-12-17T08:57:33.599695+00:00"
   }
 }

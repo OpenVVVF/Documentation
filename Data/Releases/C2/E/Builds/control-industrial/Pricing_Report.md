@@ -1,6 +1,6 @@
 # Hardware BOM Pricing Report
 
-Generated: 2026-12-17T06:36:23.935307Z
+Generated: 2026-12-17T09:13:22.970783Z
 
 Base quantity: 1 unit(s)
 
@@ -45,9 +45,9 @@ Base quantity: 1 unit(s)
 | 6 |  | HW-C2-HW-MGJ2D121509MPC-R7-A | MGJ2D121509MPC-R7 | 580-MGJ2D121509MPCR7 | $6.7700 | $40.62 | mouser_cart_import |
 | 5 |  | HW-C2-HW-MM3Z3V0ST1G-A | MM3Z3V0ST1G | 863-MM3Z3V0ST1G | $0.1700 | $0.85 | mouser_cart_import |
 | 1 |  | HW-C2-HW-RD7-12S033R-A | RD7-12S033R | 737-RD7-12S033R | $6.7700 | $6.77 | mouser_cart_import |
-| 1 |  | HW-C2-HW-REC30K-4812DZ-A | REC30K-4812DZ |  | N/A | N/A | manual |
+| 1 |  | HW-C2-HW-REC30K-4812DZ-A | REC30K-4812DZ | 919-REC30K-4812DZ | $27.8000 | $27.80 | mouser_cart_import |
 | 3 |  | HW-C2-HW-RKE-1205S_H-A | RKE-1205S_H | 919-RKE-1205S/H | $5.1700 | $15.51 | mouser_cart_import |
-| 4 |  | HW-C2-HW-RLP20-12H05MF2F-A | RLP20-12H05MF2F |  | N/A | N/A | manual |
+| 4 |  | HW-C2-HW-RLP20-12H05MF2F-A | RLP20-12H05MF2F | 640-RLP20-12H05MF2F | $0.9800 | $3.92 | mouser_cart_import |
 | 2 |  | HW-C2-HW-S3N-A | S3N | 512-S3N | $0.6700 | $1.34 | mouser_cart_import |
 | 2 |  | HW-C2-HW-SSW-103-01-L-D-A | SSW-103-01-L-D | 200-SSW10301LD | $1.3400 | $2.68 | mouser_cart_import |
 | 1 |  | HW-C2-HW-SSW-104-01-L-D-A | SSW-104-01-L-D | 200-SSW10401LD | $1.6900 | $1.69 | mouser_cart_import |
@@ -56,8 +56,8 @@ Base quantity: 1 unit(s)
 | 1 |  | HW-C2-HW-STS41A-AWLB-R3-A | STS41A-AWLB-R3 | 403-STS41A-AWLB-R3 | $1.1300 | $1.13 | mouser_cart_import |
 | 6 |  | HW-C2-HW-STTH112A-A | STTH112A | 511-STTH112A | $0.5900 | $3.54 | mouser_cart_import |
 | 4 |  | HW-C2-HW-SZMMSZ4678T1G-A | SZMMSZ4678T1G | 863-SZMMSZ4678T1G | $0.4300 | $1.72 | mouser_cart_import |
-| 1 |  | HW-C2-HW-TBP01R2W-508-02BE-A | TBP01R2W-508-02BE |  | N/A | N/A | manual |
-| 6 |  | HW-C2-HW-TBP02R2W-381-08BE-A | TBP02R2W-381-08BE |  | N/A | N/A | manual |
+| 1 |  | HW-C2-HW-TBP01R2W-508-02BE-A | TBP01R2W-508-02BE | 490-TBP01R2W-50802BE | $0.6500 | $0.65 | mouser_cart_import |
+| 6 |  | HW-C2-HW-TBP02R2W-381-08BE-A | TBP02R2W-381-08BE | 490-TBP02R2W-38108BE | $1.3100 | $7.86 | mouser_cart_import |
 | 21 |  | HW-C2-HW-TESTPOINT-TH-RED-A | Testpoint TH, RED | 534-5000 | $0.2930 | $6.15 | mouser_cart_import |
 | 1 |  | HW-C2-HW-TPS389006ADJRTER-A | TPS389006ADJRTER | 595-TPS389006ADJRTER | $5.1000 | $5.10 | mouser_cart_import |
 | 2 |  | HW-C2-HW-TS40-66-50-R-260-SMT-TR-A | TS40-66-50-R-260-SMT-TR | 179-TS406650R260S | $0.4800 | $0.96 | mouser_cart_import |
@@ -80,7 +80,7 @@ Base quantity: 1 unit(s)
 | 2 |  | HW-C2-RES-2K-A | Thick Film Resistors - SMD 1210 2Kohms 0.5W 5% AEC-Q200 | 667-ERJ-P14J202U | $0.2300 | $0.46 | mouser_cart_import |
 | 2 |  | HW-C2-WH-JUMPER_2_OPEN-A | Jumper_2_Open |  | N/A | N/A | manual |
 
-**Mouser subtotal:** $348.84
+**Mouser subtotal:** $389.07
 
 
 ## PCB Fabrication
@@ -100,33 +100,29 @@ Base quantity: 1 unit(s)
 |---|---:|---:|---:|
 | Control Board | $200.76 | $25.24 | $226.00 |
 | Gate Driver | $124.21 | $11.66 | $135.87 |
-| IO Board-Industrial | $23.86 | $0.00 | $23.86 |
+| IO Board-Industrial | $64.09 | $0.00 | $64.09 |
 
-**Subassembly Totals:** $385.73 (per-subassembly pack rounding; differs from consolidated order totals) (7 unpriced line(s))
+**Subassembly Totals:** $425.96 (per-subassembly pack rounding; differs from consolidated order totals) (3 unpriced line(s))
 
 
 ---
 
-## Grand Total (1 unit): **$385.74**
+## Grand Total (1 unit): **$425.97**
 
 
 ## Quantity Scaling
 
 | Quantity | Estimated Total |
 |----------|----------------|
-| 3 | $1157.23 |
-| 5 | $1928.72 |
-| 10 | $3857.43 |
-| 25 | $9643.58 |
+| 3 | $1277.92 |
+| 5 | $2129.87 |
+| 10 | $4259.73 |
+| 25 | $10649.33 |
 
 
 ## Unknown / Missing Prices
 
-- REC30K-4812DZ (mouser)
-- RLP20-12H05MF2F (mouser)
 - SSW-110-01-F-D (mouser)
-- TBP01R2W-508-02BE (mouser)
-- TBP02R2W-381-08BE (mouser)
 - Jumper_2_Open (mouser)
 - IOBoard-Industrial (pcb)
 

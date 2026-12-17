@@ -6,56 +6,56 @@ Totals at qty 1:
 
 | Variant | Description | BOM lines | Total |
 |---|---|---:|---:|
-| 200v-automotive (default) | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 200 V · 35 mm capacitors / 600 A · CM600DY-24T + LA37S600S05KM | 126 | $2,398.55 |
+| 200v-automotive (default) | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 200 V · 35 mm capacitors / 800 A · FF800R12KE7 + LA37S600S05KM | 126 | $2,446.93 |
 | control-automotive | Control module only: ControlBoard + GateDriver + automotive IO board | 70 | $455.45 |
-| control-industrial | Control module only: ControlBoard + GateDriver + industrial IO board | 71 | $385.74 |
-| 200v-automotive-dcdc | Optional DC/DC module; adds only the choke pair | 127 | $2,398.55 |
-| 200v-automotive-450cm | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 200 V · 35 mm capacitors / 450 A · CM450DY-24T + LA37S500S05KM | 126 | $1,348.22 |
-| 200v-automotive-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 127 | $1,348.22 |
-| 200v-automotive-450ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 200 V · 35 mm capacitors / 450 A · FF450R12KE7 + LA37S500S05KM | 126 | $1,348.22 |
-| 200v-automotive-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 127 | $1,348.22 |
-| 200v-automotive-800ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 200 V · 35 mm capacitors / 800 A · FF800R12KE7 + LA37S600S05KM | 126 | $1,428.06 |
-| 200v-automotive-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 127 | $1,428.06 |
-| 450v | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 30 mm · 68 µF Nichicon / 600 A · CM600DY-24T + LA37S600S05KM | 126 | $2,483.88 |
-| 450v-dcdc | Optional DC/DC module; adds only the choke pair | 127 | $2,483.88 |
-| 450v-automotive-450cm | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 30 mm · 68 µF Nichicon / 450 A · CM450DY-24T + LA37S500S05KM | 126 | $1,433.54 |
-| 450v-automotive-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 127 | $1,433.54 |
-| 450v-automotive-450ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 30 mm · 68 µF Nichicon / 450 A · FF450R12KE7 + LA37S500S05KM | 126 | $1,433.54 |
-| 450v-automotive-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 127 | $1,433.54 |
-| 450v-automotive-800ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 30 mm · 68 µF Nichicon / 800 A · FF800R12KE7 + LA37S600S05KM | 126 | $1,513.38 |
-| 450v-automotive-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 127 | $1,513.38 |
-| 450v-150uf | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 35 mm · 150 µF Rubycon / 600 A · CM600DY-24T + LA37S600S05KM | 126 | $2,268.95 |
-| 450v-150uf-dcdc | Optional DC/DC module; adds only the choke pair | 127 | $2,268.95 |
-| 450v-150uf-automotive-450cm | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 35 mm · 150 µF Rubycon / 450 A · CM450DY-24T + LA37S500S05KM | 126 | $1,218.62 |
-| 450v-150uf-automotive-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 127 | $1,218.62 |
-| 450v-150uf-automotive-450ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 35 mm · 150 µF Rubycon / 450 A · FF450R12KE7 + LA37S500S05KM | 126 | $1,218.62 |
-| 450v-150uf-automotive-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 127 | $1,218.62 |
-| 450v-150uf-automotive-800ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 35 mm · 150 µF Rubycon / 800 A · FF800R12KE7 + LA37S600S05KM | 126 | $1,298.45 |
-| 450v-150uf-automotive-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 127 | $1,298.45 |
-| 200v-industrial | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 200 V · 35 mm capacitors / 600 A · CM600DY-24T + LA37S600S05KM | 127 | $2,328.85 |
-| 200v-industrial-dcdc | Optional DC/DC module; adds only the choke pair | 128 | $2,328.85 |
-| 200v-industrial-450cm | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 200 V · 35 mm capacitors / 450 A · CM450DY-24T + LA37S500S05KM | 127 | $1,278.51 |
-| 200v-industrial-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 128 | $1,278.51 |
-| 200v-industrial-450ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 200 V · 35 mm capacitors / 450 A · FF450R12KE7 + LA37S500S05KM | 127 | $1,278.51 |
-| 200v-industrial-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 128 | $1,278.51 |
-| 200v-industrial-800ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 200 V · 35 mm capacitors / 800 A · FF800R12KE7 + LA37S600S05KM | 127 | $1,358.35 |
-| 200v-industrial-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 128 | $1,358.35 |
-| 450v-industrial | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 30 mm · 68 µF Nichicon / 600 A · CM600DY-24T + LA37S600S05KM | 127 | $2,414.17 |
-| 450v-industrial-dcdc | Optional DC/DC module; adds only the choke pair | 128 | $2,414.17 |
-| 450v-industrial-450cm | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 30 mm · 68 µF Nichicon / 450 A · CM450DY-24T + LA37S500S05KM | 127 | $1,363.83 |
-| 450v-industrial-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 128 | $1,363.83 |
-| 450v-industrial-450ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 30 mm · 68 µF Nichicon / 450 A · FF450R12KE7 + LA37S500S05KM | 127 | $1,363.83 |
-| 450v-industrial-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 128 | $1,363.83 |
-| 450v-industrial-800ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 30 mm · 68 µF Nichicon / 800 A · FF800R12KE7 + LA37S600S05KM | 127 | $1,443.67 |
-| 450v-industrial-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 128 | $1,443.67 |
-| 450v-150uf-industrial | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 35 mm · 150 µF Rubycon / 600 A · CM600DY-24T + LA37S600S05KM | 127 | $2,199.25 |
-| 450v-150uf-industrial-dcdc | Optional DC/DC module; adds only the choke pair | 128 | $2,199.25 |
-| 450v-150uf-industrial-450cm | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 35 mm · 150 µF Rubycon / 450 A · CM450DY-24T + LA37S500S05KM | 127 | $1,148.91 |
-| 450v-150uf-industrial-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 128 | $1,148.91 |
-| 450v-150uf-industrial-450ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 35 mm · 150 µF Rubycon / 450 A · FF450R12KE7 + LA37S500S05KM | 127 | $1,148.91 |
-| 450v-150uf-industrial-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 128 | $1,148.91 |
-| 450v-150uf-industrial-800ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 35 mm · 150 µF Rubycon / 800 A · FF800R12KE7 + LA37S600S05KM | 127 | $1,228.75 |
-| 450v-150uf-industrial-800ff-dcdc | Optional DC/DC module; adds only the choke pair | 128 | $1,228.75 |
+| control-industrial | Control module only: ControlBoard + GateDriver + industrial IO board | 71 | $425.97 |
+| 200v-automotive-600a | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 200 V · 35 mm capacitors / 600 A · CM600DY-24T (EOL) + LA37S600S05KM | 126 | $1,858.00 |
+| 200v-automotive-600a-dcdc | Optional DC/DC module; adds only the choke pair | 127 | $2,670.24 |
+| 200v-automotive-450cm | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 200 V · 35 mm capacitors / 450 A · CM450DY-24T + LA37S500S05KM | 126 | $1,860.12 |
+| 200v-automotive-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 127 | $2,672.36 |
+| 200v-automotive-450ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 200 V · 35 mm capacitors / 450 A · FF450R12KE7 + LA37S500S05KM | 126 | $2,324.24 |
+| 200v-automotive-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 127 | $3,136.49 |
+| 200v-automotive-dcdc | Optional DC/DC module; adds only the choke pair | 127 | $3,259.16 |
+| 450v | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 30 mm · 68 µF Nichicon / 600 A · CM600DY-24T (EOL) + LA37S600S05KM | 126 | $1,953.88 |
+| 450v-dcdc | Optional DC/DC module; adds only the choke pair | 127 | $2,766.11 |
+| 450v-automotive-450cm | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 30 mm · 68 µF Nichicon / 450 A · CM450DY-24T + LA37S500S05KM | 126 | $1,955.99 |
+| 450v-automotive-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 127 | $2,768.24 |
+| 450v-automotive-450ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 30 mm · 68 µF Nichicon / 450 A · FF450R12KE7 + LA37S500S05KM | 126 | $2,420.12 |
+| 450v-automotive-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 127 | $3,232.36 |
+| 450v-automotive | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 30 mm · 68 µF Nichicon / 800 A · FF800R12KE7 + LA37S600S05KM | 126 | $2,542.80 |
+| 450v-automotive-dcdc | Optional DC/DC module; adds only the choke pair | 127 | $3,355.05 |
+| 450v-150uf | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 35 mm · 150 µF Rubycon / 600 A · CM600DY-24T (EOL) + LA37S600S05KM | 126 | $1,973.19 |
+| 450v-150uf-dcdc | Optional DC/DC module; adds only the choke pair | 127 | $2,785.43 |
+| 450v-150uf-automotive-450cm | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 35 mm · 150 µF Rubycon / 450 A · CM450DY-24T + LA37S500S05KM | 126 | $1,975.32 |
+| 450v-150uf-automotive-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 127 | $2,787.55 |
+| 450v-150uf-automotive-450ff | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 35 mm · 150 µF Rubycon / 450 A · FF450R12KE7 + LA37S500S05KM | 126 | $2,439.45 |
+| 450v-150uf-automotive-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 127 | $3,251.68 |
+| 450v-150uf-automotive | Full C2 inverter / Automotive (HW-C2-PCB-IOA-A) / 450 V · 35 mm · 150 µF Rubycon / 800 A · FF800R12KE7 + LA37S600S05KM | 126 | $2,562.12 |
+| 450v-150uf-automotive-dcdc | Optional DC/DC module; adds only the choke pair | 127 | $3,374.37 |
+| 200v-industrial-600a | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 200 V · 35 mm capacitors / 600 A · CM600DY-24T (EOL) + LA37S600S05KM | 127 | $1,828.52 |
+| 200v-industrial-600a-dcdc | Optional DC/DC module; adds only the choke pair | 128 | $2,640.76 |
+| 200v-industrial-450cm | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 200 V · 35 mm capacitors / 450 A · CM450DY-24T + LA37S500S05KM | 127 | $1,830.64 |
+| 200v-industrial-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 128 | $2,642.88 |
+| 200v-industrial-450ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 200 V · 35 mm capacitors / 450 A · FF450R12KE7 + LA37S500S05KM | 127 | $2,294.77 |
+| 200v-industrial-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 128 | $3,107.01 |
+| 200v-industrial | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 200 V · 35 mm capacitors / 800 A · FF800R12KE7 + LA37S600S05KM | 127 | $2,417.45 |
+| 200v-industrial-dcdc | Optional DC/DC module; adds only the choke pair | 128 | $3,229.69 |
+| 450v-industrial-600a | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 30 mm · 68 µF Nichicon / 600 A · CM600DY-24T (EOL) + LA37S600S05KM | 127 | $1,924.40 |
+| 450v-industrial-600a-dcdc | Optional DC/DC module; adds only the choke pair | 128 | $2,736.64 |
+| 450v-industrial-450cm | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 30 mm · 68 µF Nichicon / 450 A · CM450DY-24T + LA37S500S05KM | 127 | $1,926.52 |
+| 450v-industrial-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 128 | $2,738.76 |
+| 450v-industrial-450ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 30 mm · 68 µF Nichicon / 450 A · FF450R12KE7 + LA37S500S05KM | 127 | $2,390.65 |
+| 450v-industrial-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 128 | $3,202.89 |
+| 450v-industrial | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 30 mm · 68 µF Nichicon / 800 A · FF800R12KE7 + LA37S600S05KM | 127 | $2,513.33 |
+| 450v-industrial-dcdc | Optional DC/DC module; adds only the choke pair | 128 | $3,325.57 |
+| 450v-150uf-industrial-600a | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 35 mm · 150 µF Rubycon / 600 A · CM600DY-24T (EOL) + LA37S600S05KM | 127 | $1,943.72 |
+| 450v-150uf-industrial-600a-dcdc | Optional DC/DC module; adds only the choke pair | 128 | $2,755.96 |
+| 450v-150uf-industrial-450cm | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 35 mm · 150 µF Rubycon / 450 A · CM450DY-24T + LA37S500S05KM | 127 | $1,945.84 |
+| 450v-150uf-industrial-450cm-dcdc | Optional DC/DC module; adds only the choke pair | 128 | $2,758.08 |
+| 450v-150uf-industrial-450ff | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 35 mm · 150 µF Rubycon / 450 A · FF450R12KE7 + LA37S500S05KM | 127 | $2,409.97 |
+| 450v-150uf-industrial-450ff-dcdc | Optional DC/DC module; adds only the choke pair | 128 | $3,222.21 |
+| 450v-150uf-industrial | Full C2 inverter / Industrial (HW-C2-PCB-IOI-A) / 450 V · 35 mm · 150 µF Rubycon / 800 A · FF800R12KE7 + LA37S600S05KM | 127 | $2,532.65 |
+| 450v-150uf-industrial-dcdc | Optional DC/DC module; adds only the choke pair | 128 | $3,344.89 |
 
 ## Only in 200v-automotive (removed in control-automotive)
 
@@ -64,43 +64,43 @@ Totals at qty 1:
 | 8 | 0022011042 | 0022011042 | - | - | - |
 | 32 | 08-50-0113 | 08-50-0113 | - | - | - |
 | 2 | 1568A52 | 1568A52 | 1568A52 | - | - |
-| 1 | 1821A55 | 1821A55 | 1821A55 | - | - |
+| 1 | 1821A55 | 1821A55 | 1821A55 | $7.1300 | $7.13 |
 | 3 | 455-2266-ND | 455-2266-ND | 306-XHP-2 | $0.1000 | $0.30 |
 | 25 | 464762-E | 464762-E | 305-464762 | $0.3970 | $9.93 |
 | 5 | 544959-E | 544959-E | - | - | - |
 | 1 | 5891T56 | 5891T56 | 5891T56 | - | - |
-| 8 | 6926K352 | 6926K352 | 6926K352 | - | - |
-| 5 | 6926K56 | 6926K56 | 6926K56 | - | - |
-| 1 | 7381K23 | 7381K23 | 7381K23 | - | - |
+| 8 | 6926K352 | 6926K352 | 6926K352 | $14.8600 | $118.88 |
+| 5 | 6926K56 | 6926K56 | 6926K56 | $7.0000 | $35.00 |
+| 1 | 7381K23 | 7381K23 | 7381K23 | $3.3500 | $3.35 |
 | 8 | 90128A232 | 90128A232 | 90128A232 | $10.5500 | $10.55 |
 | 6 | 90166A718 | 90166A718 | 90166A718 | - | - |
 | 5 | 90225A102 | 90225A102 | 90225A102 | $12.8000 | $12.80 |
 | 14 | 90720A550 | 90720A550 | 90720A550 | - | - |
-| 4 | 91292A108 | 91292A108 | 91292A108 | - | - |
+| 4 | 91292A108 | 91292A108 | 91292A108 | $9.6900 | $38.76 |
 | 1 | 91292A117 | 91292A117 | 91292A117 | - | - |
 | 18 | 91292A134 | 91292A134 | 91292A134 | $11.7200 | $11.72 |
-| 1 | 91458A112 | 91458A112 | 91458A112 | - | - |
+| 1 | 91458A112 | 91458A112 | 91458A112 | $18.8000 | $18.80 |
 | 1 | 91477A141 | 91477A141 | 91477A141 | - | - |
 | 6 | 91502A180 | 91502A180 | 91502A180 | $19.6500 | $19.65 |
 | 6 | 91502A183 | 91502A183 | 91502A183 | $17.2700 | $17.27 |
-| 4 | 92125A228 | 92125A228 | 92125A228 | - | - |
-| 4 | 94180A351 | 94180A351 | 94180A351 | - | - |
+| 4 | 92125A228 | 92125A228 | 92125A228 | $16.6900 | $66.76 |
+| 4 | 94180A351 | 94180A351 | 94180A351 | $21.8200 | $87.28 |
 | 6 | 94669A190 | 94669A190 | 94669A190 | $1.3900 | $8.34 |
 | 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
 | 12 | 94669A199 | 94669A199 | 94669A199 | $3.1000 | $37.20 |
-| 1 | 951-GP1500-080-02 | Bergquist GP1500 thermal gap pad, 80x80mm | 951-GP1500-080-02 | $32.7800 | $32.78 |
-| 12 | 96738A257 | 96738A257 | 96738A257 | - | - |
+| 1 | 951-GP1500-080-02 | Bergquist GP1500 thermal gap pad, 80x80mm | 951-GP1500-080-02 | $36.4800 | $36.48 |
+| 12 | 96738A257 | 96738A257 | 96738A257 | $4.1900 | $50.28 |
 | 8 | 9774030592R | 9774030592R | 710-9774030592R | $1.5700 | $12.56 |
 | 25 | 98044A224 | 98044A224 | 98044A224 | $14.8800 | $14.88 |
 | 12 | B58031U9254M062 | B58031U9254M062 | 871-B58031U9254M062 | $4.6500 | $55.80 |
 | 1 | CapacitorTempSenseHarness | CapacitorTempSenseHarness | - | - | - |
-| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | $323.5000 | $970.50 |
 | 4 | CurrentSenseHarness | CurrentSenseHarness | - | - | - |
 | 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | - | - |
 | 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | - | - |
 | 1 | DCBusCapacitorBoard | DCBusCapacitorBoard | DCBusCapacitorBoard | $7.5400 | $7.54 |
 | 1 | DCBusFilter | DCBusFilter | DCBusFilter | $8.4400 | $8.44 |
 | 12 | FDFNYD1-110(5) | FDFNYD1-110(5) | 161-FDFNYD1-1105 | $0.4800 | $5.76 |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
 | 1 | GDVSHarness | GDVSHarness | - | - | - |
 | 1 | HW-C2-BSP-A | HW-C2-BSP-A | HW-C2-BSP-A | $207.5400 | $207.54 |
 | 1 | HW-C2-CHSP-B | HW-C2-CHSP-B | HW-C2-CHSP-B | $42.6400 | $42.64 |
@@ -129,10 +129,10 @@ Totals at qty 1:
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | - | - |
-| 1 | REC30K-4812DZ | REC30K-4812DZ | - | - | - |
-| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | - | - | - |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | - | - | - |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | - | - | - |
+| 1 | REC30K-4812DZ | REC30K-4812DZ | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
 
 ## Only in 200v-automotive (removed in control-industrial)
 
@@ -141,39 +141,38 @@ Totals at qty 1:
 | 8 | 0022011042 | 0022011042 | - | - | - |
 | 32 | 08-50-0113 | 08-50-0113 | - | - | - |
 | 2 | 1568A52 | 1568A52 | 1568A52 | - | - |
-| 1 | 1821A55 | 1821A55 | 1821A55 | - | - |
+| 1 | 1821A55 | 1821A55 | 1821A55 | $7.1300 | $7.13 |
 | 3 | 455-2266-ND | 455-2266-ND | 306-XHP-2 | $0.1000 | $0.30 |
 | 25 | 464762-E | 464762-E | 305-464762 | $0.3970 | $9.93 |
 | 5 | 544959-E | 544959-E | - | - | - |
 | 1 | 5891T56 | 5891T56 | 5891T56 | - | - |
-| 8 | 6926K352 | 6926K352 | 6926K352 | - | - |
-| 5 | 6926K56 | 6926K56 | 6926K56 | - | - |
-| 1 | 7381K23 | 7381K23 | 7381K23 | - | - |
+| 8 | 6926K352 | 6926K352 | 6926K352 | $14.8600 | $118.88 |
+| 5 | 6926K56 | 6926K56 | 6926K56 | $7.0000 | $35.00 |
+| 1 | 7381K23 | 7381K23 | 7381K23 | $3.3500 | $3.35 |
 | 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
 | 8 | 90128A232 | 90128A232 | 90128A232 | $10.5500 | $10.55 |
 | 6 | 90166A718 | 90166A718 | 90166A718 | - | - |
 | 5 | 90225A102 | 90225A102 | 90225A102 | $12.8000 | $12.80 |
 | 14 | 90720A550 | 90720A550 | 90720A550 | - | - |
-| 4 | 91292A108 | 91292A108 | 91292A108 | - | - |
+| 4 | 91292A108 | 91292A108 | 91292A108 | $9.6900 | $38.76 |
 | 1 | 91292A117 | 91292A117 | 91292A117 | - | - |
 | 18 | 91292A134 | 91292A134 | 91292A134 | $11.7200 | $11.72 |
-| 1 | 91458A112 | 91458A112 | 91458A112 | - | - |
+| 1 | 91458A112 | 91458A112 | 91458A112 | $18.8000 | $18.80 |
 | 1 | 91477A141 | 91477A141 | 91477A141 | - | - |
 | 6 | 91502A180 | 91502A180 | 91502A180 | $19.6500 | $19.65 |
 | 6 | 91502A183 | 91502A183 | 91502A183 | $17.2700 | $17.27 |
-| 4 | 92125A228 | 92125A228 | 92125A228 | - | - |
-| 4 | 94180A351 | 94180A351 | 94180A351 | - | - |
+| 4 | 92125A228 | 92125A228 | 92125A228 | $16.6900 | $66.76 |
+| 4 | 94180A351 | 94180A351 | 94180A351 | $21.8200 | $87.28 |
 | 6 | 94669A190 | 94669A190 | 94669A190 | $1.3900 | $8.34 |
 | 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
 | 12 | 94669A199 | 94669A199 | 94669A199 | $3.1000 | $37.20 |
-| 1 | 951-GP1500-080-02 | Bergquist GP1500 thermal gap pad, 80x80mm | 951-GP1500-080-02 | $32.7800 | $32.78 |
-| 12 | 96738A257 | 96738A257 | 96738A257 | - | - |
+| 1 | 951-GP1500-080-02 | Bergquist GP1500 thermal gap pad, 80x80mm | 951-GP1500-080-02 | $36.4800 | $36.48 |
+| 12 | 96738A257 | 96738A257 | 96738A257 | $4.1900 | $50.28 |
 | 8 | 9774030592R | 9774030592R | 710-9774030592R | $1.5700 | $12.56 |
 | 25 | 98044A224 | 98044A224 | 98044A224 | $14.8800 | $14.88 |
 | 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
 | 12 | B58031U9254M062 | B58031U9254M062 | 871-B58031U9254M062 | $4.6500 | $55.80 |
 | 1 | CapacitorTempSenseHarness | CapacitorTempSenseHarness | - | - | - |
-| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | $323.5000 | $970.50 |
 | 4 | CurrentSenseHarness | CurrentSenseHarness | - | - | - |
 | 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | - | - |
 | 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | - | - |
@@ -181,6 +180,7 @@ Totals at qty 1:
 | 1 | DCBusFilter | DCBusFilter | DCBusFilter | $8.4400 | $8.44 |
 | 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
 | 12 | FDFNYD1-110(5) | FDFNYD1-110(5) | 161-FDFNYD1-1105 | $0.4800 | $5.76 |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
 | 1 | GDVSHarness | GDVSHarness | - | - | - |
 | 1 | HW-C2-BSP-A | HW-C2-BSP-A | HW-C2-BSP-A | $207.5400 | $207.54 |
 | 1 | HW-C2-CHSP-B | HW-C2-CHSP-B | HW-C2-CHSP-B | $42.6400 | $42.64 |
@@ -208,100 +208,101 @@ Totals at qty 1:
 | BTS462TATMA1 | 5 | 4 |
 | DRDNB21D-7 | 1 | 2 |
 
-## Only in 200v-automotive-dcdc
+## Only in 200v-automotive-600a
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 2 | 195C100 | 195C100 | 195C100 | - | - |
+| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | - | - |
+
+## Only in 200v-automotive (removed in 200v-automotive-600a)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
+
+## Only in 200v-automotive-600a-dcdc
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 2 | 195C100 | 195C100 | 195C100 | $406.1200 | $812.24 |
+| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | - | - |
+
+## Only in 200v-automotive (removed in 200v-automotive-600a-dcdc)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
 
 ## Only in 200v-automotive-450cm
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | - | - |
-| 4 | LA37S500S05KM | LA37S500S05KM | - | - | - |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
 
 ## Only in 200v-automotive (removed in 200v-automotive-450cm)
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
 | 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
 
 ## Only in 200v-automotive-450cm-dcdc
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 2 | 195C100 | 195C100 | 195C100 | - | - |
+| 2 | 195C100 | 195C100 | 195C100 | $406.1200 | $812.24 |
 | 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | - | - |
-| 4 | LA37S500S05KM | LA37S500S05KM | - | - | - |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
 
 ## Only in 200v-automotive (removed in 200v-automotive-450cm-dcdc)
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
 | 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
 
 ## Only in 200v-automotive-450ff
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | - | - |
-| 4 | LA37S500S05KM | LA37S500S05KM | - | - | - |
+| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7HPSA1 | $154.7100 | $464.13 |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
 
 ## Only in 200v-automotive (removed in 200v-automotive-450ff)
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
 | 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
 
 ## Only in 200v-automotive-450ff-dcdc
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 2 | 195C100 | 195C100 | 195C100 | - | - |
-| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | - | - |
-| 4 | LA37S500S05KM | LA37S500S05KM | - | - | - |
+| 2 | 195C100 | 195C100 | 195C100 | $406.1200 | $812.24 |
+| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7HPSA1 | $154.7100 | $464.13 |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
 
 ## Only in 200v-automotive (removed in 200v-automotive-450ff-dcdc)
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
 | 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
 
-## Only in 200v-automotive-800ff
+## Only in 200v-automotive-dcdc
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | - | - |
-
-## Only in 200v-automotive (removed in 200v-automotive-800ff)
-
-| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
-|---:|---|---|---|---:|---:|
-| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | $323.5000 | $970.50 |
-
-## Only in 200v-automotive-800ff-dcdc
-
-| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
-|---:|---|---|---|---:|---:|
-| 2 | 195C100 | 195C100 | 195C100 | - | - |
-| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | - | - |
-
-## Only in 200v-automotive (removed in 200v-automotive-800ff-dcdc)
-
-| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
-|---:|---|---|---|---:|---:|
-| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | $323.5000 | $970.50 |
+| 2 | 195C100 | 195C100 | 195C100 | $406.1200 | $812.24 |
 
 ## Only in 450v
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 6 | 94669A193 | 94669A193 | 94669A193 | - | - |
+| 6 | 94669A193 | 94669A193 | 94669A193 | $1.7600 | $10.56 |
+| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | - | - |
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | - | - |
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | - | - |
 | 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
@@ -313,6 +314,7 @@ Totals at qty 1:
 | 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
 | 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | - | - |
 | 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | - | - |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
 | 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
 
 ## Quantity differences (200v-automotive -> 450v)
@@ -325,8 +327,9 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 2 | 195C100 | 195C100 | 195C100 | - | - |
-| 6 | 94669A193 | 94669A193 | 94669A193 | - | - |
+| 2 | 195C100 | 195C100 | 195C100 | $406.1200 | $812.24 |
+| 6 | 94669A193 | 94669A193 | 94669A193 | $1.7600 | $10.56 |
+| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | - | - |
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | - | - |
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | - | - |
 | 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
@@ -338,6 +341,7 @@ Totals at qty 1:
 | 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
 | 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | - | - |
 | 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | - | - |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
 | 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
 
 ## Quantity differences (200v-automotive -> 450v-dcdc)
@@ -350,11 +354,11 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 6 | 94669A193 | 94669A193 | 94669A193 | - | - |
+| 6 | 94669A193 | 94669A193 | 94669A193 | $1.7600 | $10.56 |
 | 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | - | - |
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | - | - |
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | - | - |
-| 4 | LA37S500S05KM | LA37S500S05KM | - | - | - |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
 | 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
 
 ## Only in 200v-automotive (removed in 450v-automotive-450cm)
@@ -362,9 +366,9 @@ Totals at qty 1:
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
-| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | $323.5000 | $970.50 |
 | 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | - | - |
 | 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | - | - |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
 | 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
 | 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
 
@@ -378,12 +382,12 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 2 | 195C100 | 195C100 | 195C100 | - | - |
-| 6 | 94669A193 | 94669A193 | 94669A193 | - | - |
+| 2 | 195C100 | 195C100 | 195C100 | $406.1200 | $812.24 |
+| 6 | 94669A193 | 94669A193 | 94669A193 | $1.7600 | $10.56 |
 | 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | - | - |
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | - | - |
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | - | - |
-| 4 | LA37S500S05KM | LA37S500S05KM | - | - | - |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
 | 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
 
 ## Only in 200v-automotive (removed in 450v-automotive-450cm-dcdc)
@@ -391,9 +395,9 @@ Totals at qty 1:
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
-| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | $323.5000 | $970.50 |
 | 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | - | - |
 | 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | - | - |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
 | 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
 | 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
 
@@ -407,11 +411,11 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 6 | 94669A193 | 94669A193 | 94669A193 | - | - |
+| 6 | 94669A193 | 94669A193 | 94669A193 | $1.7600 | $10.56 |
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | - | - |
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | - | - |
-| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | - | - |
-| 4 | LA37S500S05KM | LA37S500S05KM | - | - | - |
+| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7HPSA1 | $154.7100 | $464.13 |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
 | 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
 
 ## Only in 200v-automotive (removed in 450v-automotive-450ff)
@@ -419,9 +423,9 @@ Totals at qty 1:
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
-| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | $323.5000 | $970.50 |
 | 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | - | - |
 | 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | - | - |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
 | 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
 | 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
 
@@ -435,12 +439,12 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 2 | 195C100 | 195C100 | 195C100 | - | - |
-| 6 | 94669A193 | 94669A193 | 94669A193 | - | - |
+| 2 | 195C100 | 195C100 | 195C100 | $406.1200 | $812.24 |
+| 6 | 94669A193 | 94669A193 | 94669A193 | $1.7600 | $10.56 |
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | - | - |
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | - | - |
-| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | - | - |
-| 4 | LA37S500S05KM | LA37S500S05KM | - | - | - |
+| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7HPSA1 | $154.7100 | $464.13 |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
 | 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
 
 ## Only in 200v-automotive (removed in 450v-automotive-450ff-dcdc)
@@ -448,9 +452,9 @@ Totals at qty 1:
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
-| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | $323.5000 | $970.50 |
 | 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | - | - |
 | 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | - | - |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
 | 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
 | 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
 
@@ -460,56 +464,52 @@ Totals at qty 1:
 |---|---:|---:|
 | 98044A224 | 25 | 50 |
 
-## Only in 450v-automotive-800ff
+## Only in 450v-automotive
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 6 | 94669A193 | 94669A193 | 94669A193 | - | - |
+| 6 | 94669A193 | 94669A193 | 94669A193 | $1.7600 | $10.56 |
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | - | - |
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | - | - |
-| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | - | - |
 | 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
 
-## Only in 200v-automotive (removed in 450v-automotive-800ff)
+## Only in 200v-automotive (removed in 450v-automotive)
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
-| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | $323.5000 | $970.50 |
 | 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | - | - |
 | 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | - | - |
 | 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
 
-## Quantity differences (200v-automotive -> 450v-automotive-800ff)
+## Quantity differences (200v-automotive -> 450v-automotive)
 
-| Designation | 200v-automotive qty | 450v-automotive-800ff qty |
+| Designation | 200v-automotive qty | 450v-automotive qty |
 |---|---:|---:|
 | 98044A224 | 25 | 50 |
 
-## Only in 450v-automotive-800ff-dcdc
+## Only in 450v-automotive-dcdc
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 2 | 195C100 | 195C100 | 195C100 | - | - |
-| 6 | 94669A193 | 94669A193 | 94669A193 | - | - |
+| 2 | 195C100 | 195C100 | 195C100 | $406.1200 | $812.24 |
+| 6 | 94669A193 | 94669A193 | 94669A193 | $1.7600 | $10.56 |
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | - | - |
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | - | - |
-| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | - | - |
 | 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
 
-## Only in 200v-automotive (removed in 450v-automotive-800ff-dcdc)
+## Only in 200v-automotive (removed in 450v-automotive-dcdc)
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
-| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | $323.5000 | $970.50 |
 | 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | - | - |
 | 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | - | - |
 | 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
 
-## Quantity differences (200v-automotive -> 450v-automotive-800ff-dcdc)
+## Quantity differences (200v-automotive -> 450v-automotive-dcdc)
 
-| Designation | 200v-automotive qty | 450v-automotive-800ff-dcdc qty |
+| Designation | 200v-automotive qty | 450v-automotive-dcdc qty |
 |---|---:|---:|
 | 98044A224 | 25 | 50 |
 
@@ -517,40 +517,44 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | - | - | - |
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | $4.0800 | $244.80 |
+| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | - | - |
 
 ## Only in 200v-automotive (removed in 450v-150uf)
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
 | 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
 
 ## Only in 450v-150uf-dcdc
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 2 | 195C100 | 195C100 | 195C100 | - | - |
-| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | - | - | - |
+| 2 | 195C100 | 195C100 | 195C100 | $406.1200 | $812.24 |
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | $4.0800 | $244.80 |
+| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | - | - |
 
 ## Only in 200v-automotive (removed in 450v-150uf-dcdc)
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
 | 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
 
 ## Only in 450v-150uf-automotive-450cm
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | - | - | - |
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | $4.0800 | $244.80 |
 | 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | - | - |
-| 4 | LA37S500S05KM | LA37S500S05KM | - | - | - |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
 
 ## Only in 200v-automotive (removed in 450v-150uf-automotive-450cm)
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
 | 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
 | 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
 
@@ -558,16 +562,16 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 2 | 195C100 | 195C100 | 195C100 | - | - |
-| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | - | - | - |
+| 2 | 195C100 | 195C100 | 195C100 | $406.1200 | $812.24 |
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | $4.0800 | $244.80 |
 | 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | - | - |
-| 4 | LA37S500S05KM | LA37S500S05KM | - | - | - |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
 
 ## Only in 200v-automotive (removed in 450v-150uf-automotive-450cm-dcdc)
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
 | 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
 | 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
 
@@ -575,15 +579,15 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | - | - | - |
-| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | - | - |
-| 4 | LA37S500S05KM | LA37S500S05KM | - | - | - |
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | $4.0800 | $244.80 |
+| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7HPSA1 | $154.7100 | $464.13 |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
 
 ## Only in 200v-automotive (removed in 450v-150uf-automotive-450ff)
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
 | 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
 | 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
 
@@ -591,57 +595,238 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 2 | 195C100 | 195C100 | 195C100 | - | - |
-| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | - | - | - |
-| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | - | - |
-| 4 | LA37S500S05KM | LA37S500S05KM | - | - | - |
+| 2 | 195C100 | 195C100 | 195C100 | $406.1200 | $812.24 |
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | $4.0800 | $244.80 |
+| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7HPSA1 | $154.7100 | $464.13 |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
 
 ## Only in 200v-automotive (removed in 450v-150uf-automotive-450ff-dcdc)
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | $323.5000 | $970.50 |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
 | 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
 | 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
 
-## Only in 450v-150uf-automotive-800ff
+## Only in 450v-150uf-automotive
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | - | - | - |
-| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | - | - |
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | $4.0800 | $244.80 |
 
-## Only in 200v-automotive (removed in 450v-150uf-automotive-800ff)
+## Only in 200v-automotive (removed in 450v-150uf-automotive)
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | $323.5000 | $970.50 |
 | 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
 
-## Only in 450v-150uf-automotive-800ff-dcdc
+## Only in 450v-150uf-automotive-dcdc
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 2 | 195C100 | 195C100 | 195C100 | - | - |
-| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | - | - | - |
-| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | - | - |
+| 2 | 195C100 | 195C100 | 195C100 | $406.1200 | $812.24 |
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | $4.0800 | $244.80 |
 
-## Only in 200v-automotive (removed in 450v-150uf-automotive-800ff-dcdc)
+## Only in 200v-automotive (removed in 450v-150uf-automotive-dcdc)
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | $323.5000 | $970.50 |
 | 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
+
+## Only in 200v-industrial-600a
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | - | - |
+| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | - | - |
+| 1 | REC30K-4812DZ | REC30K-4812DZ | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
+
+## Only in 200v-automotive (removed in 200v-industrial-600a)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
+| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
+| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
+| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | - | - |
+
+## Quantity differences (200v-automotive -> 200v-industrial-600a)
+
+| Designation | 200v-automotive qty | 200v-industrial-600a qty |
+|---|---:|---:|
+| 100nF | 70 | 71 |
+| BTS462TATMA1 | 5 | 4 |
+| DRDNB21D-7 | 1 | 2 |
+
+## Only in 200v-industrial-600a-dcdc
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 2 | 195C100 | 195C100 | 195C100 | $406.1200 | $812.24 |
+| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | - | - |
+| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | - | - |
+| 1 | REC30K-4812DZ | REC30K-4812DZ | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
+
+## Only in 200v-automotive (removed in 200v-industrial-600a-dcdc)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
+| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
+| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
+| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | - | - |
+
+## Quantity differences (200v-automotive -> 200v-industrial-600a-dcdc)
+
+| Designation | 200v-automotive qty | 200v-industrial-600a-dcdc qty |
+|---|---:|---:|
+| 100nF | 70 | 71 |
+| BTS462TATMA1 | 5 | 4 |
+| DRDNB21D-7 | 1 | 2 |
+
+## Only in 200v-industrial-450cm
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | - | - |
+| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | - | - |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
+| 1 | REC30K-4812DZ | REC30K-4812DZ | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
+
+## Only in 200v-automotive (removed in 200v-industrial-450cm)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
+| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
+| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
+| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | - | - |
+| 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
+
+## Quantity differences (200v-automotive -> 200v-industrial-450cm)
+
+| Designation | 200v-automotive qty | 200v-industrial-450cm qty |
+|---|---:|---:|
+| 100nF | 70 | 71 |
+| BTS462TATMA1 | 5 | 4 |
+| DRDNB21D-7 | 1 | 2 |
+
+## Only in 200v-industrial-450cm-dcdc
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 2 | 195C100 | 195C100 | 195C100 | $406.1200 | $812.24 |
+| 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | - | - |
+| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | - | - |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
+| 1 | REC30K-4812DZ | REC30K-4812DZ | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
+
+## Only in 200v-automotive (removed in 200v-industrial-450cm-dcdc)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
+| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
+| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
+| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | - | - |
+| 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
+
+## Quantity differences (200v-automotive -> 200v-industrial-450cm-dcdc)
+
+| Designation | 200v-automotive qty | 200v-industrial-450cm-dcdc qty |
+|---|---:|---:|
+| 100nF | 70 | 71 |
+| BTS462TATMA1 | 5 | 4 |
+| DRDNB21D-7 | 1 | 2 |
+
+## Only in 200v-industrial-450ff
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7HPSA1 | $154.7100 | $464.13 |
+| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | - | - |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
+| 1 | REC30K-4812DZ | REC30K-4812DZ | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
+
+## Only in 200v-automotive (removed in 200v-industrial-450ff)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
+| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
+| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
+| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | - | - |
+| 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
+
+## Quantity differences (200v-automotive -> 200v-industrial-450ff)
+
+| Designation | 200v-automotive qty | 200v-industrial-450ff qty |
+|---|---:|---:|
+| 100nF | 70 | 71 |
+| BTS462TATMA1 | 5 | 4 |
+| DRDNB21D-7 | 1 | 2 |
+
+## Only in 200v-industrial-450ff-dcdc
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 2 | 195C100 | 195C100 | 195C100 | $406.1200 | $812.24 |
+| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7HPSA1 | $154.7100 | $464.13 |
+| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | - | - |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
+| 1 | REC30K-4812DZ | REC30K-4812DZ | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
+
+## Only in 200v-automotive (removed in 200v-industrial-450ff-dcdc)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
+| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
+| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
+| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | - | - |
+| 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
+
+## Quantity differences (200v-automotive -> 200v-industrial-450ff-dcdc)
+
+| Designation | 200v-automotive qty | 200v-industrial-450ff-dcdc qty |
+|---|---:|---:|
+| 100nF | 70 | 71 |
+| BTS462TATMA1 | 5 | 4 |
+| DRDNB21D-7 | 1 | 2 |
 
 ## Only in 200v-industrial
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | - | - |
-| 1 | REC30K-4812DZ | REC30K-4812DZ | - | - | - |
-| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | - | - | - |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | - | - | - |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | - | - | - |
+| 1 | REC30K-4812DZ | REC30K-4812DZ | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
 
 ## Only in 200v-automotive (removed in 200v-industrial)
 
@@ -664,12 +849,12 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 2 | 195C100 | 195C100 | 195C100 | - | - |
+| 2 | 195C100 | 195C100 | 195C100 | $406.1200 | $812.24 |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | - | - |
-| 1 | REC30K-4812DZ | REC30K-4812DZ | - | - | - |
-| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | - | - | - |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | - | - | - |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | - | - | - |
+| 1 | REC30K-4812DZ | REC30K-4812DZ | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
 
 ## Only in 200v-automotive (removed in 200v-industrial-dcdc)
 
@@ -688,188 +873,242 @@ Totals at qty 1:
 | BTS462TATMA1 | 5 | 4 |
 | DRDNB21D-7 | 1 | 2 |
 
-## Only in 200v-industrial-450cm
+## Only in 450v-industrial-600a
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
+| 6 | 94669A193 | 94669A193 | 94669A193 | $1.7600 | $10.56 |
+| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | - | - |
+| 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | - | - |
+| 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | - | - |
+| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | - | - |
+| 1 | REC30K-4812DZ | REC30K-4812DZ | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
+| 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
+
+## Only in 200v-automotive (removed in 450v-industrial-600a)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
+| 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
+| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
+| 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | - | - |
+| 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | - | - |
+| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
+| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | - | - |
+| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
+
+## Quantity differences (200v-automotive -> 450v-industrial-600a)
+
+| Designation | 200v-automotive qty | 450v-industrial-600a qty |
+|---|---:|---:|
+| 100nF | 70 | 71 |
+| 98044A224 | 25 | 50 |
+| BTS462TATMA1 | 5 | 4 |
+| DRDNB21D-7 | 1 | 2 |
+
+## Only in 450v-industrial-600a-dcdc
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 2 | 195C100 | 195C100 | 195C100 | $406.1200 | $812.24 |
+| 6 | 94669A193 | 94669A193 | 94669A193 | $1.7600 | $10.56 |
+| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | - | - |
+| 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | - | - |
+| 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | - | - |
+| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | - | - |
+| 1 | REC30K-4812DZ | REC30K-4812DZ | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
+| 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
+
+## Only in 200v-automotive (removed in 450v-industrial-600a-dcdc)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
+| 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
+| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
+| 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | - | - |
+| 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | - | - |
+| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
+| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | - | - |
+| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
+
+## Quantity differences (200v-automotive -> 450v-industrial-600a-dcdc)
+
+| Designation | 200v-automotive qty | 450v-industrial-600a-dcdc qty |
+|---|---:|---:|
+| 100nF | 70 | 71 |
+| 98044A224 | 25 | 50 |
+| BTS462TATMA1 | 5 | 4 |
+| DRDNB21D-7 | 1 | 2 |
+
+## Only in 450v-industrial-450cm
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 6 | 94669A193 | 94669A193 | 94669A193 | $1.7600 | $10.56 |
 | 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | - | - |
+| 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | - | - |
+| 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | - | - |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | - | - |
-| 4 | LA37S500S05KM | LA37S500S05KM | - | - | - |
-| 1 | REC30K-4812DZ | REC30K-4812DZ | - | - | - |
-| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | - | - | - |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | - | - | - |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | - | - | - |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
+| 1 | REC30K-4812DZ | REC30K-4812DZ | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
+| 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
 
-## Only in 200v-automotive (removed in 200v-industrial-450cm)
+## Only in 200v-automotive (removed in 450v-industrial-450cm)
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
+| 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
 | 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
-| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | $323.5000 | $970.50 |
+| 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | - | - |
+| 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | - | - |
 | 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
 | 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | - | - |
 | 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
+| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
 
-## Quantity differences (200v-automotive -> 200v-industrial-450cm)
+## Quantity differences (200v-automotive -> 450v-industrial-450cm)
 
-| Designation | 200v-automotive qty | 200v-industrial-450cm qty |
+| Designation | 200v-automotive qty | 450v-industrial-450cm qty |
 |---|---:|---:|
 | 100nF | 70 | 71 |
+| 98044A224 | 25 | 50 |
 | BTS462TATMA1 | 5 | 4 |
 | DRDNB21D-7 | 1 | 2 |
 
-## Only in 200v-industrial-450cm-dcdc
+## Only in 450v-industrial-450cm-dcdc
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 2 | 195C100 | 195C100 | 195C100 | - | - |
+| 2 | 195C100 | 195C100 | 195C100 | $406.1200 | $812.24 |
+| 6 | 94669A193 | 94669A193 | 94669A193 | $1.7600 | $10.56 |
 | 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | - | - |
+| 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | - | - |
+| 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | - | - |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | - | - |
-| 4 | LA37S500S05KM | LA37S500S05KM | - | - | - |
-| 1 | REC30K-4812DZ | REC30K-4812DZ | - | - | - |
-| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | - | - | - |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | - | - | - |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | - | - | - |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
+| 1 | REC30K-4812DZ | REC30K-4812DZ | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
+| 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
 
-## Only in 200v-automotive (removed in 200v-industrial-450cm-dcdc)
+## Only in 200v-automotive (removed in 450v-industrial-450cm-dcdc)
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
+| 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
 | 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
-| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | $323.5000 | $970.50 |
+| 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | - | - |
+| 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | - | - |
 | 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
 | 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | - | - |
 | 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
+| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
 
-## Quantity differences (200v-automotive -> 200v-industrial-450cm-dcdc)
+## Quantity differences (200v-automotive -> 450v-industrial-450cm-dcdc)
 
-| Designation | 200v-automotive qty | 200v-industrial-450cm-dcdc qty |
+| Designation | 200v-automotive qty | 450v-industrial-450cm-dcdc qty |
 |---|---:|---:|
 | 100nF | 70 | 71 |
+| 98044A224 | 25 | 50 |
 | BTS462TATMA1 | 5 | 4 |
 | DRDNB21D-7 | 1 | 2 |
 
-## Only in 200v-industrial-450ff
+## Only in 450v-industrial-450ff
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | - | - |
+| 6 | 94669A193 | 94669A193 | 94669A193 | $1.7600 | $10.56 |
+| 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | - | - |
+| 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | - | - |
+| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7HPSA1 | $154.7100 | $464.13 |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | - | - |
-| 4 | LA37S500S05KM | LA37S500S05KM | - | - | - |
-| 1 | REC30K-4812DZ | REC30K-4812DZ | - | - | - |
-| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | - | - | - |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | - | - | - |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | - | - | - |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
+| 1 | REC30K-4812DZ | REC30K-4812DZ | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
+| 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
 
-## Only in 200v-automotive (removed in 200v-industrial-450ff)
+## Only in 200v-automotive (removed in 450v-industrial-450ff)
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
+| 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
 | 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
-| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | $323.5000 | $970.50 |
+| 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | - | - |
+| 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | - | - |
 | 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
 | 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | - | - |
 | 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
+| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
 
-## Quantity differences (200v-automotive -> 200v-industrial-450ff)
+## Quantity differences (200v-automotive -> 450v-industrial-450ff)
 
-| Designation | 200v-automotive qty | 200v-industrial-450ff qty |
+| Designation | 200v-automotive qty | 450v-industrial-450ff qty |
 |---|---:|---:|
 | 100nF | 70 | 71 |
+| 98044A224 | 25 | 50 |
 | BTS462TATMA1 | 5 | 4 |
 | DRDNB21D-7 | 1 | 2 |
 
-## Only in 200v-industrial-450ff-dcdc
+## Only in 450v-industrial-450ff-dcdc
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 2 | 195C100 | 195C100 | 195C100 | - | - |
-| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | - | - |
+| 2 | 195C100 | 195C100 | 195C100 | $406.1200 | $812.24 |
+| 6 | 94669A193 | 94669A193 | 94669A193 | $1.7600 | $10.56 |
+| 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | - | - |
+| 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | - | - |
+| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7HPSA1 | $154.7100 | $464.13 |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | - | - |
-| 4 | LA37S500S05KM | LA37S500S05KM | - | - | - |
-| 1 | REC30K-4812DZ | REC30K-4812DZ | - | - | - |
-| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | - | - | - |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | - | - | - |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | - | - | - |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
+| 1 | REC30K-4812DZ | REC30K-4812DZ | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
+| 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
 
-## Only in 200v-automotive (removed in 200v-industrial-450ff-dcdc)
+## Only in 200v-automotive (removed in 450v-industrial-450ff-dcdc)
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
+| 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
 | 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
-| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | $323.5000 | $970.50 |
+| 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | - | - |
+| 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | - | - |
 | 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
 | 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | - | - |
 | 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
+| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
 
-## Quantity differences (200v-automotive -> 200v-industrial-450ff-dcdc)
+## Quantity differences (200v-automotive -> 450v-industrial-450ff-dcdc)
 
-| Designation | 200v-automotive qty | 200v-industrial-450ff-dcdc qty |
+| Designation | 200v-automotive qty | 450v-industrial-450ff-dcdc qty |
 |---|---:|---:|
 | 100nF | 70 | 71 |
-| BTS462TATMA1 | 5 | 4 |
-| DRDNB21D-7 | 1 | 2 |
-
-## Only in 200v-industrial-800ff
-
-| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
-|---:|---|---|---|---:|---:|
-| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | - | - |
-| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | - | - |
-| 1 | REC30K-4812DZ | REC30K-4812DZ | - | - | - |
-| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | - | - | - |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | - | - | - |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | - | - | - |
-
-## Only in 200v-automotive (removed in 200v-industrial-800ff)
-
-| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
-|---:|---|---|---|---:|---:|
-| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
-| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
-| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | $323.5000 | $970.50 |
-| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
-| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | - | - |
-
-## Quantity differences (200v-automotive -> 200v-industrial-800ff)
-
-| Designation | 200v-automotive qty | 200v-industrial-800ff qty |
-|---|---:|---:|
-| 100nF | 70 | 71 |
-| BTS462TATMA1 | 5 | 4 |
-| DRDNB21D-7 | 1 | 2 |
-
-## Only in 200v-industrial-800ff-dcdc
-
-| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
-|---:|---|---|---|---:|---:|
-| 2 | 195C100 | 195C100 | 195C100 | - | - |
-| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | - | - |
-| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | - | - |
-| 1 | REC30K-4812DZ | REC30K-4812DZ | - | - | - |
-| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | - | - | - |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | - | - | - |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | - | - | - |
-
-## Only in 200v-automotive (removed in 200v-industrial-800ff-dcdc)
-
-| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
-|---:|---|---|---|---:|---:|
-| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
-| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
-| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | $323.5000 | $970.50 |
-| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
-| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | - | - |
-
-## Quantity differences (200v-automotive -> 200v-industrial-800ff-dcdc)
-
-| Designation | 200v-automotive qty | 200v-industrial-800ff-dcdc qty |
-|---|---:|---:|
-| 100nF | 70 | 71 |
+| 98044A224 | 25 | 50 |
 | BTS462TATMA1 | 5 | 4 |
 | DRDNB21D-7 | 1 | 2 |
 
@@ -877,14 +1116,14 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 6 | 94669A193 | 94669A193 | 94669A193 | - | - |
+| 6 | 94669A193 | 94669A193 | 94669A193 | $1.7600 | $10.56 |
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | - | - |
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | - | - |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | - | - |
-| 1 | REC30K-4812DZ | REC30K-4812DZ | - | - | - |
-| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | - | - | - |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | - | - | - |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | - | - | - |
+| 1 | REC30K-4812DZ | REC30K-4812DZ | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
 | 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
 
 ## Only in 200v-automotive (removed in 450v-industrial)
@@ -913,15 +1152,15 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 2 | 195C100 | 195C100 | 195C100 | - | - |
-| 6 | 94669A193 | 94669A193 | 94669A193 | - | - |
+| 2 | 195C100 | 195C100 | 195C100 | $406.1200 | $812.24 |
+| 6 | 94669A193 | 94669A193 | 94669A193 | $1.7600 | $10.56 |
 | 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | - | - |
 | 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | - | - |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | - | - |
-| 1 | REC30K-4812DZ | REC30K-4812DZ | - | - | - |
-| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | - | - | - |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | - | - | - |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | - | - | - |
+| 1 | REC30K-4812DZ | REC30K-4812DZ | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
 | 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
 
 ## Only in 200v-automotive (removed in 450v-industrial-dcdc)
@@ -946,242 +1185,200 @@ Totals at qty 1:
 | BTS462TATMA1 | 5 | 4 |
 | DRDNB21D-7 | 1 | 2 |
 
-## Only in 450v-industrial-450cm
+## Only in 450v-150uf-industrial-600a
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 6 | 94669A193 | 94669A193 | 94669A193 | - | - |
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | $4.0800 | $244.80 |
+| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | - | - |
+| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | - | - |
+| 1 | REC30K-4812DZ | REC30K-4812DZ | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
+
+## Only in 200v-automotive (removed in 450v-150uf-industrial-600a)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
+| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
+| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
+| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | - | - |
+| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
+
+## Quantity differences (200v-automotive -> 450v-150uf-industrial-600a)
+
+| Designation | 200v-automotive qty | 450v-150uf-industrial-600a qty |
+|---|---:|---:|
+| 100nF | 70 | 71 |
+| BTS462TATMA1 | 5 | 4 |
+| DRDNB21D-7 | 1 | 2 |
+
+## Only in 450v-150uf-industrial-600a-dcdc
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 2 | 195C100 | 195C100 | 195C100 | $406.1200 | $812.24 |
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | $4.0800 | $244.80 |
+| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | - | - |
+| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | - | - |
+| 1 | REC30K-4812DZ | REC30K-4812DZ | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
+
+## Only in 200v-automotive (removed in 450v-150uf-industrial-600a-dcdc)
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
+| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
+| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
+| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | - | - |
+| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
+
+## Quantity differences (200v-automotive -> 450v-150uf-industrial-600a-dcdc)
+
+| Designation | 200v-automotive qty | 450v-150uf-industrial-600a-dcdc qty |
+|---|---:|---:|
+| 100nF | 70 | 71 |
+| BTS462TATMA1 | 5 | 4 |
+| DRDNB21D-7 | 1 | 2 |
+
+## Only in 450v-150uf-industrial-450cm
+
+| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
+|---:|---|---|---|---:|---:|
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | $4.0800 | $244.80 |
 | 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | - | - |
-| 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | - | - |
-| 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | - | - |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | - | - |
-| 4 | LA37S500S05KM | LA37S500S05KM | - | - | - |
-| 1 | REC30K-4812DZ | REC30K-4812DZ | - | - | - |
-| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | - | - | - |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | - | - | - |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | - | - | - |
-| 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
+| 1 | REC30K-4812DZ | REC30K-4812DZ | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
 
-## Only in 200v-automotive (removed in 450v-industrial-450cm)
+## Only in 200v-automotive (removed in 450v-150uf-industrial-450cm)
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
-| 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
 | 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
-| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | $323.5000 | $970.50 |
-| 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | - | - |
-| 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | - | - |
 | 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
 | 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | - | - |
 | 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
 | 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
 
-## Quantity differences (200v-automotive -> 450v-industrial-450cm)
+## Quantity differences (200v-automotive -> 450v-150uf-industrial-450cm)
 
-| Designation | 200v-automotive qty | 450v-industrial-450cm qty |
+| Designation | 200v-automotive qty | 450v-150uf-industrial-450cm qty |
 |---|---:|---:|
 | 100nF | 70 | 71 |
-| 98044A224 | 25 | 50 |
 | BTS462TATMA1 | 5 | 4 |
 | DRDNB21D-7 | 1 | 2 |
 
-## Only in 450v-industrial-450cm-dcdc
+## Only in 450v-150uf-industrial-450cm-dcdc
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 2 | 195C100 | 195C100 | 195C100 | - | - |
-| 6 | 94669A193 | 94669A193 | 94669A193 | - | - |
+| 2 | 195C100 | 195C100 | 195C100 | $406.1200 | $812.24 |
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | $4.0800 | $244.80 |
 | 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | - | - |
-| 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | - | - |
-| 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | - | - |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | - | - |
-| 4 | LA37S500S05KM | LA37S500S05KM | - | - | - |
-| 1 | REC30K-4812DZ | REC30K-4812DZ | - | - | - |
-| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | - | - | - |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | - | - | - |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | - | - | - |
-| 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
+| 1 | REC30K-4812DZ | REC30K-4812DZ | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
 
-## Only in 200v-automotive (removed in 450v-industrial-450cm-dcdc)
+## Only in 200v-automotive (removed in 450v-150uf-industrial-450cm-dcdc)
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
-| 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
 | 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
-| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | $323.5000 | $970.50 |
-| 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | - | - |
-| 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | - | - |
 | 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
 | 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | - | - |
 | 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
 | 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
 
-## Quantity differences (200v-automotive -> 450v-industrial-450cm-dcdc)
+## Quantity differences (200v-automotive -> 450v-150uf-industrial-450cm-dcdc)
 
-| Designation | 200v-automotive qty | 450v-industrial-450cm-dcdc qty |
+| Designation | 200v-automotive qty | 450v-150uf-industrial-450cm-dcdc qty |
 |---|---:|---:|
 | 100nF | 70 | 71 |
-| 98044A224 | 25 | 50 |
 | BTS462TATMA1 | 5 | 4 |
 | DRDNB21D-7 | 1 | 2 |
 
-## Only in 450v-industrial-450ff
+## Only in 450v-150uf-industrial-450ff
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 6 | 94669A193 | 94669A193 | 94669A193 | - | - |
-| 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | - | - |
-| 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | - | - |
-| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | - | - |
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | $4.0800 | $244.80 |
+| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7HPSA1 | $154.7100 | $464.13 |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | - | - |
-| 4 | LA37S500S05KM | LA37S500S05KM | - | - | - |
-| 1 | REC30K-4812DZ | REC30K-4812DZ | - | - | - |
-| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | - | - | - |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | - | - | - |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | - | - | - |
-| 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
+| 1 | REC30K-4812DZ | REC30K-4812DZ | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
 
-## Only in 200v-automotive (removed in 450v-industrial-450ff)
+## Only in 200v-automotive (removed in 450v-150uf-industrial-450ff)
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
-| 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
 | 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
-| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | $323.5000 | $970.50 |
-| 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | - | - |
-| 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | - | - |
 | 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
 | 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | - | - |
 | 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
 | 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
 
-## Quantity differences (200v-automotive -> 450v-industrial-450ff)
+## Quantity differences (200v-automotive -> 450v-150uf-industrial-450ff)
 
-| Designation | 200v-automotive qty | 450v-industrial-450ff qty |
+| Designation | 200v-automotive qty | 450v-150uf-industrial-450ff qty |
 |---|---:|---:|
 | 100nF | 70 | 71 |
-| 98044A224 | 25 | 50 |
 | BTS462TATMA1 | 5 | 4 |
 | DRDNB21D-7 | 1 | 2 |
 
-## Only in 450v-industrial-450ff-dcdc
+## Only in 450v-150uf-industrial-450ff-dcdc
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 2 | 195C100 | 195C100 | 195C100 | - | - |
-| 6 | 94669A193 | 94669A193 | 94669A193 | - | - |
-| 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | - | - |
-| 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | - | - |
-| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | - | - |
+| 2 | 195C100 | 195C100 | 195C100 | $406.1200 | $812.24 |
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | $4.0800 | $244.80 |
+| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7HPSA1 | $154.7100 | $464.13 |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | - | - |
-| 4 | LA37S500S05KM | LA37S500S05KM | - | - | - |
-| 1 | REC30K-4812DZ | REC30K-4812DZ | - | - | - |
-| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | - | - | - |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | - | - | - |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | - | - | - |
-| 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
+| 4 | LA37S500S05KM | LA37S500S05KM | LA37S500S05KM | $20.4900 | $81.96 |
+| 1 | REC30K-4812DZ | REC30K-4812DZ | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
 
-## Only in 200v-automotive (removed in 450v-industrial-450ff-dcdc)
+## Only in 200v-automotive (removed in 450v-150uf-industrial-450ff-dcdc)
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
 | 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
-| 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
 | 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
-| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | $323.5000 | $970.50 |
-| 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | - | - |
-| 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | - | - |
 | 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
+| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7HPSA1 | $196.3100 | $588.93 |
 | 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | - | - |
 | 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
 | 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
 
-## Quantity differences (200v-automotive -> 450v-industrial-450ff-dcdc)
+## Quantity differences (200v-automotive -> 450v-150uf-industrial-450ff-dcdc)
 
-| Designation | 200v-automotive qty | 450v-industrial-450ff-dcdc qty |
+| Designation | 200v-automotive qty | 450v-150uf-industrial-450ff-dcdc qty |
 |---|---:|---:|
 | 100nF | 70 | 71 |
-| 98044A224 | 25 | 50 |
-| BTS462TATMA1 | 5 | 4 |
-| DRDNB21D-7 | 1 | 2 |
-
-## Only in 450v-industrial-800ff
-
-| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
-|---:|---|---|---|---:|---:|
-| 6 | 94669A193 | 94669A193 | 94669A193 | - | - |
-| 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | - | - |
-| 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | - | - |
-| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | - | - |
-| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | - | - |
-| 1 | REC30K-4812DZ | REC30K-4812DZ | - | - | - |
-| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | - | - | - |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | - | - | - |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | - | - | - |
-| 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
-
-## Only in 200v-automotive (removed in 450v-industrial-800ff)
-
-| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
-|---:|---|---|---|---:|---:|
-| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
-| 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
-| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
-| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | $323.5000 | $970.50 |
-| 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | - | - |
-| 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | - | - |
-| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
-| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | - | - |
-| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
-
-## Quantity differences (200v-automotive -> 450v-industrial-800ff)
-
-| Designation | 200v-automotive qty | 450v-industrial-800ff qty |
-|---|---:|---:|
-| 100nF | 70 | 71 |
-| 98044A224 | 25 | 50 |
-| BTS462TATMA1 | 5 | 4 |
-| DRDNB21D-7 | 1 | 2 |
-
-## Only in 450v-industrial-800ff-dcdc
-
-| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
-|---:|---|---|---|---:|---:|
-| 2 | 195C100 | 195C100 | 195C100 | - | - |
-| 6 | 94669A193 | 94669A193 | 94669A193 | - | - |
-| 1 | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | DC Link Module Holder - 450V Class | - | - |
-| 6 | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | DC Link Module Holder Spacer - Printed (450V Class) | - | - |
-| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | - | - |
-| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | - | - |
-| 1 | REC30K-4812DZ | REC30K-4812DZ | - | - | - |
-| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | - | - | - |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | - | - | - |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | - | - | - |
-| 60 | UCS2W680MHD | UCS2W680MHD | 647-UCS2W680MHD | $3.6300 | $217.80 |
-
-## Only in 200v-automotive (removed in 450v-industrial-800ff-dcdc)
-
-| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
-|---:|---|---|---|---:|---:|
-| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
-| 6 | 94669A196 | 94669A196 | 94669A196 | $2.9600 | $17.76 |
-| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
-| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | $323.5000 | $970.50 |
-| 1 | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | DC Link Module Holder - 200V Class | - | - |
-| 6 | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | DC Link Module Holder Spacer - Printed | - | - |
-| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
-| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | - | - |
-| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
-
-## Quantity differences (200v-automotive -> 450v-industrial-800ff-dcdc)
-
-| Designation | 200v-automotive qty | 450v-industrial-800ff-dcdc qty |
-|---|---:|---:|
-| 100nF | 70 | 71 |
-| 98044A224 | 25 | 50 |
 | BTS462TATMA1 | 5 | 4 |
 | DRDNB21D-7 | 1 | 2 |
 
@@ -1189,12 +1386,12 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | - | - | - |
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | $4.0800 | $244.80 |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | - | - |
-| 1 | REC30K-4812DZ | REC30K-4812DZ | - | - | - |
-| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | - | - | - |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | - | - | - |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | - | - | - |
+| 1 | REC30K-4812DZ | REC30K-4812DZ | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
 
 ## Only in 200v-automotive (removed in 450v-150uf-industrial)
 
@@ -1218,13 +1415,13 @@ Totals at qty 1:
 
 | Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
 |---:|---|---|---|---:|---:|
-| 2 | 195C100 | 195C100 | 195C100 | - | - |
-| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | - | - | - |
+| 2 | 195C100 | 195C100 | 195C100 | $406.1200 | $812.24 |
+| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | $4.0800 | $244.80 |
 | 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | - | - |
-| 1 | REC30K-4812DZ | REC30K-4812DZ | - | - | - |
-| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | - | - | - |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | - | - | - |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | - | - | - |
+| 1 | REC30K-4812DZ | REC30K-4812DZ | 919-REC30K-4812DZ | $27.8000 | $27.80 |
+| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | 640-RLP20-12H05MF2F | $0.9800 | $3.92 |
+| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | 490-TBP01R2W-50802BE | $0.6500 | $0.65 |
+| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | 490-TBP02R2W-38108BE | $1.3100 | $7.86 |
 
 ## Only in 200v-automotive (removed in 450v-150uf-industrial-dcdc)
 
@@ -1239,203 +1436,6 @@ Totals at qty 1:
 ## Quantity differences (200v-automotive -> 450v-150uf-industrial-dcdc)
 
 | Designation | 200v-automotive qty | 450v-150uf-industrial-dcdc qty |
-|---|---:|---:|
-| 100nF | 70 | 71 |
-| BTS462TATMA1 | 5 | 4 |
-| DRDNB21D-7 | 1 | 2 |
-
-## Only in 450v-150uf-industrial-450cm
-
-| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
-|---:|---|---|---|---:|---:|
-| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | - | - | - |
-| 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | - | - |
-| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | - | - |
-| 4 | LA37S500S05KM | LA37S500S05KM | - | - | - |
-| 1 | REC30K-4812DZ | REC30K-4812DZ | - | - | - |
-| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | - | - | - |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | - | - | - |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | - | - | - |
-
-## Only in 200v-automotive (removed in 450v-150uf-industrial-450cm)
-
-| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
-|---:|---|---|---|---:|---:|
-| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
-| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
-| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | $323.5000 | $970.50 |
-| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
-| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | - | - |
-| 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
-| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
-
-## Quantity differences (200v-automotive -> 450v-150uf-industrial-450cm)
-
-| Designation | 200v-automotive qty | 450v-150uf-industrial-450cm qty |
-|---|---:|---:|
-| 100nF | 70 | 71 |
-| BTS462TATMA1 | 5 | 4 |
-| DRDNB21D-7 | 1 | 2 |
-
-## Only in 450v-150uf-industrial-450cm-dcdc
-
-| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
-|---:|---|---|---|---:|---:|
-| 2 | 195C100 | 195C100 | 195C100 | - | - |
-| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | - | - | - |
-| 3 | CM450DY-24T | CM450DY-24T | CM450DY-24T | - | - |
-| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | - | - |
-| 4 | LA37S500S05KM | LA37S500S05KM | - | - | - |
-| 1 | REC30K-4812DZ | REC30K-4812DZ | - | - | - |
-| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | - | - | - |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | - | - | - |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | - | - | - |
-
-## Only in 200v-automotive (removed in 450v-150uf-industrial-450cm-dcdc)
-
-| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
-|---:|---|---|---|---:|---:|
-| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
-| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
-| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | $323.5000 | $970.50 |
-| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
-| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | - | - |
-| 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
-| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
-
-## Quantity differences (200v-automotive -> 450v-150uf-industrial-450cm-dcdc)
-
-| Designation | 200v-automotive qty | 450v-150uf-industrial-450cm-dcdc qty |
-|---|---:|---:|
-| 100nF | 70 | 71 |
-| BTS462TATMA1 | 5 | 4 |
-| DRDNB21D-7 | 1 | 2 |
-
-## Only in 450v-150uf-industrial-450ff
-
-| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
-|---:|---|---|---|---:|---:|
-| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | - | - | - |
-| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | - | - |
-| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | - | - |
-| 4 | LA37S500S05KM | LA37S500S05KM | - | - | - |
-| 1 | REC30K-4812DZ | REC30K-4812DZ | - | - | - |
-| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | - | - | - |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | - | - | - |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | - | - | - |
-
-## Only in 200v-automotive (removed in 450v-150uf-industrial-450ff)
-
-| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
-|---:|---|---|---|---:|---:|
-| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
-| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
-| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | $323.5000 | $970.50 |
-| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
-| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | - | - |
-| 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
-| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
-
-## Quantity differences (200v-automotive -> 450v-150uf-industrial-450ff)
-
-| Designation | 200v-automotive qty | 450v-150uf-industrial-450ff qty |
-|---|---:|---:|
-| 100nF | 70 | 71 |
-| BTS462TATMA1 | 5 | 4 |
-| DRDNB21D-7 | 1 | 2 |
-
-## Only in 450v-150uf-industrial-450ff-dcdc
-
-| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
-|---:|---|---|---|---:|---:|
-| 2 | 195C100 | 195C100 | 195C100 | - | - |
-| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | - | - | - |
-| 3 | FF450R12KE7 | FF450R12KE7 | FF450R12KE7 | - | - |
-| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | - | - |
-| 4 | LA37S500S05KM | LA37S500S05KM | - | - | - |
-| 1 | REC30K-4812DZ | REC30K-4812DZ | - | - | - |
-| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | - | - | - |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | - | - | - |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | - | - | - |
-
-## Only in 200v-automotive (removed in 450v-150uf-industrial-450ff-dcdc)
-
-| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
-|---:|---|---|---|---:|---:|
-| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
-| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
-| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | $323.5000 | $970.50 |
-| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
-| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | - | - |
-| 4 | LA37S600S05KM | LA37S600S05KM | 838-LA37S600S05KM | $19.9600 | $79.84 |
-| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
-
-## Quantity differences (200v-automotive -> 450v-150uf-industrial-450ff-dcdc)
-
-| Designation | 200v-automotive qty | 450v-150uf-industrial-450ff-dcdc qty |
-|---|---:|---:|
-| 100nF | 70 | 71 |
-| BTS462TATMA1 | 5 | 4 |
-| DRDNB21D-7 | 1 | 2 |
-
-## Only in 450v-150uf-industrial-800ff
-
-| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
-|---:|---|---|---|---:|---:|
-| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | - | - | - |
-| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | - | - |
-| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | - | - |
-| 1 | REC30K-4812DZ | REC30K-4812DZ | - | - | - |
-| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | - | - | - |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | - | - | - |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | - | - | - |
-
-## Only in 200v-automotive (removed in 450v-150uf-industrial-800ff)
-
-| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
-|---:|---|---|---|---:|---:|
-| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
-| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
-| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | $323.5000 | $970.50 |
-| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
-| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | - | - |
-| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
-
-## Quantity differences (200v-automotive -> 450v-150uf-industrial-800ff)
-
-| Designation | 200v-automotive qty | 450v-150uf-industrial-800ff qty |
-|---|---:|---:|
-| 100nF | 70 | 71 |
-| BTS462TATMA1 | 5 | 4 |
-| DRDNB21D-7 | 1 | 2 |
-
-## Only in 450v-150uf-industrial-800ff-dcdc
-
-| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
-|---:|---|---|---|---:|---:|
-| 2 | 195C100 | 195C100 | 195C100 | - | - |
-| 60 | 450LXW150MEFR18X35 | 450LXW150MEFR18X35 | - | - | - |
-| 3 | FF800R12KE7 | FF800R12KE7 | FF800R12KE7 | - | - |
-| 1 | IOBoard-Industrial | IOBoard-Industrial | IOBoard-Industrial | - | - |
-| 1 | REC30K-4812DZ | REC30K-4812DZ | - | - | - |
-| 4 | RLP20-12H05MF2F | RLP20-12H05MF2F | - | - | - |
-| 1 | TBP01R2W-508-02BE | TBP01R2W-508-02BE | - | - | - |
-| 6 | TBP02R2W-381-08BE | TBP02R2W-381-08BE | - | - | - |
-
-## Only in 200v-automotive (removed in 450v-150uf-industrial-800ff-dcdc)
-
-| Qty | Designation | Description | Vendor P/N | Unit Price | Line Total |
-|---:|---|---|---|---:|---:|
-| 1 | 776231-1 | 776231-1 | 571-776231-1 | $16.6900 | $16.69 |
-| 2 | AWHSH105D00G | AWHSH105D00G | 523-AWHSH105D00G | $1.1100 | $2.22 |
-| 3 | CM600DY-24T | CM600DY-24T | CM600DY-24T | $323.5000 | $970.50 |
-| 1 | EC7BW-110S12 | EC7BW-110S12 | 418-EC7BW-110S12 | $48.8600 | $48.86 |
-| 1 | IOBoard-Automotive | IOBoard-Automotive | IOBoard-Automotive | - | - |
-| 60 | UCS2D331MHD | UCS2D331MHD | 647-UCS2D331MHD | $2.1600 | $129.60 |
-
-## Quantity differences (200v-automotive -> 450v-150uf-industrial-800ff-dcdc)
-
-| Designation | 200v-automotive qty | 450v-150uf-industrial-800ff-dcdc qty |
 |---|---:|---:|
 | 100nF | 70 | 71 |
 | BTS462TATMA1 | 5 | 4 |
