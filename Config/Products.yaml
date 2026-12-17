@@ -50,7 +50,8 @@ optional_extras:
     name: Bipolar Current Sensor Add-on
     chassis: C2
     generation: Gen7
-    status: In development
+    status: Available
+    available: true
     board: BipolarCurrentSensorAddOn
     code: BIPCS
     part_number: HW-C2-PCB-BIPCS-A

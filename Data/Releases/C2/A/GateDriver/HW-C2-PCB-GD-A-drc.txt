@@ -1,5 +1,5 @@
 ** Drc report for GateDriver.kicad_pcb **
-** Created on 2026-12-17T01:15:34 **
+** Created on 2026-12-17T05:13:41 **
 ** Report includes: Errors **
 
 ** Found 0 DRC violations **
