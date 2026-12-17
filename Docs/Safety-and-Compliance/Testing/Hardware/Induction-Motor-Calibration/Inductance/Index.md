@@ -20,6 +20,8 @@ normative_refs:
 
 This report validates the inverter's `cal Motor.Induction.VHz` routine on a TECO MAX-IE3 7.5 kW induction motor. The test is run on the C2 chassis test fixture; the routine itself is shared across all OpenVVVF chassis.
 
+The TECO MAX-IE3 induction motor used in this report was provided by [John's Electric Motor Service](https://johnselectricmotorservice.com/).
+
 ## Test setup
 
 The motor is the same TECO Westinghouse MAX-IE3 3-phase induction motor used for the resistance calibration. Phase leads are accessed at the conduit box for direct LCR measurement.

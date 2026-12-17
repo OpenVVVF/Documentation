@@ -92,9 +92,10 @@
       <div class="footer-sponsors">
         <h4>Supported by</h4>
         <div class="footer-sponsor-logos">
-          <a href="https://mouser.com"><img src="https://cdn.trustedparts.com/company/dd042a20-7bd6-4e96-92c0-203775acde0d-mouser-logo.svg" alt="Mouser Electronics"></a>
+          <a href="https://www.mouser.com/"><img src="{root}brand/mouser-blue.svg" alt="Mouser Electronics"></a>
           <a href="https://www.mitsubishielectric.com/semiconductors/powerdevices/"><img src="https://upload.wikimedia.org/wikipedia/commons/1/10/Mitsubishi_Electric_logo.svg" alt="Mitsubishi Electric"></a>
           <a href="https://sendcutsend.com/"><img src="https://sendcutsend.com/wp-content/uploads/2022/11/scs-logo-text-1-1.svg" alt="SendCutSend"></a>
+          <a href="https://johnselectricmotorservice.com/"><img class="sponsor-logo-jems" src="{root}brand/johns-electric-motor-service.png" alt="John's Electric Motor Service"></a>
         </div>
       </div>
     </div>
@@ -176,7 +177,7 @@
       }});
 
       // Show PDF download buttons only if the PDF files actually exist
-      ['pdf-download-button', 'manual-download-button'].forEach(function (id) {{
+      ['pdf-download-button', 'manual-download-button', 'doc-pdf-link'].forEach(function (id) {{
         var link = document.getElementById(id);
         if (!link || !link.href || link.href.indexOf('.pdf') === -1) return;
         try {{

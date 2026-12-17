@@ -5,8 +5,9 @@ title: Control Board Assembly
 product_line: openvvvf
 applies_to:
   - openvvvf-control-module
-version: "0.2"
-date: "2026-08-21"
+pcb_part_number: HW-C2-PCB-CTRL-A
+version: "0.3"
+date: "2026-12-08"
 description: Populate and solder the main control board for the OpenVVVF control module.
 nav_order: 134
 normative_refs:
@@ -48,8 +49,6 @@ This guide covers populating and soldering the main control board (`HW-C2-PCB-CT
 ## Step 1 - Open the board in the PCB Tool
 
 Before placing any parts, open the board in the PCB Tool. Keep the interactive assembly view visible throughout the build; it is the primary reference for part values, placements, and orientations. Use **Fullscreen** for a larger view or **Open Interactive Assembly** to launch it in a new tab.
-
-<a class="tool-button" href="../../../../Tools/PCB-Tool/pcb-tool.html#HW-C2-PCB-CTRL-A">Open HW-C2-PCB-CTRL-A in the PCB Tool</a>
 
 ## Step 2 - Start with the smallest components
 

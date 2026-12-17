@@ -61,6 +61,17 @@ Use hierarchical, kebab-case IDs:
 
 `INDEX` is reserved for the index document of a section or sub-section (e.g. `OV-C2-INDEX`, `OV-C2-DD-INDEX`).
 
+### Test-report naming convention (hardware power/thermal series)
+
+Test Report doc_ids use `OV-TEST-HW-<MODE>-<CURRENT>-<CONDITIONS>[-GEN7-SIZE2]`:
+
+- `<MODE>`: `REGEN`, `MOTORING`, `THERMAL-OTP`, or the hardware domain (`INDUCTION`, `PMSM`, `GEN7-TEMP`) for non-power-run reports.
+- `<CURRENT>`: peak/hold q-axis current, e.g. `200A`, `300A`.
+- `<CONDITIONS>`: `STEADY-STATE`, `NO-COOLING`, etc. (omit for one-shot characterization runs).
+- `-GEN7-SIZE2` suffix: mandatory for runs on the Gen7 size 2 (C2) assembly; omitted only for pre-Gen7 hardware (e.g. `OV-TEST-HW-REGEN-100A-NO-COOLING` on the C2-class bare stack).
+
+Folder names follow the same tokens in kebab-case with an optional `Low-Power-` series prefix. Deviations require a note in the report's Observations. New reports must follow `Tools`/methodology references in [OV-TEST-METHODOLOGY](../../Safety-and-Compliance/Testing/Test-Methodology/Index.md).
+
 ## Frontmatter schema
 
 Every `Index.md` must begin with YAML frontmatter. Required and optional fields:
@@ -84,6 +95,7 @@ Every `Index.md` must begin with YAML frontmatter. Required and optional fields:
 | `profile_for` | no | On an Application Profile document: the profile key from `Config/Products.yaml` `application_profiles`, e.g. `motorcycle`. |
 | `standard` | no | On an Application Profile document: the standard applied by the analysis, e.g. `ISO 26262:2018`. |
 | `temp` | no | Operating-temperature range the analysis covers, e.g. `−40 °C to +85 °C`. |
+| `pcb_part_number` | no | Released PCB part number for a board-assembly chapter. DocGen embeds the PCB Tool with this board preselected near the start of the guide. |
 | `mcus` | no | Microcontroller(s) covered by the analysis, e.g. `STM32H723ZG + STM32G474RCTx`. |
 
 Document maturity is conveyed by `version` plus the `placeholder` flag. There is deliberately no `status` or `reviewed` field; bump `version` when a document changes materially.
@@ -122,7 +134,7 @@ Use these ranges for top-level section indices so the sidebar orders consistentl
 | 10–99 | Hardware |
 | 100–199 | Control Assembly |
 | 200–299 | Power Stages |
-| 300–399 | Safety and Compliance (incl. Testing at 340–379) |
+| 300–399 | Safety and Compliance (incl. Testing at 340–379; test plans and stubs extend into 380–399 as the 340–379 block fills) |
 | 400–499 | (reserved; formerly Software) |
 | 600–699 | Tools |
 

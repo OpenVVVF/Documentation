@@ -25,6 +25,8 @@ This document describes the induction-motor testbed used to validate the OpenVVV
 
 ## Motor under test
 
+The motor was provided by [John's Electric Motor Service](https://johnselectricmotorservice.com/).
+
 | Parameter | Value |
 |-----------|-------|
 | Manufacturer | TECO Westinghouse |

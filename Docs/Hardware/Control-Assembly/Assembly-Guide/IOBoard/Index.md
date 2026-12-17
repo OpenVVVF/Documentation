@@ -5,6 +5,7 @@ title: IO Board Assembly
 product_line: openvvvf
 applies_to:
   - openvvvf-control-module
+pcb_part_number: HW-C2-PCB-IOA-A
 version: "0.3"
 date: "2026-12-16"
 description: Populate and solder the automotive or industrial IO board for the OpenVVVF control module.

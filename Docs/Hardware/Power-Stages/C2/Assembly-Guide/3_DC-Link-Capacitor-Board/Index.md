@@ -5,12 +5,14 @@ title: DC-Link Capacitor Board
 product_line: openvvvf
 applies_to:
   - chassis-size-2
-version: "0.2"
-date: "2026-08-14"
+pcb_part_number: HW-C2-PCB-DCBUSCAP-A
+version: "0.3"
+date: "2026-12-08"
 description: Populate and solder the DC-link capacitor PCB for the Chassis Size 2 power stage.
 nav_order: 225
 normative_refs:
   - OV-C2-IG-INDEX
+  - OV-TOOLS-PCB-TOOL
 ---
 
 # DC-Link Capacitor Board Assembly

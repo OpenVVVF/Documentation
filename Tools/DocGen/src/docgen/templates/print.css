@@ -19,6 +19,23 @@
     display: none !important;
   }
 
+  .pcb-tool-embed iframe,
+  .pcb-tool-embed-header .tool-button {
+    display: none !important;
+  }
+
+  .pcb-tool-embed {
+    border: 1px solid #d1d5db;
+    break-inside: avoid;
+  }
+
+  .pcb-tool-embed .pcb-tool-print-link {
+    display: block;
+    margin: 0;
+    padding: 0 12pt 10pt;
+    font-size: 9pt;
+  }
+
   /* Reset page canvas */
   * {
     -webkit-print-color-adjust: exact;
@@ -53,9 +70,9 @@
   }
 
   /*
-   * Cover page. Fills the full A4 content area (25.3cm at 2.4cm/2cm
-   * top/bottom margins) and paints above the fixed .print-footer so the cover stays
-   * free of running elements.
+   * Cover page. Fills the full content area of the @page paper (Letter:
+   * 27.94cm − 2.4cm − 2cm = 23.54cm) and paints above the fixed
+   * .print-footer so the cover stays free of running elements.
    */
   .print-cover {
     position: relative;
@@ -64,7 +81,7 @@
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    height: 25.3cm;
+    height: 23.54cm;
     padding: 0;
     margin: 0;
     page-break-after: always;
@@ -326,18 +343,31 @@
     content: "";
   }
 
-  /* Tables */
+  /* Tables: long tables must be allowed to break across pages (a table
+     taller than one page would otherwise be clipped with a scrollbar in
+     the print rendering); rows stay intact and thead repeats. The screen
+     stylesheet blockifies tables below a 900px viewport so they scroll
+     horizontally — that media query also matches A4 print width, so the
+     table layout and wrapping must be restored here or every PDF table
+     would carry a scrollbar and nowrap cells. */
   .content table {
     width: 100%;
     border-collapse: collapse;
     margin: 0.5cm 0;
     font-size: 10pt;
-    page-break-inside: avoid;
-    break-inside: avoid;
+    page-break-inside: auto;
+    break-inside: auto;
+    display: table;
+    overflow: visible;
+    max-width: none;
   }
 
   .content thead {
     display: table-header-group;
+  }
+
+  .doc-pdf-link {
+    display: none;
   }
 
   .content th,
@@ -346,6 +376,10 @@
     border: 0.5pt solid #d1d5db;
     text-align: left;
     vertical-align: top;
+    white-space: normal;
+    /* Long unbroken values (hashes, code spans) must wrap instead of
+       overflowing the printable width, which otherwise prints a scrollbar. */
+    overflow-wrap: anywhere;
   }
 
   .content th {
@@ -470,7 +504,7 @@
   /* Page setup. Running headers and footers (rules, doc title/id, logo,
      page number) are stamped onto the PDF by docgen, not rendered via CSS. */
   @page {
-    size: A4;
+    size: letter;
     margin: 2.4cm 1.8cm 2cm 1.8cm;
   }
 

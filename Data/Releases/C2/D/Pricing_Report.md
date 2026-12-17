@@ -1,6 +1,6 @@
 # Hardware BOM Pricing Report
 
-Generated: 2026-12-17T00:15:17.919782Z
+Generated: 2026-12-17T00:24:55.710259Z
 
 Base quantity: 1 unit(s)
 

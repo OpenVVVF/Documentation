@@ -5,12 +5,14 @@ title: DC-Link Filter Board
 product_line: openvvvf
 applies_to:
   - chassis-size-2
-version: "0.1"
-date: "2026-08-15"
+pcb_part_number: HW-C2-PCB-DCFLT-A
+version: "0.2"
+date: "2026-12-08"
 description: Populate and solder the DC-link filter PCB for the Chassis Size 2 power stage.
 nav_order: 224
 normative_refs:
   - OV-C2-IG-INDEX
+  - OV-TOOLS-PCB-TOOL
 ---
 
 # DC-Link Filter Board Assembly
