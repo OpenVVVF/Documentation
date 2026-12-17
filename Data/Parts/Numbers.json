@@ -3201,5 +3201,22 @@
         "note": "created"
       }
     ]
+  },
+  "c2|resistor|r_1210_3225metric_pad1.30x2.65mm_handsolder|2.61k,1%": {
+    "part_number": "HW-C2-RES-2R61K-1-A",
+    "category": "resistor",
+    "category_prefix": "RES",
+    "descriptor": "2R61K-1",
+    "revision": "A",
+    "description": "2.61k, 1%",
+    "key": "c2|resistor|r_1210_3225metric_pad1.30x2.65mm_handsolder|2.61k,1%",
+    "chassis": "C2",
+    "history": [
+      {
+        "rev": "A",
+        "date": "2026-12-17",
+        "note": "created"
+      }
+    ]
   }
 }

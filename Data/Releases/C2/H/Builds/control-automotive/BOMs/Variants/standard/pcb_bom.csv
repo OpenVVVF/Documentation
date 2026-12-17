@@ -1,0 +1,4 @@
+Quantity,Internal P/N,Description,Customer Part No.,Manufacturer Part No.,Vendor,Vendor P/N
+1,HW-C2-PCB-CTRL-A,ControlBoard,,ControlBoard,pcb,ControlBoard
+1,HW-C2-PCB-GD-A,GateDriver,,GateDriver,pcb,GateDriver
+3,HW-C2-PCB-IOA-A,IOBoard-Automotive,,IOBoard-Automotive,pcb,IOBoard-Automotive

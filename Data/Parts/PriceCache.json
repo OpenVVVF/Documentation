@@ -217,7 +217,7 @@
     "stock": "",
     "source": "sendcutsend_folder",
     "url": "",
-    "last_updated": "2026-12-17T19:39:09.572939Z"
+    "last_updated": "2026-12-17T20:57:54.742984Z"
   },
   "sendcutsend:hw-c2-pbb-a": {
     "vendor": "sendcutsend",
@@ -227,7 +227,7 @@
     "stock": "",
     "source": "sendcutsend_folder",
     "url": "",
-    "last_updated": "2026-12-17T19:39:09.572950Z"
+    "last_updated": "2026-12-17T20:57:54.742999Z"
   },
   "sendcutsend:hw-c2-bsp-a": {
     "vendor": "sendcutsend",
@@ -237,7 +237,7 @@
     "stock": "",
     "source": "sendcutsend_folder",
     "url": "",
-    "last_updated": "2026-12-17T19:39:09.573265Z"
+    "last_updated": "2026-12-17T20:57:54.743369Z"
   },
   "sendcutsend:hw-c2-chsp-a": {
     "vendor": "sendcutsend",
@@ -1427,7 +1427,7 @@
     "stock": "",
     "source": "sendcutsend_folder",
     "url": "",
-    "last_updated": "2026-12-17T19:39:09.573273Z"
+    "last_updated": "2026-12-17T20:57:54.743379Z"
   },
   "sendcutsend:hw-c2-dclmh-30mm-printed-a": {
     "vendor": "sendcutsend",
@@ -1898,5 +1898,25 @@
     "source": "mouser_cart_import",
     "url": "",
     "last_updated": "2026-12-17T08:57:33.599695+00:00"
+  },
+  "mouser:71-crcw12102k61fkea": {
+    "vendor": "mouser",
+    "part_number": "71-CRCW12102K61FKEA",
+    "unit_price": null,
+    "currency": "USD",
+    "stock": "",
+    "source": "unknown",
+    "url": "",
+    "last_updated": "2026-12-17T20:57:53.153843Z"
+  },
+  "mouser:71-crcw12103k20fkea": {
+    "vendor": "mouser",
+    "part_number": "71-CRCW12103K20FKEA",
+    "unit_price": null,
+    "currency": "USD",
+    "stock": "",
+    "source": "unknown",
+    "url": "",
+    "last_updated": "2026-12-17T20:57:53.153867Z"
   }
 }
