@@ -217,7 +217,7 @@
     "stock": "",
     "source": "sendcutsend_folder",
     "url": "",
-    "last_updated": "2026-12-17T00:24:55.805582Z"
+    "last_updated": "2026-12-17T06:36:25.603122Z"
   },
   "sendcutsend:hw-c2-pbb-a": {
     "vendor": "sendcutsend",
@@ -227,7 +227,7 @@
     "stock": "",
     "source": "sendcutsend_folder",
     "url": "",
-    "last_updated": "2026-12-17T00:24:55.805594Z"
+    "last_updated": "2026-12-17T06:36:25.603142Z"
   },
   "sendcutsend:hw-c2-bsp-a": {
     "vendor": "sendcutsend",
@@ -237,7 +237,7 @@
     "stock": "",
     "source": "sendcutsend_folder",
     "url": "",
-    "last_updated": "2026-12-17T00:24:55.805914Z"
+    "last_updated": "2026-12-17T06:36:25.603526Z"
   },
   "sendcutsend:hw-c2-chsp-a": {
     "vendor": "sendcutsend",
@@ -1427,11 +1427,11 @@
     "stock": "",
     "source": "sendcutsend_folder",
     "url": "",
-    "last_updated": "2026-12-17T00:24:55.805925Z"
+    "last_updated": "2026-12-17T06:36:25.603603Z"
   },
-  "sendcutsend:hw-c2-dclmh-450-printed-a": {
+  "sendcutsend:hw-c2-dclmh-30mm-printed-a": {
     "vendor": "sendcutsend",
-    "part_number": "HW-C2-DCLMH-450-PRINTED-A",
+    "part_number": "HW-C2-DCLMH-30MM-PRINTED-A",
     "unit_price": null,
     "currency": "USD",
     "stock": "",
@@ -1439,9 +1439,9 @@
     "url": "",
     "last_updated": "2026-08-29T04:05:48.482917Z"
   },
-  "sendcutsend:hw-c2-dclmh-450-spcr-printed-a": {
+  "sendcutsend:hw-c2-dclmh-30mm-spcr-printed-a": {
     "vendor": "sendcutsend",
-    "part_number": "HW-C2-DCLMH-450-SPCR-PRINTED-A",
+    "part_number": "HW-C2-DCLMH-30MM-SPCR-PRINTED-A",
     "unit_price": null,
     "currency": "USD",
     "stock": "",
@@ -1718,5 +1718,45 @@
     "source": "unknown",
     "url": "",
     "last_updated": "2026-12-17T00:15:17.939807Z"
+  },
+  "pcb:bipolarcurrentsensoraddon": {
+    "vendor": "pcb",
+    "part_number": "BipolarCurrentSensorAddOn",
+    "unit_price": null,
+    "currency": "USD",
+    "stock": "",
+    "source": "unknown",
+    "url": "",
+    "last_updated": "2026-12-17T04:20:35.014430Z"
+  },
+  "mouser:cm450dy-24t": {
+    "vendor": "mouser",
+    "part_number": "CM450DY-24T",
+    "unit_price": null,
+    "currency": "USD",
+    "stock": "",
+    "source": "unknown",
+    "url": "",
+    "last_updated": "2026-12-17T04:20:35.136250Z"
+  },
+  "mouser:ff450r12ke7": {
+    "vendor": "mouser",
+    "part_number": "FF450R12KE7",
+    "unit_price": null,
+    "currency": "USD",
+    "stock": "",
+    "source": "unknown",
+    "url": "",
+    "last_updated": "2026-12-17T04:20:35.168207Z"
+  },
+  "mouser:ff800r12ke7": {
+    "vendor": "mouser",
+    "part_number": "FF800R12KE7",
+    "unit_price": null,
+    "currency": "USD",
+    "stock": "",
+    "source": "unknown",
+    "url": "",
+    "last_updated": "2026-12-17T04:20:35.199941Z"
   }
 }

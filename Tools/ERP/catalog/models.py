@@ -63,6 +63,7 @@ class Release(models.Model):
     def variants(self):
         artifacts = self.manifest.get("artifacts", {})
         names = set(artifacts.get("variants", {}))
+        names.update(artifacts.get("builds", {}))
         if artifacts.get("vendor_boms", {}).get("consolidated"):
             names.add("base")
         return sorted(names)

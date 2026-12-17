@@ -38,10 +38,11 @@ def _bom_sources(entry):
     consolidated = artifacts.get("vendor_boms", {}).get("consolidated")
     if consolidated:
         sources.append(("base", consolidated))
-    for variant, artifacts_for_variant in artifacts.get("variants", {}).items():
-        consolidated = artifacts_for_variant.get("consolidated")
-        if consolidated:
-            sources.append((variant, consolidated))
+    for group in ("builds", "variants"):
+        for variant, artifacts_for_variant in artifacts.get(group, {}).items():
+            consolidated = artifacts_for_variant.get("consolidated")
+            if consolidated:
+                sources.append((variant, consolidated))
     return sources
 
 

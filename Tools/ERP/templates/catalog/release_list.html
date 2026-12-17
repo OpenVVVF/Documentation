@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% block title %}Hardware releases · OpenVVVF{% endblock %}
+{% block content %}
+<div class="hero">
+  <p class="eyebrow">OpenVVVF hardware</p>
+  <h1>Build releases</h1>
+  <p>Orderable BOMs, fabrication packages, and versioned assembly guides for OpenVVVF hardware.</p>
+</div>
+<div class="release-grid">
+  {% for release in releases %}
+    <a class="card release-card" href="{% url 'catalog:release_detail' release.key %}">
+      <span class="badge status-{{ release.status }}">{{ release.get_status_display }}</span>
+      <h2>{{ release.chassis }} · Rev {{ release.revision }}</h2>
+      <span>{{ release.key }}<br>{{ release.source_tag }}</span>
+    </a>
+  {% empty %}
+    <p class="empty-state">No public hardware releases are available yet.</p>
+  {% endfor %}
+</div>
+{% endblock %}

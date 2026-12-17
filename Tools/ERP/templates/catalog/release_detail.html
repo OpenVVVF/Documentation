@@ -1,0 +1,64 @@
+{% extends 'base.html' %}
+{% block title %}{{ release.key }} · OpenVVVF Hardware{% endblock %}
+{% block content %}
+<div class="release-heading">
+  <div>
+    <p class="eyebrow">{{ release.chassis }} hardware release</p>
+    <h1>Revision {{ release.revision }}</h1>
+  </div>
+  <span class="badge status-{{ release.status }}">{{ release.get_status_display }}</span>
+</div>
+<p>{{ release.key }}{% if release.source_tag %} · <code>{{ release.source_tag }}</code>{% endif %}
+  {% if release.source_url %} · <a href="{{ release.source_url }}">Source release</a>{% endif %}</p>
+{% if can_manage and release.status == 'imported' %}
+  <form method="post" action="{% url 'catalog:publish_release' release.key %}">
+    {% csrf_token %}<button type="submit">Publish release</button>
+  </form>
+{% endif %}
+<div class="stat-grid">
+  <div class="card"><strong>{{ bom_lines|length }}</strong><span>BOM lines in this variant</span></div>
+  <div class="card"><strong>{{ variants|length }}</strong><span>Ordering packages</span></div>
+  <div class="card"><strong>{{ documents|length }}</strong><span>Assembly chapters</span></div>
+  {% if release.price_estimate.total %}<div class="card"><strong>${{ release.price_estimate.total }}</strong><span>Base estimate</span></div>{% endif %}
+</div>
+{% if variants %}
+<section>
+  <h2>Ordering package</h2>
+  <nav class="variant-nav" aria-label="Ordering packages">
+    {% for variant in variants %}
+      <a {% if variant == selected_variant %}class="active"{% endif %} href="?variant={{ variant|urlencode }}">{{ variant }}</a>
+    {% endfor %}
+  </nav>
+  {% if consolidated_path %}
+    <p><a href="{% url 'catalog:release_asset' release.key consolidated_path %}" download>Download consolidated BOM</a></p>
+  {% endif %}
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Internal P/N</th><th>Description</th><th>Qty</th><th>Order qty</th><th>Vendor</th><th>Vendor P/N</th><th>Total</th></tr></thead>
+      <tbody>
+        {% for line in bom_lines %}
+          <tr>
+            <td>{{ line.internal_part_number }}</td><td>{{ line.description }}</td>
+            <td>{{ line.quantity }}</td><td>{{ line.order_quantity|default_if_none:'' }}</td>
+            <td>{{ line.vendor }}</td><td>{{ line.vendor_part_number }}</td>
+            <td>{% if line.line_total is not None %}${{ line.line_total }}{% endif %}</td>
+          </tr>
+        {% empty %}
+          <tr><td colspan="7">No BOM lines in this package.</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+{% endif %}
+<section>
+  <h2>Assembly guide</h2>
+  <ol class="chapter-list">
+    {% for document in documents %}
+      <li><a href="{% url 'catalog:guide_detail' release.key document.doc_id %}">{{ document.title }}</a></li>
+    {% empty %}
+      <li>No assembly chapters are included in this release.</li>
+    {% endfor %}
+  </ol>
+</section>
+{% endblock %}

@@ -153,13 +153,24 @@ variants:
     description: "450 V class - capacitor swap to 60x UCS2W680MHD 68uF/450V"
     rules:
       - exclude: {designation: UCS2D331MHD}           # case-insensitive exact
-      - exclude: {source: HW-C2-DCLMH-200-PRINTED-B}  # board / fab folder name
+      - exclude: {source: HW-C2-DCLMH-35MM-PRINTED-B}  # board / fab folder name
       - add: {designation: UCS2W680MHD, footprint: CAPPRD750W80D1800H3700,
               category: board, source: DCBusCapacitorBoard, quantity: 60,
               description: "Nichicon 68uF 450V electrolytic"}
       - add: {fab: HW-C2-DCLMH-250-450-PRINTED-A, quantity: 1}
       - setqty: {designation: 98044A224, quantity: 30}  # qty-only change
 ```
+
+A top-level `options` mapping defines human-readable selectors, and each build's
+`options` mapping records its selected values. These are emitted in
+`variants.json` for the documentation site's independent assembly, IO-board,
+and capacitor selectors.
+
+A `matrix` section expands enabled option combinations instead of requiring
+handwritten duplicates. `options` selects the dimensions, `base_options` and
+`default_options` supply fixed/default values, `name_fields` and optional
+`option_names`/`name_overrides` control stable package names, and `option_rules`
+maps each choice to its BOM substitutions.
 
 - `exclude` drops items matching a designation (case-insensitive exact) or a
   source (board name / `Mechanical/Fab/` folder name). `setqty` changes only a
@@ -192,7 +203,7 @@ After a multi-variant run, the root also gets:
 Both stay tracked in git alongside `Pricing_Report.md`; everything else under
 `Builds/` is gitignored. Note the two "variants" concepts live in different
 places: **build variants** (parts differ) under `FabricationData/Builds/`,
-**spares tiers** (only quantities differ) under `FabricationData/BOMs/Variants/`.
+**spares tiers** (only quantities differ) under each build's `BOMs/Variants/` directory.
 
 ## Importing real prices back
 

@@ -33,6 +33,11 @@ class ImportFixtureMixin:
             "dir": "Data/Releases/T/A",
             "artifacts": {
                 "vendor_boms": {"consolidated": "BOMs/Consolidated_BOM.csv"},
+                "builds": {
+                    "control-automotive": {
+                        "consolidated": "Builds/control-automotive/BOMs/Consolidated_BOM.csv"
+                    }
+                },
                 "price_estimate": {"total": "12.50"},
             },
         }
@@ -47,6 +52,9 @@ class ImportFixtureMixin:
             "2,2,,HW-T-RES-10K-A,10k resistor,mouser,71-TEST\n",
             encoding="utf-8",
         )
+        build_bom = release_dir / "Builds" / "control-automotive" / "BOMs" / "Consolidated_BOM.csv"
+        build_bom.parent.mkdir(parents=True)
+        build_bom.write_text(self.bom_path.read_text(encoding="utf-8"), encoding="utf-8")
         (parts_dir / "Database.json").write_text(
             json.dumps(
                 {
@@ -86,8 +94,10 @@ class ReleaseImportTests(ImportFixtureMixin, TestCase):
 
         self.assertTrue(created)
         self.assertEqual(release.status, Release.Status.IMPORTED)
-        self.assertEqual(release.bom_lines.count(), 1)
-        self.assertEqual(release.bom_lines.get().quantity, 2)
+        self.assertEqual(release.bom_lines.count(), 2)
+        self.assertEqual(release.bom_lines.get(variant="base").quantity, 2)
+        self.assertEqual(release.bom_lines.filter(variant="control-automotive").count(), 1)
+        self.assertIn("control-automotive", release.variants)
         self.assertEqual(Part.objects.get().identity_key, "r_0603|10k")
         self.assertEqual(PartNumber.objects.get().part_number, "HW-T-RES-10K-A")
 
@@ -110,7 +120,7 @@ class ReleaseImportTests(ImportFixtureMixin, TestCase):
         with self.assertRaises(ReleaseImportError):
             import_release(self.repository, "CHASSIS-T-A")
 
-        self.assertEqual(Release.objects.get().bom_lines.get().quantity, 2)
+        self.assertEqual(Release.objects.get().bom_lines.get(variant="base").quantity, 2)
 
 
 class ReleaseVisibilityTests(TestCase):

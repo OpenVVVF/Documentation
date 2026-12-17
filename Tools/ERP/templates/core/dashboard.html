@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+{% block title %}Dashboard · OpenVVVF Hardware{% endblock %}
+{% block content %}
+<p class="eyebrow">Signed in as {{ user.username }}</p>
+<h1>Your builds</h1>
+<section>
+  <div class="section-heading"><h2>Workspaces</h2></div>
+  <div class="workspace-grid">
+    {% for membership in memberships %}
+      <a class="card workspace-card" href="{% url 'core:workspace_detail' membership.workspace.slug %}">
+        <strong>{{ membership.workspace.name }}</strong>
+        <span>{{ membership.get_role_display }}</span>
+      </a>
+    {% empty %}
+      <p class="empty-state">You do not belong to a workspace yet.</p>
+    {% endfor %}
+  </div>
+</section>
+<section>
+  <h2>Recent public releases</h2>
+  <div class="release-grid">
+    {% for release in recent_releases %}
+      <a class="card release-card" href="{% url 'catalog:release_detail' release.key %}">
+        <strong>{{ release.key }}</strong>
+        <span>{{ release.source_tag }}</span>
+      </a>
+    {% empty %}
+      <p class="empty-state">No public releases are available.</p>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

@@ -43,6 +43,29 @@ release_families:
     name: Chassis Size 2 with DC/DC Module
     description: C2 power stage plus 15 kW DC/DC converter module (Mechanical/DC-DC-Module.FCStd)
 
+# Optional hardware add-ons are informational until their board is released.
+# They are never injected into a chassis or control-module BOM automatically.
+optional_extras:
+  - id: c2-g7-bipolar-current-sensors
+    name: Bipolar Current Sensor Add-on
+    chassis: C2
+    generation: Gen7
+    status: In development
+    board: BipolarCurrentSensorAddOn
+    code: BIPCS
+    part_number: HW-C2-PCB-BIPCS-A
+    compatible_scopes: [control]
+    description: Driver for common closed-loop sensors in a two-control-module ABB ACS800 retrofit kit; incompatible with the native C2 power stage. Test evidence will be attached after design, fabrication, and validation.
+  - id: c2-dcdc
+    name: DC/DC Module
+    chassis: C2
+    generation: Gen7
+    status: Available
+    available: true
+    code: DCDC
+    build_suffix: dcdc
+    compatible_scopes: [inverter]
+
 # Application profiles documented in Docs/Safety-and-Compliance/HARA/Application-Profiles/.
 application_profiles:
   motorcycle:

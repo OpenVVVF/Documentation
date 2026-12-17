@@ -317,6 +317,12 @@ main {{ flex: 1; padding: 24px 28px; overflow-y: auto; }}
 .actions a.download:hover {{ background: var(--accent-dark); }}
 .actions a.cart {{ background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }}
 .actions a.cart:hover {{ background: var(--accent-dark); }}
+.config-code {{ max-width: 980px; margin: 0 0 18px; }}
+.config-code > label {{ display: block; color: var(--text-muted); font-size: 12px; font-weight: 600; margin-bottom: 5px; }}
+.config-code-row {{ display: flex; gap: 8px; align-items: center; }}
+.config-code input {{ flex: 1; min-width: 0; padding: 9px 11px; border: 1px solid var(--border); border-radius: 6px; font: 13px monospace; }}
+.config-code-row button {{ white-space: nowrap; }}
+#config-code-help {{ color: var(--text-muted); font-size: 12px; margin: 5px 0 0; overflow-wrap: anywhere; }}
 .sub-order {{ display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 14px; }}
 .sub-order button, .sub-order a {{
   padding: 6px 12px; border-radius: 6px; font-size: 13px; border: 1px solid var(--border);
@@ -330,7 +336,29 @@ th {{ background: var(--surface); font-family: var(--font-brand); position: stic
 tr:nth-child(even) {{ background: var(--surface); }}
 .empty {{ color: var(--text-muted); margin-top: 40px; }}
 #content {{ display: flex; gap: 24px; align-items: flex-start; }}
-#preview {{ flex: 1; min-width: 0; }}
+#preview {{ flex: 1; min-width: 0; overflow-x: auto; }}
+.pcba-links {{ display: flex; flex-direction: column; gap: 4px; min-width: 118px; }}
+.pcba-links a {{ white-space: nowrap; }}
+.extras {{ margin: 18px 0; padding-top: 14px; border-top: 1px solid var(--border-light); align-items: flex-start; }}
+.extras-body {{ flex: 1; min-width: 0; }}
+.extras .extras-title {{ display: block; min-width: 0; margin: 5px 0 8px; }}
+.extra-list {{ overflow: hidden; border: 1px solid var(--border-light); border-radius: 8px; background: #fff; }}
+.extra-row {{ display: flex; align-items: center; gap: 12px; padding: 10px 12px; }}
+.extra-row + .extra-row {{ border-top: 1px solid var(--border-light); }}
+.extra-row.is-disabled {{ background: var(--surface); }}
+.extras .extra-choice {{ display: flex; flex: 1; align-items: flex-start; gap: 9px; min-width: 0; margin: 0; cursor: pointer; }}
+.extra-row.is-disabled .extra-choice {{ cursor: default; }}
+.extra-choice input {{ flex-shrink: 0; width: 15px; height: 15px; margin: 2px 0 0; accent-color: var(--accent); }}
+.extra-copy {{ display: flex; flex-direction: column; gap: 2px; min-width: 0; }}
+.extra-name {{ font-size: 13px; font-weight: 600; }}
+.extra-compatibility {{ color: var(--text-muted); font-size: 12px; font-weight: 400; }}
+.extra-actions {{ display: flex; align-items: center; justify-content: flex-end; gap: 10px; flex-wrap: wrap; }}
+.extra-actions a {{ color: var(--accent-dark); font-size: 12px; white-space: nowrap; }}
+.extra-status {{ padding: 2px 7px; border: 1px solid var(--border); border-radius: 10px; color: var(--text-muted); font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; white-space: nowrap; }}
+.extra-status.is-development {{ border-color: #f3c2c8; color: var(--accent-dark); background: #fff5f6; }}
+.package-summary {{ margin: 12px 0; color: var(--text-muted); font-size: 12px; }}
+.package-summary span {{ display: block; }}
+.package-summary code {{ color: var(--text); overflow-wrap: anywhere; }}
 .guide-col {{ width: 560px; flex-shrink: 0; }}
 .guide {{
   flex-direction: column; gap: 14px; display: flex;
@@ -390,6 +418,12 @@ tr:nth-child(even) {{ background: var(--surface); }}
 .chip strong {{ color: var(--text); font-weight: 600; }}
 tr.unpriced td {{ color: var(--text-muted); }}
 #subassembly:disabled {{ opacity: 0.6; }}
+.configurator {{ max-width: 900px; margin: 0 0 24px; padding: 20px; border: 1px solid var(--border-light); border-radius: 10px; background: var(--surface); }}
+.configurator > h2 {{ font-family: var(--font-brand); margin: 0 0 4px; }}
+.configurator > p {{ color: var(--text-muted); margin: 0 0 18px; }}
+.config-step {{ display: flex; align-items: center; gap: 12px; margin: 12px 0; }}
+.config-step label {{ min-width: 240px; font-weight: 600; }}
+.config-step select {{ max-width: 520px; }}
 @media (max-width: 800px) {{
   .layout {{ flex-direction: column; }}
   aside {{ width: 100%; border-right: none; border-bottom: 1px solid var(--border-light); }}
@@ -410,14 +444,30 @@ tr.unpriced td {{ color: var(--text-muted); }}
   <aside>
     <div class="sel"><label>Chassis</label><select id="chassis" onchange="onChassis()"></select></div>
     <div class="sel"><label>Revision</label><select id="rev" onchange="onRev()"></select></div>
-    <div class="sel"><label>Variant</label><select id="variant" onchange="onVariant()"></select></div>
-    <div class="sel"><label>Subassembly</label><select id="subassembly" onchange="onSubassembly()"></select></div>
+    <div class="sel"><label for="subassembly">Board / subassembly</label><select id="subassembly" onchange="onSubassembly()"></select></div>
     <div class="vendors-label">Vendors</div>
     <div id="vendors"></div>
   </aside>
   <main>
+    <section class="configurator">
+      <h2>Configure your Gen7 C2</h2>
+      <p>Choose the hardware you need. The BOM, price, and manufacturing files update below.</p>
+      <div id="build-options"></div>
+      <div id="optional-extras"></div>
+      <div id="power-options"></div>
+      <div class="sel config-step" id="spares-wrap"><span class="step-num">6</span><label>Add spare parts</label><select id="spares" onchange="onSpares()"></select></div>
+    </section>
     <div class="meta" id="meta"></div>
     <div class="actions" id="actions"></div>
+    <section class="config-code" id="config-code-section">
+      <label for="config-code">Configuration code</label>
+      <div class="config-code-row">
+        <input id="config-code" spellcheck="false" autocomplete="off">
+        <button onclick="copyConfigCode()">Copy</button>
+        <button onclick="applyConfigCode()">Apply</button>
+      </div>
+      <p id="config-code-help">Copy this configuration or paste a code to restore it.</p>
+    </section>
     <div id="content">
       <div id="preview"><p class="empty">Select a vendor on the left to preview its BOM.</p></div>
       <div class="guide-col" id="guide-col" style="display:none">
@@ -507,6 +557,7 @@ function toggleGuide() {{
 }}
 
 const MANIFEST = {manifest};
+const OPTIONAL_EXTRAS = {optional_extras};
 const ROOT = "{root}";
 const VENDOR_LABELS = {{mouser: "Mouser", mcmaster: "McMaster-Carr", sendcutsend: "SendCutSend",
   digikey: "DigiKey", pcb: "PCBs", printed: "3D Printed"}};
@@ -532,7 +583,7 @@ const SHARED_CART_LABELS = {{
   digikey: "Open shared DigiKey list \\u2197",
 }};
 
-let state = {{chassis: null, rev: null, variant: "base", vendor: null, subassembly: "all"}};
+let state = {{chassis: null, rev: null, variant: "base", spares: "none", addons: [], vendor: null, subassembly: "all"}};
 let subDoc = null;  // Subassembly_Pricing.json for the current chassis/rev/variant
 const subDocCache = {{}};
 let sharedCarts = null;  // null until fetched; {{}} when the file is absent
@@ -594,7 +645,14 @@ function init() {{
   loadSharedCarts().then(() => renderVendors());
   state.chassis = state.chassis || rel[0].chassis;
   fill(document.getElementById("chassis"), [...new Set(rel.map(e => e.chassis))].sort(), state.chassis);
+  const config = new URLSearchParams(location.search).get("config");
   onChassis();
+  if (config) {{
+    try {{
+      restoreConfigCode(config);
+      document.getElementById("config-code-help").textContent = "Restored: " + currentConfigCode();
+    }} catch (error) {{ document.getElementById("config-code-help").textContent = error.message; }}
+  }}
   const h = location.hash.slice(1);
   if (VENDOR_LABELS[h]) {{
     state.vendor = h;
@@ -625,25 +683,228 @@ function onChassis() {{
   onRev();
 }}
 
-function onRev() {{
-  state.rev = document.getElementById("rev").value;
-  const e = current();
-  const artifacts = e.artifacts || {{}};
-  const builds = Object.keys(artifacts.builds || {{}});
-  const spares = Object.keys(artifacts.variants || {{}});
-  const variants = ["base"].concat(builds, spares);
-  state.variant = "base";
-  fill(document.getElementById("variant"), variants, state.variant);
-  for (const option of document.getElementById("variant").options) {{
-    if (option.value === "base") option.textContent = "base — default build";
-    else if (builds.includes(option.value)) option.textContent = option.value + " — build package";
-    else option.textContent = option.value + " — spares tier";
+function buildOptionData() {{
+  const artifacts = (current() || {{}}).artifacts || {{}};
+  return {{
+    schema: artifacts.build_options || {{}},
+    variants: artifacts.build_variant_options || {{}},
+    defaultName: artifacts.default_build_variant || "",
+  }};
+}}
+
+function optionsForVariant(name, data) {{
+  const key = name === "base" ? data.defaultName : name;
+  return data.variants[key] || null;
+}}
+
+function selectBuildOption(group, value) {{
+  const data = buildOptionData();
+  const desired = {{...(currentBuildOptions() || {{}}), [group]: value}};
+  const candidates = ["base"].concat(Object.keys((current().artifacts || {{}}).builds || {{}}));
+  const exact = name => {{
+    const options = optionsForVariant(name, data);
+    return options && Object.entries(desired).every(([key, val]) => options[key] === val);
+  }};
+  let chosen = candidates.find(exact);
+  if (!chosen) chosen = candidates.find(name => {{
+    const options = optionsForVariant(name, data);
+    return options && options[group] === value &&
+      (!desired.scope || options.scope === desired.scope);
+  }});
+  if (!chosen) return;
+  state.variant = chosen;
+  onVariant();
+}}
+
+function currentBuildOptions() {{
+  const data = buildOptionData();
+  return optionsForVariant(state.variant, data);
+}}
+
+function renderBuildOptions() {{
+  const baseContainer = document.getElementById("build-options");
+  const powerContainer = document.getElementById("power-options");
+  const data = buildOptionData();
+  const options = currentBuildOptions();
+  baseContainer.innerHTML = "";
+  powerContainer.innerHTML = "";
+  if (!options) return;
+  const steps = {{scope: 1, io: 2, igbt: 4, capacitor: 5}};
+  const ordered = Object.entries(data.schema).sort((left, right) =>
+    (steps[left[0]] || 4) - (steps[right[0]] || 4));
+  for (const [group, config] of ordered) {{
+    if (!(group in options)) continue;
+    const container = steps[group] >= 4 ? powerContainer : baseContainer;
+    const wrapper = document.createElement("div");
+    wrapper.className = "sel config-step";
+    const step = document.createElement("span");
+    step.className = "step-num";
+    step.textContent = steps[group] || 4;
+    wrapper.appendChild(step);
+    const label = document.createElement("label");
+    label.textContent = config.label || group;
+    const select = document.createElement("select");
+    for (const [value, text] of Object.entries(config.choices || {{}})) {{
+      const option = document.createElement("option");
+      option.value = value;
+      option.textContent = text;
+      select.appendChild(option);
+    }}
+    for (const [value, text] of Object.entries(config.unavailable_choices || {{}})) {{
+      const option = document.createElement("option");
+      option.value = value;
+      option.textContent = text;
+      option.disabled = true;
+      select.appendChild(option);
+    }}
+    select.value = options[group];
+    select.onchange = () => selectBuildOption(group, select.value);
+    wrapper.appendChild(label);
+    wrapper.appendChild(select);
+    container.appendChild(wrapper);
+  }}
+}}
+
+function buildForOptions(selected) {{
+  const data = buildOptionData();
+  const candidates = ["base"].concat(Object.keys((current().artifacts || {{}}).builds || {{}}));
+  return candidates.find(name => {{
+    const options = optionsForVariant(name, data);
+    return options && Object.entries(selected).every(([key, value]) => options[key] === value);
+  }});
+}}
+
+function toggleConfigAddon(code, enabled) {{
+  state.addons = state.addons.filter(item => item !== code);
+  if (enabled) state.addons.push(code);
+  state.addons.sort();
+  const extra = OPTIONAL_EXTRAS.find(item => item.code === code && item.chassis === state.chassis);
+  if (extra && extra.build_suffix) {{
+    const data = buildOptionData();
+    const currentName = state.variant === "base" ? data.defaultName : state.variant;
+    const suffix = "-" + extra.build_suffix;
+    if (enabled) state.variant = currentName + suffix;
+    else if (currentName.endsWith(suffix))
+      state.variant = currentName.slice(0, -suffix.length) || "base";
   }}
   onVariant();
 }}
 
+function extraCompatible(extra, options) {{
+  if (extra.compatible_scopes && !extra.compatible_scopes.includes(options.scope)) return false;
+  return !(extra.incompatible_scopes || []).includes(options.scope);
+}}
+
+function extraCompatibilityLabel(extra) {{
+  const labels = {{control: "Control module only", inverter: "Full inverter only"}};
+  const compatible = ["control", "inverter"].filter(scope => extraCompatible(extra, {{scope}}));
+  return compatible.length === 1 ? labels[compatible[0]] : "";
+}}
+
+function renderOptionalExtras() {{
+  const container = document.getElementById("optional-extras");
+  const extras = OPTIONAL_EXTRAS.filter(extra => extra.chassis === state.chassis);
+  const selectedOptions = currentBuildOptions() || {{}};
+  state.addons = state.addons.filter(code => extras.some(extra =>
+    extra.code === code && extraCompatible(extra, selectedOptions) &&
+    (!extra.build_suffix || state.variant.endsWith("-" + extra.build_suffix)) &&
+    (extra.available === true || (extra.status || "").toLowerCase() === "released")));
+  for (const extra of extras) {{
+    const available = extraCompatible(extra, selectedOptions) &&
+      (extra.available === true || (extra.status || "").toLowerCase() === "released");
+    if (available && extra.build_suffix && state.variant.endsWith("-" + extra.build_suffix) &&
+        !state.addons.includes(extra.code))
+      state.addons.push(extra.code);
+  }}
+  state.addons.sort();
+  if (!extras.length) {{ container.innerHTML = ""; return; }}
+  let html = '<div class="extras config-step"><span class="step-num">3</span>' +
+    '<div class="extras-body"><label class="extras-title">Optional add-ons</label><div class="extra-list">';
+  for (const extra of extras) {{
+    const released = extra.available === true || (extra.status || "").toLowerCase() === "released";
+    const available = extraCompatible(extra, selectedOptions) && released;
+    const statusClass = (extra.status || "").toLowerCase() === "in development" ? " is-development" : "";
+    html += '<div class="extra-row' + (available ? "" : " is-disabled") + '">' +
+      '<label class="extra-choice"><input type="checkbox" data-addon="' + (extra.code || "") + '"' +
+      (state.addons.includes(extra.code) ? " checked" : "") + (available ? "" : " disabled") + '>' +
+      '<span class="extra-copy"><span class="extra-name">' + extra.name + '</span>' +
+      '<span class="extra-compatibility">' + extraCompatibilityLabel(extra) + '</span></span></label>' +
+      '<div class="extra-actions">';
+    if (extra.status)
+      html += '<span class="extra-status' + statusClass + '">' + extra.status + '</span>';
+    if (extra.part_number)
+      html += '<a href="../PCB-Tool/pcb-tool.html#' + extra.part_number + '">PCB details ↗</a>';
+    html += '</div></div>';
+  }}
+  container.innerHTML = html + "</div></div></div>";
+  for (const input of container.querySelectorAll("[data-addon]"))
+    input.onchange = () => toggleConfigAddon(input.dataset.addon, input.checked);
+}}
+
+function availableSpares() {{
+  return availableSparesFor(state.variant);
+}}
+
+function renderSparesOptions() {{
+  const tiers = availableSpares();
+  if (!tiers.includes(state.spares)) state.spares = "none";
+  const select = document.getElementById("spares");
+  fill(select, ["none"].concat(tiers), state.spares);
+  for (const option of select.options)
+    option.textContent = option.value === "none" ? "None" :
+      option.value[0].toUpperCase() + option.value.slice(1);
+  document.getElementById("spares-wrap").style.display = tiers.length ? "flex" : "none";
+}}
+
+function renderStepNumbers() {{
+  let number = 1;
+  for (const row of document.querySelectorAll(".configurator .config-step")) {{
+    if (getComputedStyle(row).display === "none") continue;
+    const badge = row.querySelector(".step-num");
+    if (badge) badge.textContent = number++;
+  }}
+}}
+
+function onRev() {{
+  state.rev = document.getElementById("rev").value;
+  const artifacts = current().artifacts || {{}};
+  const builds = Object.keys(artifacts.builds || {{}});
+  const params = new URLSearchParams(location.search);
+  const requested = params.get("variant");
+  state.variant = ["base"].concat(builds).includes(requested) ? requested : "base";
+  state.spares = params.get("spares") || "none";
+  renderOptionalExtras();
+  onVariant();
+}}
+
+function updateShareURL() {{
+  const url = new URL(location.href);
+  url.searchParams.delete("config");
+  if (state.variant === "base") url.searchParams.delete("variant");
+  else url.searchParams.set("variant", state.variant);
+  if (state.spares === "none") url.searchParams.delete("spares");
+  else url.searchParams.set("spares", state.spares);
+  history.replaceState(null, "", url);
+}}
+
 function onVariant() {{
-  state.variant = document.getElementById("variant").value;
+  updateShareURL();
+  state.vendor = null;
+  state.subassembly = "all";
+  renderBuildOptions();
+  renderSparesOptions();
+  renderOptionalExtras();
+  renderStepNumbers();
+  renderVendors();
+  renderGuide();
+  loadSubassemblies();
+  document.getElementById("preview").innerHTML =
+    '<p class="empty">Select a vendor on the left to preview its BOM.</p>';
+}}
+
+function onSpares() {{
+  state.spares = document.getElementById("spares").value;
+  updateShareURL();
   state.vendor = null;
   state.subassembly = "all";
   renderVendors();
@@ -653,25 +914,138 @@ function onVariant() {{
     '<p class="empty">Select a vendor on the left to preview its BOM.</p>';
 }}
 
-function boms() {{
-  const e = current();
-  const a = (e && e.artifacts) || {{}};
-  if (state.variant === "base") return a.vendor_boms || {{}};
-  return (a.builds || {{}})[state.variant] || (a.variants || {{}})[state.variant] || {{}};
+function selectedPriceKey() {{
+  if (state.spares === "none") return state.variant;
+  return state.variant === "base" ? state.spares : state.variant + ":" + state.spares;
 }}
 
-// Per-subassembly pricing: mirrors the boms() resolution, keyed off the
-// manifest's subassembly_pricing paths written by hwrelease export.
+const CONFIG_FAMILY = "OVV7C2";
+const SPARE_CODES = {{none: "SPRN", standard: "SPRS", generous: "SPRG"}};
+
+function optionCode(data, group, value) {{
+  const codes = (data.schema[group] || {{}}).codes || {{}};
+  const token = codes[value];
+  if (!token) throw new Error("No configuration code is registered for " + group + "=" + value);
+  return token;
+}}
+
+function optionValueForCode(data, group, token) {{
+  const codes = (data.schema[group] || {{}}).codes || {{}};
+  const match = Object.entries(codes).find(([, value]) => value === token);
+  if (!match) throw new Error("Unknown " + group + " token: " + token);
+  return match[0];
+}}
+
+function currentConfigCode() {{
+  const data = buildOptionData();
+  const options = currentBuildOptions();
+  if (!options || !data.schema.scope) return "";
+  const parts = [CONFIG_FAMILY, optionCode(data, "scope", options.scope)];
+  for (const group of ["io", "igbt", "capacitor"])
+    if (group in options) parts.push(optionCode(data, group, options[group]));
+  parts.push(SPARE_CODES[state.spares] || "SPRN");
+  return parts.join("-") + state.addons.slice().sort().map(code => "+" + code).join("");
+}}
+
+function renderConfigCode() {{
+  const code = currentConfigCode();
+  const section = document.getElementById("config-code-section");
+  section.style.display = code ? "block" : "none";
+  const input = document.getElementById("config-code");
+  if (document.activeElement !== input) input.value = code;
+}}
+
+async function copyConfigCode() {{
+  const code = currentConfigCode();
+  if (!code) return;
+  await navigator.clipboard.writeText(code);
+  document.getElementById("config-code-help").textContent = "Copied: " + code;
+}}
+
+function availableSparesFor(variant) {{
+  const artifacts = (current() || {{}}).artifacts || {{}};
+  if (variant === "base") return Object.keys(artifacts.variants || {{}});
+  return Object.keys((artifacts.build_spares || {{}})[variant] || {{}});
+}}
+
+function restoreConfigCode(raw) {{
+  const data = buildOptionData();
+  if (!data.schema.scope) throw new Error("This release does not support configuration codes.");
+  const normalized = raw.trim().replace(/\\s+/g, "").replace(/_/g, "-").toUpperCase();
+  const segments = normalized.split("+");
+  const tokens = segments.shift().split("-");
+  if (tokens[0] !== CONFIG_FAMILY) throw new Error("Expected configuration family " + CONFIG_FAMILY);
+  const selected = {{scope: optionValueForCode(data, "scope", tokens[1] || "")}};
+  const fields = selected.scope === "control" ? ["io", "spares"] : ["io", "igbt", "capacitor", "spares"];
+  let index = 2;
+  let spares = "none";
+  for (const group of fields) {{
+    const token = tokens[index++];
+    if (!token) throw new Error("Configuration is missing the " + group + " field.");
+    if (group === "spares") {{
+      const match = Object.entries(SPARE_CODES).find(([, code]) => code === token);
+      if (!match) throw new Error("Unknown spares token: " + token);
+      spares = match[0];
+    }} else selected[group] = optionValueForCode(data, group, token);
+  }}
+  if (index !== tokens.length) throw new Error("Unexpected trailing configuration field: " + tokens[index]);
+  let build = buildForOptions(selected);
+  if (!build) throw new Error("That option combination is not available in this release.");
+  const addons = [];
+  for (const code of segments) {{
+    if (!code) throw new Error("Empty add-on suffix.");
+    if (addons.includes(code)) throw new Error("Duplicate add-on: " + code);
+    const extra = OPTIONAL_EXTRAS.find(item => item.code === code && item.chassis === state.chassis);
+    if (!extra) throw new Error("Unknown add-on: " + code);
+    if (extra.compatible_scopes && !extra.compatible_scopes.includes(selected.scope))
+      throw new Error(code + " is not compatible with the selected assembly scope.");
+    if ((extra.incompatible_scopes || []).includes(selected.scope))
+      throw new Error(code + " is incompatible with the native C2 power stage.");
+    if (extra.available !== true && (extra.status || "").toLowerCase() !== "released")
+      throw new Error(code + " is not available in this release.");
+    if (extra.build_suffix) build += "-" + extra.build_suffix;
+    addons.push(code);
+  }}
+  if (spares !== "none" && !availableSparesFor(build).includes(spares))
+    throw new Error("The " + spares + " spares policy is not available for " + build + ".");
+  state.variant = build;
+  state.spares = spares;
+  state.addons = addons.sort();
+  onVariant();
+}}
+
+function applyConfigCode() {{
+  const help = document.getElementById("config-code-help");
+  try {{
+    restoreConfigCode(document.getElementById("config-code").value);
+    help.textContent = "Restored: " + currentConfigCode();
+  }} catch (error) {{ help.textContent = error.message; }}
+}}
+
+function boms() {{
+  const a = (current() || {{}}).artifacts || {{}};
+  if (state.spares !== "none") {{
+    if (state.variant === "base") return (a.variants || {{}})[state.spares] || {{}};
+    return ((a.build_spares || {{}})[state.variant] || {{}})[state.spares] || {{}};
+  }}
+  if (state.variant === "base") return a.vendor_boms || {{}};
+  return (a.builds || {{}})[state.variant] || {{}};
+}}
+
+// Per-subassembly pricing mirrors the selected build and optional spares tier.
 function subassemblyPath() {{
-  const e = current();
-  const sp = (e && e.artifacts && e.artifacts.subassembly_pricing) || null;
+  const sp = (current() || {{}}).artifacts.subassembly_pricing || null;
   if (!sp) return null;
+  if (state.spares !== "none") {{
+    if (state.variant === "base") return (sp.tiers || {{}})[state.spares] || null;
+    return ((sp.build_tiers || {{}})[state.variant] || {{}})[state.spares] || null;
+  }}
   if (state.variant === "base") return sp.base || null;
-  return (sp.builds || {{}})[state.variant] || (sp.tiers || {{}})[state.variant] || null;
+  return (sp.builds || {{}})[state.variant] || null;
 }}
 
 async function loadSubassemblies() {{
-  const key = state.chassis + "|" + state.rev + "|" + state.variant;
+  const key = state.chassis + "|" + state.rev + "|" + selectedPriceKey();
   subDoc = null;
   renderSubOptions();
   const path = subassemblyPath();
@@ -686,7 +1060,7 @@ async function loadSubassemblies() {{
     }} catch (err) {{ doc = null; }}
     subDocCache[url] = doc;
   }}
-  if (key !== state.chassis + "|" + state.rev + "|" + state.variant) return;  // changed mid-fetch
+  if (key !== state.chassis + "|" + state.rev + "|" + selectedPriceKey()) return;  // changed mid-fetch
   subDoc = doc;
   renderSubOptions();
 }}
@@ -698,7 +1072,7 @@ function renderSubOptions() {{
     // Releases exported before per-subassembly pricing have no JSON yet.
     const o = document.createElement("option");
     o.value = "all";
-    o.textContent = "All (no per-subassembly data yet)";
+    o.textContent = "All together (no per-board data yet)";
     o.disabled = true;
     o.selected = true;
     sel.appendChild(o);
@@ -706,7 +1080,7 @@ function renderSubOptions() {{
   }}
   const all = document.createElement("option");
   all.value = "all";
-  all.textContent = "All subassemblies — $" + subDoc.total;
+  all.textContent = "All together — $" + subDoc.total;
   sel.appendChild(all);
   for (const [slug, sub] of Object.entries(subDoc.subassemblies || {{}})) {{
     const o = document.createElement("option");
@@ -719,6 +1093,7 @@ function renderSubOptions() {{
 
 function onSubassembly() {{
   state.subassembly = document.getElementById("subassembly").value;
+  renderVendors();
   renderPreview();
 }}
 
@@ -731,15 +1106,24 @@ function renderSubassembly() {{
   const div = document.getElementById("preview");
   const sub = subDoc && (subDoc.subassemblies || {{}})[state.subassembly];
   if (!sub) {{ div.innerHTML = '<p class="empty">No pricing data for this subassembly.</p>'; return; }}
-  let html = "<h3>" + sub.name + " — $" + sub.total + "</h3>";
-  const vendorChips = Object.entries(sub.vendors || {{}});
+  const mouserOnly = state.vendor === "mouser";
+  const allLines = sub.lines || [];
+  const lines = mouserOnly ? allLines.filter(line => line.vendor === "mouser") : allLines;
+  const total = mouserOnly ? ((sub.vendors || {{}}).mouser || "0.00") : sub.total;
+  let html = "<h3>" + sub.name + (mouserOnly ? " — Mouser" : "") + " — $" + total + "</h3>";
+  const vendorChips = Object.entries(sub.vendors || {{}})
+    .filter(([vendor]) => !mouserOnly || vendor === "mouser");
   if (vendorChips.length) {{
     html += '<div class="chips">';
     for (const [v, amt] of vendorChips)
       html += '<span class="chip">' + (PRICE_NAMES[v] || v) + " <strong>$" + amt + "</strong></span>";
     html += "</div>";
   }}
-  const nUnpriced = (sub.lines || []).filter(l => l.unit == null).length;
+  if (!lines.length) {{
+    div.innerHTML = html + '<p class="empty">No Mouser parts are used in this subassembly.</p>';
+    return;
+  }}
+  const nUnpriced = lines.filter(l => l.unit == null).length;
   html += '<p class="meta">Prices assume ordering only this subassembly: pack sizes are ' +
     "rounded up per subassembly, so the subassemblies can add up to more than the " +
     "whole-BOM estimate." +
@@ -748,7 +1132,7 @@ function renderSubassembly() {{
   html += "<table><thead><tr>" +
     "<th>Internal P/N</th><th>Description</th><th>Qty</th><th>Order Qty</th>" +
     "<th>Unit</th><th>Total</th><th>Vendor</th></tr></thead><tbody>";
-  for (const l of (sub.lines || [])) {{
+  for (const l of lines) {{
     const unpriced = l.unit == null;
     html += "<tr" + (unpriced ? ' class="unpriced"' : "") + ">" +
       "<td>" + (l.pn || "") + "</td>" +
@@ -766,18 +1150,17 @@ function renderSubassembly() {{
   // Per-vendor "copy for paste-import" buttons cover only this subassembly.
   const holder = document.createElement("div");
   holder.className = "sub-order";
-  for (const v of ["mouser", "mcmaster"]) {{
-    const lines = (sub.lines || [])
-      .filter(l => l.vendor === v && (l.vendor_pn || "").trim());
-    if (!lines.length) continue;  // older pricing JSONs have no vendor_pn yet
+  for (const v of (mouserOnly ? ["mouser"] : ["mouser", "mcmaster"])) {{
+    const vendorLines = allLines.filter(l => l.vendor === v && (l.vendor_pn || "").trim());
+    if (!vendorLines.length) continue;  // older pricing JSONs have no vendor_pn yet
     const delim = v === "mcmaster" ? "," : "\\t";
     const b = document.createElement("button");
-    const label = "Copy " + PRICE_NAMES[v] + " order list (" + lines.length + " lines)";
+    const label = "Copy " + PRICE_NAMES[v] + " order list (" + vendorLines.length + " lines)";
     b.textContent = label;
     b.onclick = async () => {{
       window.open(IMPORT_URLS[v], "_blank", "noopener");  // sync: popup blockers
       await navigator.clipboard.writeText(
-        lines.map(l => l.vendor_pn.trim() + delim + l.order_qty).join("\\n") + "\\n");
+        vendorLines.map(l => l.vendor_pn.trim() + delim + l.order_qty).join("\\n") + "\\n");
       b.textContent = "Copied!";
       setTimeout(() => b.textContent = label, 2000);
     }};
@@ -809,7 +1192,7 @@ function orderListText(vendor, rows) {{
 async function copyOrderList(vendor, btn) {{
   // Open the import page synchronously so popup blockers see the user click.
   window.open(IMPORT_URLS[vendor], "_blank", "noopener");
-  const key = state.chassis + "|" + state.rev + "|" + state.variant + "|" + vendor;
+  const key = state.chassis + "|" + state.rev + "|" + selectedPriceKey() + "|" + vendor;
   let rows = previewKey === key ? previewRows : null;
   if (!rows) {{
     const e = current();
@@ -827,6 +1210,7 @@ async function copyOrderList(vendor, btn) {{
 }}
 
 function renderVendors() {{
+  renderConfigCode();
   const e = current();
   const box = document.getElementById("vendors");
   box.innerHTML = "";
@@ -834,16 +1218,17 @@ function renderVendors() {{
   const est = ((e.artifacts || {{}}).price_estimate) || {{}};
   const estVendors = est.vendors || {{}};
   const estVariants = est.variants || {{}};
-  const varVend = ((est.variant_vendors || {{}})[state.variant]) || null;
-  const priceFor = key => state.variant === "base"
+  const priceKey = selectedPriceKey();
+  const varVend = ((est.variant_vendors || {{}})[priceKey]) || null;
+  const priceFor = key => priceKey === "base"
     ? estVendors[PRICE_NAMES[key]]
-    : (varVend && varVend[key] !== undefined ? varVend[key] : estVendors[PRICE_NAMES[key]]);
+    : (varVend && varVend[key] !== undefined ? varVend[key] : "");
   let meta = "Chassis " + e.chassis + " · Rev " + e.rev + " · source tag <code>" + e.source_tag + "</code>" +
     (e.source_url ? ' · <a href="' + e.source_url + '" target="_blank" rel="noopener">source \\u2197</a>' : "");
-  const varTotal = state.variant === "base" ? (est.total || estVariants.base) : estVariants[state.variant];
+  const varTotal = priceKey === "base" ? (est.total || estVariants.base) : estVariants[priceKey];
   if (varTotal)
     meta += " · <strong>Est. total (" + (est.qty || 1) + " unit" + ((est.qty || 1) > 1 ? "s" : "") +
-            ", " + state.variant + "): $" + varTotal + "</strong>";
+            ", " + priceKey + "): $" + varTotal + "</strong>";
   document.getElementById("meta").innerHTML = meta;
   for (const [key, label] of Object.entries(VENDOR_LABELS)) {{
     if (!map[key] && !(key === "printed" && mechParts("3d_print").length)) continue;
@@ -851,10 +1236,11 @@ function renderVendors() {{
     b.className = "vn" + (state.vendor === key ? " active" : "");
     b.innerHTML = label + (priceFor(key) ? "<small>$" + priceFor(key) + "</small>" : "");
     b.onclick = () => {{
-      // Vendor tables span the whole BOM: drop any subassembly selection.
       state.vendor = key;
-      state.subassembly = "all";
-      document.getElementById("subassembly").value = "all";
+      if (key !== "mouser") {{
+        state.subassembly = "all";
+        document.getElementById("subassembly").value = "all";
+      }}
       renderVendors();
       renderGuide();
       renderPreview();
@@ -871,7 +1257,7 @@ function renderVendors() {{
     a.textContent = label;
     actions.appendChild(a);
   }}
-  if (state.vendor && map[state.vendor]) {{
+  if (state.vendor && map[state.vendor] && !(state.vendor === "mouser" && state.subassembly !== "all")) {{
     const a = document.createElement("a");
     a.className = "download";
     a.href = ROOT + e.dir + "/" + map[state.vendor];
@@ -879,7 +1265,7 @@ function renderVendors() {{
     a.textContent = "Download CSV";
     actions.appendChild(a);
   }}
-  if (state.vendor === "mouser" && map.mouser) {{
+  if (state.vendor === "mouser" && map.mouser && state.subassembly === "all") {{
     // Paste the whole BOM into Mouser's Part List Import (pn<tab>qty lines).
     const b = document.createElement("button");
     b.textContent = "Copy order list";
@@ -915,24 +1301,47 @@ function parseCSV(text) {{
   return rows;
 }}
 
+const includedPartCache = {{}};
+
+async function selectedPartNumbers() {{
+  const key = state.chassis + "|" + state.rev + "|" + selectedPriceKey();
+  if (includedPartCache[key]) return includedPartCache[key];
+  const e = current();
+  const path = (boms() || {{}}).consolidated;
+  if (!e || !path) return null;
+  const response = await fetch(ROOT + e.dir + "/" + path);
+  if (!response.ok) return null;
+  const rows = parseCSV(await response.text());
+  const indexes = ["Internal P/N", "Manufacturer Part No.", "Vendor P/N", "Description"]
+    .map(name => rows[0].indexOf(name)).filter(index => index >= 0);
+  const included = new Set();
+  for (const row of rows.slice(1))
+    for (const index of indexes)
+      if (row[index]) included.add(row[index]);
+  includedPartCache[key] = included;
+  return included;
+}}
+
 async function loadPreview() {{
   const e = current();
   const map = boms();
   const div = document.getElementById("preview");
   if (!state.vendor) return;
-  const selected = state.chassis + "|" + state.rev + "|" + state.variant + "|" + state.vendor;
+  const selected = state.chassis + "|" + state.rev + "|" + selectedPriceKey() + "|" + state.vendor;
   if (state.vendor === "sendcutsend" || state.vendor === "printed") {{
-    // Spec cards carry everything for fabricated/printed parts; skip the
-    // CSV table (it stays available via Download CSV).
-    div.innerHTML = mechCards(state.vendor === "printed" ? "3d_print" : "laser_cut") ||
-      '<p class="empty">No part exports for this revision.</p>';
+    const included = await selectedPartNumbers();
+    if (selected !== state.chassis + "|" + state.rev + "|" + selectedPriceKey() + "|" + state.vendor)
+      return;
+    const proc = state.vendor === "printed" ? "3d_print" : "laser_cut";
+    div.innerHTML = mechCards(proc, included) ||
+      '<p class="empty">No fabricated parts are used in this configuration.</p>';
     return;
   }}
   if (!map[state.vendor]) return;
   const r = await fetch(ROOT + e.dir + "/" + map[state.vendor]);
   const rows = parseCSV(await r.text());
   if (state.subassembly !== "all" ||
-      selected !== state.chassis + "|" + state.rev + "|" + state.variant + "|" + state.vendor)
+      selected !== state.chassis + "|" + state.rev + "|" + selectedPriceKey() + "|" + state.vendor)
     return;  // selection changed mid-fetch; leave the newer view in place
   previewRows = rows;
   previewKey = selected;
@@ -982,7 +1391,7 @@ async function loadPreview() {{
       if (pcba.zip) links.push('<a href="' + pcba.zip + '" download>PCBA zip</a>');
       if (pcba.bom) links.push('<a href="' + pcba.bom + '" download>Assembly BOM</a>');
       if (pcba.placement) links.push('<a href="' + pcba.placement + '" download>Placement CPL</a>');
-      html += "<td>" + links.join(" · ") + "</td>";
+      html += '<td><div class="pcba-links">' + links.join("") + "</div></td>";
       html += "<td>" + (notesFor[row[1]] || "") + "</td>";
     }}
     if (stepFor) {{
@@ -996,10 +1405,26 @@ async function loadPreview() {{
   div.innerHTML = html;
 }}
 
-function mechParts(proc) {{
+function includedPartMatches(included, partNumber, partName = "") {{
+  const normalized = value => value.toLowerCase().replace(/[^a-z0-9]/g, "");
+  const names = [partNumber];
+  if (partName) names.push(partName);
+  for (const name of names) {{
+    const bare = normalized(name.replace(/^HW-[A-Z0-9]+-/, ""));
+    for (const value of included) {{
+      const candidate = normalized(value);
+      if (candidate === normalized(name) || candidate.endsWith(bare)) return true;
+    }}
+  }}
+  return false;
+}}
+
+function mechParts(proc, included = null) {{
   // proc: "laser_cut" | "3d_print" | null (all)
   return Object.values(MANIFEST).filter(x => {{
     if (!x.mech || x.chassis !== state.chassis || x.rev !== state.rev) return false;
+    if (included && !includedPartMatches(included, x.part_number,
+        (x.artifacts.info_fields || {{}}).PartName || "")) return false;
     if (!proc) return true;
     const p = (x.artifacts.fab_spec || {{}}).process ||
               (x.artifacts.info_fields || {{}}).Process || "";
@@ -1009,8 +1434,8 @@ function mechParts(proc) {{
   }});
 }}
 
-function mechCards(proc) {{
-  const parts = mechParts(proc);
+function mechCards(proc, included = null) {{
+  const parts = mechParts(proc, included);
   if (!parts.length) return "";
   let html = '<div class="mech-cards">';
   for (const p of parts) {{
@@ -1058,9 +1483,11 @@ init();
 """
 
 
-def render_bom_tool_html(manifest: Dict[str, dict], root: str = _ROOT) -> str:
+def render_bom_tool_html(manifest: Dict[str, dict], root: str = _ROOT,
+                         optional_extras=None) -> str:
     data = json.dumps(manifest, sort_keys=True)
-    return _BOM_PAGE.format(root=root, manifest=data)
+    extras = json.dumps(list(optional_extras or []), sort_keys=True)
+    return _BOM_PAGE.format(root=root, manifest=data, optional_extras=extras)
 
 
 def build_viewer(manifest_path: Optional[Path] = None,
@@ -1077,7 +1504,8 @@ def build_viewer(manifest_path: Optional[Path] = None,
           f"({sum(1 for e in manifest.values() if 'board' in e)} board revision(s))")
     bom_path = out_path.parent.parent / "BOM-Tool" / "bom-tool.html"
     bom_path.parent.mkdir(parents=True, exist_ok=True)
-    bom_path.write_text(render_bom_tool_html(manifest))
+    optional_extras = core.load_products().get("optional_extras", [])
+    bom_path.write_text(render_bom_tool_html(manifest, optional_extras=optional_extras))
     print(f"Wrote {bom_path.relative_to(core.REPO_ROOT)} "
           f"({sum(1 for e in manifest.values() if 'board' not in e and 'mech' not in e)} chassis release(s))")
     return 0

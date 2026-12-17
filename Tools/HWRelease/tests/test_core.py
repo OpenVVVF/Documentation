@@ -167,11 +167,20 @@ def test_export_chassis_boms_copies_build_variants(tmp_path):
         "subassemblies": {}, "total": "99.00", "unpriced": 0}))
     # The hardware repo's per-build .gitignore must not ride along: this repo
     # commits Data/Releases/ wholesale.
+    tier = build / "Variants" / "standard"
+    tier.mkdir(parents=True)
+    (tier / "mouser_bom.csv").write_text("pn,qty\nY,70\n")
+    (tier / "Consolidated_BOM.csv").write_text(
+        "Quantity,Line Total,Vendor\n70,110.00,mouser\n")
+    (tier / "Subassembly_Pricing.json").write_text(json.dumps({"total": "110.00"}))
     (fab / "Builds" / "450v" / ".gitignore").write_text("*\n!Pricing_Report.md\n")
     (fab / "Variant_Comparison.md").write_text("# comparison\n")
     (fab / "variants.json").write_text(json.dumps({
         "chassis": "Chassis2", "default": "200v",
-        "variants": [{"name": "200v"}, {"name": "450v"}]}))
+        "options": {"io": {"label": "IO board", "choices": {
+            "automotive": "Automotive", "industrial": "Industrial"}}},
+        "variants": [{"name": "200v", "options": {"io": "automotive"}},
+                     {"name": "450v", "options": {"io": "automotive"}}]}))
     out = tmp_path / "out"
     artifacts = core.export_chassis_boms(tmp_path / "Chassis2", out)
     assert (out / "Builds" / "450v" / "BOMs" / "mouser_bom.csv").is_file()
@@ -181,12 +190,24 @@ def test_export_chassis_boms_copies_build_variants(tmp_path):
     assert artifacts["variant_comparison"] == "Variant_Comparison.md"
     assert artifacts["variants_manifest"] == "variants.json"
     assert artifacts["build_variants"] == ["200v", "450v"]
+    assert artifacts["default_build_variant"] == "200v"
+    assert artifacts["build_options"]["io"]["label"] == "IO board"
+    assert artifacts["build_variant_options"]["200v"] == {"io": "automotive"}
     # The build's pricing JSON rides along, copied next to the build's own
     # Consolidated_BOM.csv (base JSON absent here -> no "base" key).
     assert artifacts["subassembly_pricing"] == {
-        "builds": {"450v": "Builds/450v/BOMs/Subassembly_Pricing.json"}}
+        "builds": {"450v": "Builds/450v/BOMs/Subassembly_Pricing.json"},
+        "build_tiers": {"450v": {"standard":
+            "Builds/450v/BOMs/Variants/standard/Subassembly_Pricing.json"}},
+    }
     assert artifacts["builds"]["450v"]["mouser"] == "Builds/450v/BOMs/mouser_bom.csv"
     assert artifacts["price_estimate"]["variants"]["450v"] == "99.00"
+    assert artifacts["build_spares"]["450v"]["standard"]["mouser"] == (
+        "Builds/450v/BOMs/Variants/standard/mouser_bom.csv")
+    assert artifacts["subassembly_pricing"]["build_tiers"]["450v"]["standard"] == (
+        "Builds/450v/BOMs/Variants/standard/Subassembly_Pricing.json")
+    assert artifacts["price_estimate"]["variants"]["450v:standard"] == "110.00"
+    assert artifacts["price_estimate"]["variant_vendors"]["450v:standard"]["mouser"] == "110.00"
     assert (out / "Builds" / "450v" / "BOMs" / "Subassembly_Pricing.json").is_file()
 
 
@@ -593,6 +614,18 @@ def test_show_and_list(hw_repo, docs_root, fake_kicad, capsys):
     assert core.list_boards(manifest_path) == 0
     out = capsys.readouterr().out
     assert "Rev A:" in out and "HW-C2-PCB-CTRL-A" in out
+
+
+def test_bom_tool_optional_extras():
+    from hwrelease import viewer
+
+    html = viewer.render_bom_tool_html({}, optional_extras=[{
+        "name": "Bipolar Current Sensor Add-on", "chassis": "C2",
+        "status": "In development", "description": "Bipolar sensing support",
+    }])
+    assert "Bipolar Current Sensor Add-on" in html
+    assert "Optional add-ons" in html
+    assert "In development" in html
 
 
 def test_build_viewer(hw_repo, docs_root, fake_kicad):

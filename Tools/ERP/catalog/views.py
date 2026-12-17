@@ -41,12 +41,10 @@ def release_detail(request, key):
             "consolidated", ""
         )
     else:
-        consolidated_path = (
-            release.manifest.get("artifacts", {})
-            .get("variants", {})
-            .get(selected_variant, {})
-            .get("consolidated", "")
-        )
+        artifacts = release.manifest.get("artifacts", {})
+        consolidated_path = artifacts.get("builds", {}).get(selected_variant, {}).get(
+            "consolidated", ""
+        ) or artifacts.get("variants", {}).get(selected_variant, {}).get("consolidated", "")
     return render(
         request,
         "catalog/release_detail.html",

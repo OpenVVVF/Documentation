@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+{% block title %}{{ document.title }} · {{ release.key }}{% endblock %}
+{% block content %}
+<p class="eyebrow">{{ release.key }} · Assembly guide</p>
+<div class="guide-layout">
+  <aside>
+    <strong>Release chapters</strong>
+    <ol>
+      {% for chapter in release.guide_documents.all %}
+        <li><a href="{% url 'catalog:guide_detail' release.key chapter.doc_id %}">{{ chapter.title }}</a></li>
+      {% endfor %}
+    </ol>
+  </aside>
+  <div>
+    <h1>{{ document.title }}</h1>
+    {% if document.description %}<p>{{ document.description }}</p>{% endif %}
+    <article class="card guide-content">{{ document.content_html|safe }}</article>
+    <nav class="guide-navigation" aria-label="Adjacent chapters">
+      <span>{% if previous_document %}<a href="{% url 'catalog:guide_detail' release.key previous_document.doc_id %}">← {{ previous_document.title }}</a>{% endif %}</span>
+      <span>{% if next_document %}<a href="{% url 'catalog:guide_detail' release.key next_document.doc_id %}">{{ next_document.title }} →</a>{% endif %}</span>
+    </nav>
+  </div>
+</div>
+{% endblock %}

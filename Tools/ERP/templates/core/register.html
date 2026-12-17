@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% block title %}Register · OpenVVVF Hardware{% endblock %}
+{% block content %}
+<div class="narrow card">
+  <p class="eyebrow">Start building</p>
+  <h1>Register</h1>
+  <p>Create an account and an isolated workspace for your build.</p>
+  <form class="stacked-form" method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Create account</button>
+  </form>
+</div>
+{% endblock %}

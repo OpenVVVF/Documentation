@@ -291,6 +291,8 @@ def export_chassis_boms(chassis_dir: Path, out_dir: Path) -> dict:
         pricing_builds: Dict[str, str] = {}
         build_boms: Dict[str, Dict[str, str]] = {}
         build_totals: Dict[str, str] = {}
+        build_spares: Dict[str, Dict[str, Dict[str, str]]] = {}
+        pricing_build_tiers: Dict[str, Dict[str, str]] = {}
         for bdir in sorted(dest_builds.iterdir()):
             if not bdir.is_dir():
                 continue
@@ -321,10 +323,37 @@ def export_chassis_boms(chassis_dir: Path, out_dir: Path) -> dict:
                 variant_vendors[bdir.name] = {
                     vendor: f"{amount:,.2f}" for vendor, amount in sorted(totals.items())
                 }
+            spares_dir = bom_dir / "Variants"
+            if spares_dir.is_dir():
+                for tier_dir in sorted(spares_dir.iterdir()):
+                    if not tier_dir.is_dir():
+                        continue
+                    tier_key = f"{bdir.name}:{tier_dir.name}"
+                    build_spares.setdefault(bdir.name, {})[tier_dir.name] = _scan_bom_dir(
+                        tier_dir, out_dir)
+                    tier_pricing = tier_dir / PRICING_JSON
+                    if tier_pricing.is_file():
+                        pricing_build_tiers.setdefault(bdir.name, {})[tier_dir.name] = str(
+                            tier_pricing.relative_to(out_dir))
+                        try:
+                            total = json.loads(tier_pricing.read_text()).get("total")
+                            if total is not None:
+                                build_totals[tier_key] = f"{float(total):,.2f}"
+                        except (ValueError, TypeError):
+                            pass
+                    totals = _variant_vendor_totals(tier_dir / "Consolidated_BOM.csv")
+                    if totals:
+                        variant_vendors[tier_key] = {
+                            vendor: f"{amount:,.2f}" for vendor, amount in sorted(totals.items())
+                        }
         if build_boms:
             artifacts["builds"] = build_boms
+        if build_spares:
+            artifacts["build_spares"] = build_spares
         if pricing_builds:
             pricing["builds"] = pricing_builds
+        if pricing_build_tiers:
+            pricing["build_tiers"] = pricing_build_tiers
     if pricing:
         artifacts["subassembly_pricing"] = pricing
     comparison = chassis_dir / "FabricationData" / "Variant_Comparison.md"
@@ -337,6 +366,13 @@ def export_chassis_boms(chassis_dir: Path, out_dir: Path) -> dict:
         artifacts["variants_manifest"] = "variants.json"
         data = json.loads(variants_manifest.read_text())
         artifacts["build_variants"] = [v["name"] for v in data.get("variants", [])]
+        artifacts["default_build_variant"] = data.get("default", "")
+        if data.get("options"):
+            artifacts["build_options"] = data["options"]
+        artifacts["build_variant_options"] = {
+            variant["name"]: variant.get("options", {})
+            for variant in data.get("variants", [])
+        }
     report = chassis_dir / "FabricationData" / "Pricing_Report.md"
     if report.is_file():
         shutil.copy2(report, out_dir / "Pricing_Report.md")

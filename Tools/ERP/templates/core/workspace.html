@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+{% block title %}{{ workspace.name }} · OpenVVVF Hardware{% endblock %}
+{% block content %}
+<p class="eyebrow">{{ workspace.get_kind_display }}</p>
+<h1>{{ workspace.name }}</h1>
+<section>
+  <h2>Members</h2>
+  <ul>
+    {% for membership in workspace.membership_set.all %}
+      <li>{{ membership.user.username }} — {{ membership.get_role_display }}</li>
+    {% endfor %}
+  </ul>
+</section>
+<section>
+  <h2>Audit activity</h2>
+  <ol class="activity">
+    {% for event in events %}
+      <li><strong>{{ event.action }}</strong> {{ event.entity_type }} {{ event.entity_id }}<br>
+        <span>{{ event.created_at }}{% if event.actor %} · {{ event.actor.username }}{% endif %}</span></li>
+    {% empty %}
+      <li>No activity recorded.</li>
+    {% endfor %}
+  </ol>
+</section>
+{% endblock %}
