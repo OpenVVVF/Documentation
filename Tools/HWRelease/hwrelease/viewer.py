@@ -1134,6 +1134,7 @@ async function loadSubassemblies() {{
   if (key !== state.chassis + "|" + state.rev + "|" + selectedPriceKey()) return;  // changed mid-fetch
   subDoc = doc;
   renderSubOptions();
+  renderVendors();
 }}
 
 function renderSubOptions() {{
@@ -1286,6 +1287,11 @@ function renderVendors() {{
   const box = document.getElementById("vendors");
   box.innerHTML = "";
   const map = boms();
+  const activeVendors = new Set();
+  if (subDoc) {{
+    for (const sub of Object.values(subDoc.subassemblies || {{}}))
+      for (const line of sub.lines || []) activeVendors.add(line.vendor);
+  }}
   const est = ((e.artifacts || {{}}).price_estimate) || {{}};
   const estVendors = est.vendors || {{}};
   const estVariants = est.variants || {{}};
@@ -1301,7 +1307,13 @@ function renderVendors() {{
     "Est. total (" + (est.qty || 1) + " unit" + ((est.qty || 1) > 1 ? "s" : "") +
     ", " + priceKey + "): $" + varTotal : "";
   document.getElementById("meta").innerHTML = meta;
+  if (subDoc && state.vendor && !activeVendors.has(state.vendor)) {{
+    state.vendor = null;
+    document.getElementById("preview").innerHTML =
+      '<p class="empty">Select a vendor on the left to preview its BOM.</p>';
+  }}
   for (const [key, label] of Object.entries(VENDOR_LABELS)) {{
+    if (subDoc && !activeVendors.has(key)) continue;
     if (!map[key] && !(key === "printed" && mechParts("3d_print").length)) continue;
     const b = document.createElement("button");
     b.className = "vn" + (state.vendor === key ? " active" : "");

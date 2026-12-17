@@ -634,6 +634,8 @@ def test_bom_tool_optional_extras_filters_by_package():
     html = viewer.render_bom_tool_html({})
     assert "extra.chassis === state.chassis && extraCompatible(extra, selectedOptions)" in html
     assert '(extra.available === true || (extra.status || "").toLowerCase() === "released")' in html
+    assert "subDoc && !activeVendors.has(key)" in html
+    assert "subDoc && state.vendor && !activeVendors.has(state.vendor)" in html
 
 
 def test_build_viewer(hw_repo, docs_root, fake_kicad):

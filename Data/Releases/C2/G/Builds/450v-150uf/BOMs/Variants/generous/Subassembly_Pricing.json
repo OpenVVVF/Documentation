@@ -1,0 +1,1528 @@
+{
+  "chassis": "Chassis2",
+  "variant": "generous",
+  "qty": 1,
+  "subassemblies": {
+    "control-board": {
+      "name": "Control Board",
+      "total": "391.55",
+      "vendors": {
+        "mouser": "341.07",
+        "pcb": "50.48"
+      },
+      "lines": [
+        {
+          "pn": "HW-C2-CAP-100N-A",
+          "description": "100nF 100V",
+          "qty": 54,
+          "order_qty": 54,
+          "unit": "0.16",
+          "total": "8.69",
+          "vendor": "mouser",
+          "vendor_pn": "80-C1210C104K1RAC"
+        },
+        {
+          "pn": "HW-C2-RES-10K-A",
+          "description": "10k 1210",
+          "qty": 50,
+          "order_qty": 50,
+          "unit": "0.05",
+          "total": "2.50",
+          "vendor": "mouser",
+          "vendor_pn": "603-AC1210JR-0710KL"
+        },
+        {
+          "pn": "HW-C2-CAP-10N-A",
+          "description": "10nF 500V",
+          "qty": 32,
+          "order_qty": 32,
+          "unit": "0.14",
+          "total": "4.58",
+          "vendor": "mouser",
+          "vendor_pn": "187-CL32B103KGFNNNE"
+        },
+        {
+          "pn": "HW-C2-CAP-10U-A",
+          "description": "10uF 25V",
+          "qty": 11,
+          "order_qty": 11,
+          "unit": "0.13",
+          "total": "1.47",
+          "vendor": "mouser",
+          "vendor_pn": "187-CL32A106KAULNNE"
+        },
+        {
+          "pn": "HW-C2-RES-120-A",
+          "description": "120 1210",
+          "qty": 5,
+          "order_qty": 5,
+          "unit": "0.10",
+          "total": "0.50",
+          "vendor": "mouser",
+          "vendor_pn": "603-AC1210FR-07120RL"
+        },
+        {
+          "pn": "HW-C2-RES-1K-A",
+          "description": "1k 1210",
+          "qty": 8,
+          "order_qty": 8,
+          "unit": "0.05",
+          "total": "0.39",
+          "vendor": "mouser",
+          "vendor_pn": "603-RC1210FR-071KL"
+        },
+        {
+          "pn": "HW-C2-CAP-1U-A",
+          "description": "1uf 50V",
+          "qty": 13,
+          "order_qty": 13,
+          "unit": "0.24",
+          "total": "3.12",
+          "vendor": "mouser",
+          "vendor_pn": "187-CL32B105KBHNNNE"
+        },
+        {
+          "pn": "HW-C2-CAP-2U2-A",
+          "description": "2.2uf 1210 100v",
+          "qty": 7,
+          "order_qty": 7,
+          "unit": "0.52",
+          "total": "3.64",
+          "vendor": "mouser",
+          "vendor_pn": "80-C1210C225J1RAUTO"
+        },
+        {
+          "pn": "HW-C2-RES-20K-A",
+          "description": "20k 1210 resistor",
+          "qty": 24,
+          "order_qty": 24,
+          "unit": "0.24",
+          "total": "5.88",
+          "vendor": "mouser",
+          "vendor_pn": "667-ERJ-P14F2002U"
+        },
+        {
+          "pn": "HW-C2-HW-22-04-1041-A",
+          "description": "22-04-1041",
+          "qty": 9,
+          "order_qty": 9,
+          "unit": "0.89",
+          "total": "8.01",
+          "vendor": "mouser",
+          "vendor_pn": "538-22-04-1041"
+        },
+        {
+          "pn": "HW-C2-RES-220-A",
+          "description": "220 1210",
+          "qty": 4,
+          "order_qty": 4,
+          "unit": "0.10",
+          "total": "0.40",
+          "vendor": "mouser",
+          "vendor_pn": "603-RC1210FR-07220RL"
+        },
+        {
+          "pn": "HW-C2-CAP-22P-A",
+          "description": "22pF 50V",
+          "qty": 15,
+          "order_qty": 15,
+          "unit": "0.74",
+          "total": "11.10",
+          "vendor": "mouser",
+          "vendor_pn": "80-C1210C220J5G"
+        },
+        {
+          "pn": "HW-C2-RES-3K-A",
+          "description": "3k 1210 1%",
+          "qty": 14,
+          "order_qty": 14,
+          "unit": "0.10",
+          "total": "1.40",
+          "vendor": "mouser",
+          "vendor_pn": "603-RC1210FR-073KL"
+        },
+        {
+          "pn": "HW-C2-RES-4K7-A",
+          "description": "4.7k 1210",
+          "qty": 5,
+          "order_qty": 5,
+          "unit": "0.59",
+          "total": "2.95",
+          "vendor": "mouser",
+          "vendor_pn": "71-CRCW12104K70FKEAH"
+        },
+        {
+          "pn": "HW-C2-RES-499K-A",
+          "description": "499kohm 1210 resistor",
+          "qty": 6,
+          "order_qty": 6,
+          "unit": "0.44",
+          "total": "2.64",
+          "vendor": "mouser",
+          "vendor_pn": "667-ERJ-P14F4993U"
+        },
+        {
+          "pn": "HW-C2-HW-524265-E-A",
+          "description": "524265-E",
+          "qty": 1,
+          "order_qty": 1,
+          "unit": "7.87",
+          "total": "7.87",
+          "vendor": "mouser",
+          "vendor_pn": "305-524265-E"
+        },
+        {
+          "pn": "HW-C2-RES-560-A",
+          "description": "560ohm 1210 resistor",
+          "qty": 14,
+          "order_qty": 14,
+          "unit": "0.44",
+          "total": "6.16",
+          "vendor": "mouser",
+          "vendor_pn": "667-ERJ-P14F5600U"
+        },
+        {
+          "pn": "HW-C2-IC-8MHZ-A",
+          "description": "8mhz hc49-4h crystal",
+          "qty": 7,
+          "order_qty": 7,
+          "unit": "0.50",
+          "total": "3.50",
+          "vendor": "mouser",
+          "vendor_pn": "710-830003156B"
+        },
+        {
+          "pn": "HW-C2-HW-971350581-A",
+          "description": "971350581",
+          "qty": 9,
+          "order_qty": 9,
+          "unit": "1.48",
+          "total": "13.32",
+          "vendor": "mouser",
+          "vendor_pn": "710-971350581"
+        },
+        {
+          "pn": "HW-C2-HW-ACT45B-101-2P-TL003-A",
+          "description": "ACT45B-101-2P-TL003",
+          "qty": 3,
+          "order_qty": 3,
+          "unit": "1.53",
+          "total": "4.59",
+          "vendor": "mouser",
+          "vendor_pn": "810-ACT45B1012PTL003"
+        },
+        {
+          "pn": "HW-C2-HW-B2B-XH-AM_LF__SN_-A",
+          "description": "B2B-XH-AM_LF__SN_",
+          "qty": 8,
+          "order_qty": 8,
+          "unit": "0.10",
+          "total": "0.80",
+          "vendor": "mouser",
+          "vendor_pn": "306-B2B-XH-AMLFSNP"
+        },
+        {
+          "pn": "HW-C2-HW-BTS462TATMA1-A",
+          "description": "BTS462TATMA1",
+          "qty": 3,
+          "order_qty": 3,
+          "unit": "2.66",
+          "total": "7.98",
+          "vendor": "mouser",
+          "vendor_pn": "726-BTS462TATMA1"
+        },
+        {
+          "pn": "HW-C2-IC-CY15B102Q-SXET-A",
+          "description": "CY15B102Q-SXET",
+          "qty": 2,
+          "order_qty": 2,
+          "unit": "18.14",
+          "total": "36.28",
+          "vendor": "mouser",
+          "vendor_pn": "727-CY15B102Q-SXET"
+        },
+        {
+          "pn": "HW-C2-IC-ISO1042BDWVR-A",
+          "description": "ISO1042BDWVR",
+          "qty": 5,
+          "order_qty": 5,
+          "unit": "4.44",
+          "total": "22.20",
+          "vendor": "mouser",
+          "vendor_pn": "595-ISO1042BDWVR"
+        },
+        {
+          "pn": "HW-C2-IC-ISO1212DBQ-A",
+          "description": "ISO1212DBQ",
+          "qty": 5,
+          "order_qty": 5,
+          "unit": "1.73",
+          "total": "8.65",
+          "vendor": "mouser",
+          "vendor_pn": "595-ISO1212DBQ"
+        },
+        {
+          "pn": "HW-C2-WH-JUMPER_2_OPEN-A",
+          "description": "Jumper_2_Open",
+          "qty": 7,
+          "order_qty": 7,
+          "unit": null,
+          "total": "0.00",
+          "vendor": "mouser",
+          "vendor_pn": ""
+        },
+        {
+          "pn": "HW-C2-HW-LT3080IQ-PBF-A",
+          "description": "LT3080IQ#PBF",
+          "qty": 2,
+          "order_qty": 2,
+          "unit": "8.54",
+          "total": "17.08",
+          "vendor": "mouser",
+          "vendor_pn": "584-LT3080IQ#PBF"
+        },
+        {
+          "pn": "HW-C2-HW-LTST-C230CKT-A",
+          "description": "LTST-C230CKT",
+          "qty": 4,
+          "order_qty": 4,
+          "unit": "0.41",
+          "total": "1.64",
+          "vendor": "mouser",
+          "vendor_pn": "859-LTST-C230CKT"
+        },
+        {
+          "pn": "HW-C2-HW-LTST-C230GKT-A",
+          "description": "LTST-C230GKT",
+          "qty": 9,
+          "order_qty": 9,
+          "unit": "0.36",
+          "total": "3.24",
+          "vendor": "mouser",
+          "vendor_pn": "859-LTST-C230GKT"
+        },
+        {
+          "pn": "HW-C2-IC-MAX22530AWE-A",
+          "description": "MAX22530AWE+",
+          "qty": 2,
+          "order_qty": 2,
+          "unit": "15.60",
+          "total": "31.20",
+          "vendor": "mouser",
+          "vendor_pn": "700-MAX22530AWE+"
+        },
+        {
+          "pn": "HW-C2-HW-MM3Z3V0ST1G-A",
+          "description": "MM3Z3V0ST1G",
+          "qty": 6,
+          "order_qty": 6,
+          "unit": "0.17",
+          "total": "1.02",
+          "vendor": "mouser",
+          "vendor_pn": "863-MM3Z3V0ST1G"
+        },
+        {
+          "pn": "HW-C2-HW-RD7-12S033R-A",
+          "description": "RD7-12S033R",
+          "qty": 2,
+          "order_qty": 2,
+          "unit": "6.77",
+          "total": "13.54",
+          "vendor": "mouser",
+          "vendor_pn": "737-RD7-12S033R"
+        },
+        {
+          "pn": "HW-C2-HW-RKE-1205S_H-A",
+          "description": "RKE-1205S_H",
+          "qty": 4,
+          "order_qty": 4,
+          "unit": "5.17",
+          "total": "20.68",
+          "vendor": "mouser",
+          "vendor_pn": "919-RKE-1205S/H"
+        },
+        {
+          "pn": "HW-C2-HW-SSW-103-01-L-D-A",
+          "description": "SSW-103-01-L-D",
+          "qty": 3,
+          "order_qty": 3,
+          "unit": "1.34",
+          "total": "4.02",
+          "vendor": "mouser",
+          "vendor_pn": "200-SSW10301LD"
+        },
+        {
+          "pn": "HW-C2-HW-SSW-108-01-L-D-A",
+          "description": "SSW-108-01-L-D",
+          "qty": 3,
+          "order_qty": 3,
+          "unit": "2.35",
+          "total": "7.05",
+          "vendor": "mouser",
+          "vendor_pn": "200-SSW10801LD"
+        },
+        {
+          "pn": "HW-C2-HW-SSW-110-01-F-D-A",
+          "description": "SSW-110-01-F-D",
+          "qty": 6,
+          "order_qty": 6,
+          "unit": null,
+          "total": "0.00",
+          "vendor": "mouser",
+          "vendor_pn": ""
+        },
+        {
+          "pn": "HW-C2-IC-STM32G474RCT3-A",
+          "description": "STM32G474RCT3",
+          "qty": 2,
+          "order_qty": 2,
+          "unit": "8.31",
+          "total": "16.62",
+          "vendor": "mouser",
+          "vendor_pn": "511-STM32G474RCT3"
+        },
+        {
+          "pn": "HW-C2-IC-STM32H723ZGT6-A",
+          "description": "STM32H723ZGT6",
+          "qty": 2,
+          "order_qty": 2,
+          "unit": "13.25",
+          "total": "26.50",
+          "vendor": "mouser",
+          "vendor_pn": "511-STM32H723ZGT6"
+        },
+        {
+          "pn": "HW-C2-HW-STS41A-AWLB-R3-A",
+          "description": "STS41A-AWLB-R3",
+          "qty": 2,
+          "order_qty": 2,
+          "unit": "1.13",
+          "total": "2.26",
+          "vendor": "mouser",
+          "vendor_pn": "403-STS41A-AWLB-R3"
+        },
+        {
+          "pn": "HW-C2-HW-SZMMSZ4678T1G-A",
+          "description": "SZMMSZ4678T1G",
+          "qty": 9,
+          "order_qty": 9,
+          "unit": "0.43",
+          "total": "3.87",
+          "vendor": "mouser",
+          "vendor_pn": "863-SZMMSZ4678T1G"
+        },
+        {
+          "pn": "HW-C2-HW-TESTPOINT-TH-RED-A",
+          "description": "Testpoint TH, RED",
+          "qty": 8,
+          "order_qty": 8,
+          "unit": "0.29",
+          "total": "2.34",
+          "vendor": "mouser",
+          "vendor_pn": "534-5000"
+        },
+        {
+          "pn": "HW-C2-RES-250K-A",
+          "description": "Thick Film Resistors - SMD 1/2watt 249Kohms 1%",
+          "qty": 24,
+          "order_qty": 24,
+          "unit": "0.07",
+          "total": "1.68",
+          "vendor": "mouser",
+          "vendor_pn": "71-CRCW1210-249K-E3"
+        },
+        {
+          "pn": "HW-C2-RES-2K-A",
+          "description": "Thick Film Resistors - SMD 1210 2Kohms 0.5W 5% AEC-Q200",
+          "qty": 7,
+          "order_qty": 7,
+          "unit": "0.23",
+          "total": "1.61",
+          "vendor": "mouser",
+          "vendor_pn": "667-ERJ-P14J202U"
+        },
+        {
+          "pn": "HW-C2-HW-TPS389006ADJRTER-A",
+          "description": "TPS389006ADJRTER",
+          "qty": 2,
+          "order_qty": 2,
+          "unit": "5.10",
+          "total": "10.20",
+          "vendor": "mouser",
+          "vendor_pn": "595-TPS389006ADJRTER"
+        },
+        {
+          "pn": "HW-C2-HW-TS40-66-50-R-260-SMT-TR-A",
+          "description": "TS40-66-50-R-260-SMT-TR",
+          "qty": 7,
+          "order_qty": 7,
+          "unit": "0.48",
+          "total": "3.36",
+          "vendor": "mouser",
+          "vendor_pn": "179-TS406650R260S"
+        },
+        {
+          "pn": "HW-C2-CONN-TSW-110-21-L-D-LL-A",
+          "description": "TSW-110-21-L-D-LL",
+          "qty": 2,
+          "order_qty": 2,
+          "unit": "2.27",
+          "total": "4.54",
+          "vendor": "mouser",
+          "vendor_pn": "200-TSW11021LDLL"
+        },
+        {
+          "pn": "HW-C2-PCB-CTRL-A",
+          "description": "ControlBoard",
+          "qty": 2,
+          "order_qty": 2,
+          "unit": "25.24",
+          "total": "50.48",
+          "vendor": "pcb",
+          "vendor_pn": "ControlBoard"
+        }
+      ]
+    },
+    "dc-link-capacitor-board": {
+      "name": "DC-Link Capacitor Board",
+      "total": "278.09",
+      "vendors": {
+        "mouser": "263.01",
+        "pcb": "15.08"
+      },
+      "lines": [
+        {
+          "pn": "HW-C2-HW-450LXW150MEFR18X35-A",
+          "description": "450LXW150MEFR18X35",
+          "qty": 61,
+          "order_qty": 61,
+          "unit": "4.08",
+          "total": "248.88",
+          "vendor": "mouser",
+          "vendor_pn": "450LXW150MEFR18X35"
+        },
+        {
+          "pn": "HW-C2-HW-9774030592R-A",
+          "description": "9774030592R",
+          "qty": 9,
+          "order_qty": 9,
+          "unit": "1.57",
+          "total": "14.13",
+          "vendor": "mouser",
+          "vendor_pn": "710-9774030592R"
+        },
+        {
+          "pn": "HW-C2-PCB-DCBUSCAP-A",
+          "description": "DCBusCapacitorBoard",
+          "qty": 2,
+          "order_qty": 2,
+          "unit": "7.54",
+          "total": "15.08",
+          "vendor": "pcb",
+          "vendor_pn": "DCBusCapacitorBoard"
+        }
+      ]
+    },
+    "dc-link-filter-board": {
+      "name": "DC-Link Filter Board",
+      "total": "145.30",
+      "vendors": {
+        "mouser": "128.42",
+        "pcb": "16.88"
+      },
+      "lines": [
+        {
+          "pn": "HW-C2-HW-524265-E-A",
+          "description": "524265-E",
+          "qty": 1,
+          "order_qty": 1,
+          "unit": "7.87",
+          "total": "7.87",
+          "vendor": "mouser",
+          "vendor_pn": "305-524265-E"
+        },
+        {
+          "pn": "HW-C2-HW-B58031U9254M062-A",
+          "description": "B58031U9254M062",
+          "qty": 13,
+          "order_qty": 13,
+          "unit": "4.65",
+          "total": "60.45",
+          "vendor": "mouser",
+          "vendor_pn": "871-B58031U9254M062"
+        },
+        {
+          "pn": "HW-C2-HW-MKP1848S61010JY5B-A",
+          "description": "MKP1848S61010JY5B",
+          "qty": 7,
+          "order_qty": 7,
+          "unit": "7.54",
+          "total": "52.78",
+          "vendor": "mouser",
+          "vendor_pn": "75-MKP1848S61010JY5B"
+        },
+        {
+          "pn": "HW-C2-HW-VY1222M47Y5UQ6TV0-A",
+          "description": "VY1222M47Y5UQ6TV0",
+          "qty": 27,
+          "order_qty": 27,
+          "unit": "0.27",
+          "total": "7.32",
+          "vendor": "mouser",
+          "vendor_pn": "72-VY1222M47Y5UQ6TV0"
+        },
+        {
+          "pn": "HW-C2-PCB-DCFLT-A",
+          "description": "DCBusFilter",
+          "qty": 2,
+          "order_qty": 2,
+          "unit": "8.44",
+          "total": "16.88",
+          "vendor": "pcb",
+          "vendor_pn": "DCBusFilter"
+        }
+      ]
+    },
+    "fabricated-printed-parts": {
+      "name": "Fabricated / Printed Parts",
+      "total": "436.74",
+      "vendors": {
+        "sendcutsend": "436.74"
+      },
+      "lines": [
+        {
+          "pn": "HW-C2-HW-DC-LINK-MODULE-HOLDER-A",
+          "description": "DC Link Module Holder - 200V Class",
+          "qty": 6,
+          "order_qty": 6,
+          "unit": null,
+          "total": "0.00",
+          "vendor": "sendcutsend",
+          "vendor_pn": "DC Link Module Holder - 200V Class"
+        },
+        {
+          "pn": "HW-C2-3DP-DC-LINK-MODULE-HOLDER-SP-A",
+          "description": "DC Link Module Holder Spacer - Printed",
+          "qty": 11,
+          "order_qty": 11,
+          "unit": null,
+          "total": "0.00",
+          "vendor": "sendcutsend",
+          "vendor_pn": "DC Link Module Holder Spacer - Printed"
+        },
+        {
+          "pn": "HW-C2-PLT-BSP-A",
+          "description": "HW-C2-BSP-A",
+          "qty": 1,
+          "order_qty": 1,
+          "unit": "207.54",
+          "total": "207.54",
+          "vendor": "sendcutsend",
+          "vendor_pn": "HW-C2-BSP-A"
+        },
+        {
+          "pn": "HW-C2-PLT-CHSP-A",
+          "description": "HW-C2-CHSP-B",
+          "qty": 1,
+          "order_qty": 1,
+          "unit": "42.64",
+          "total": "42.64",
+          "vendor": "sendcutsend",
+          "vendor_pn": "HW-C2-CHSP-B"
+        },
+        {
+          "pn": "HW-C2-BB-DCLBB-A",
+          "description": "HW-C2-DCLBB-A",
+          "qty": 2,
+          "order_qty": 2,
+          "unit": "52.64",
+          "total": "105.28",
+          "vendor": "sendcutsend",
+          "vendor_pn": "HW-C2-DCLBB-A"
+        },
+        {
+          "pn": "HW-C2-3DP-DCLSPCR-PRINTED-A",
+          "description": "HW-C2-DCLSPCR-PRINTED-B",
+          "qty": 8,
+          "order_qty": 8,
+          "unit": null,
+          "total": "0.00",
+          "vendor": "sendcutsend",
+          "vendor_pn": "HW-C2-DCLSPCR-PRINTED-B"
+        },
+        {
+          "pn": "HW-C2-BB-PBB-A",
+          "description": "HW-C2-PBB-A",
+          "qty": 4,
+          "order_qty": 4,
+          "unit": "20.32",
+          "total": "81.28",
+          "vendor": "sendcutsend",
+          "vendor_pn": "HW-C2-PBB-A"
+        },
+        {
+          "pn": "HW-C2-3DP-SHELL-PRINTED-A",
+          "description": "HW-C2-SHELL-PRINTED-A",
+          "qty": 6,
+          "order_qty": 6,
+          "unit": null,
+          "total": "0.00",
+          "vendor": "sendcutsend",
+          "vendor_pn": "HW-C2-SHELL-PRINTED-A"
+        },
+        {
+          "pn": "HW-C2-HW-THERMAL-PAD-CUTTING-STEN-A",
+          "description": "Thermal Pad Cutting Stencil",
+          "qty": 6,
+          "order_qty": 6,
+          "unit": null,
+          "total": "0.00",
+          "vendor": "sendcutsend",
+          "vendor_pn": "Thermal Pad Cutting Stencil"
+        }
+      ]
+    },
+    "gate-driver": {
+      "name": "Gate Driver",
+      "total": "190.38",
+      "vendors": {
+        "mouser": "167.06",
+        "pcb": "23.32"
+      },
+      "lines": [
+        {
+          "pn": "HW-C2-CAP-100N-A",
+          "description": "100nF 100V",
+          "qty": 48,
+          "order_qty": 48,
+          "unit": "0.16",
+          "total": "7.73",
+          "vendor": "mouser",
+          "vendor_pn": "80-C1210C104K1RAC"
+        },
+        {
+          "pn": "HW-C2-CAP-10U-A",
+          "description": "10uF 25V",
+          "qty": 45,
+          "order_qty": 45,
+          "unit": "0.13",
+          "total": "6.03",
+          "vendor": "mouser",
+          "vendor_pn": "187-CL32A106KAULNNE"
+        },
+        {
+          "pn": "HW-C2-RES-120-A",
+          "description": "120 1210",
+          "qty": 4,
+          "order_qty": 4,
+          "unit": "0.10",
+          "total": "0.40",
+          "vendor": "mouser",
+          "vendor_pn": "603-AC1210FR-07120RL"
+        },
+        {
+          "pn": "HW-C2-RES-1K-A",
+          "description": "1k 1210",
+          "qty": 12,
+          "order_qty": 12,
+          "unit": "0.05",
+          "total": "0.59",
+          "vendor": "mouser",
+          "vendor_pn": "603-RC1210FR-071KL"
+        },
+        {
+          "pn": "HW-C2-RES-2R7-A",
+          "description": "2.7 ohm 1210",
+          "qty": 18,
+          "order_qty": 18,
+          "unit": "0.23",
+          "total": "4.21",
+          "vendor": "mouser",
+          "vendor_pn": "667-ERJ-14BQF2R7U"
+        },
+        {
+          "pn": "HW-C2-RES-220-A",
+          "description": "220 1210",
+          "qty": 3,
+          "order_qty": 3,
+          "unit": "0.10",
+          "total": "0.30",
+          "vendor": "mouser",
+          "vendor_pn": "603-RC1210FR-07220RL"
+        },
+        {
+          "pn": "HW-C2-CAP-220P-A",
+          "description": "220pF 100V C0G 1210",
+          "qty": 11,
+          "order_qty": 11,
+          "unit": "0.88",
+          "total": "9.68",
+          "vendor": "mouser",
+          "vendor_pn": "80-C1210C221J2G"
+        },
+        {
+          "pn": "HW-C2-RES-3K-A",
+          "description": "3k 1210 1%",
+          "qty": 3,
+          "order_qty": 3,
+          "unit": "0.10",
+          "total": "0.30",
+          "vendor": "mouser",
+          "vendor_pn": "603-RC1210FR-073KL"
+        },
+        {
+          "pn": "HW-C2-RES-4K7-A",
+          "description": "4.7k 1210",
+          "qty": 3,
+          "order_qty": 3,
+          "unit": "0.59",
+          "total": "1.77",
+          "vendor": "mouser",
+          "vendor_pn": "71-CRCW12104K70FKEAH"
+        },
+        {
+          "pn": "HW-C2-HW-524265-E-A",
+          "description": "524265-E",
+          "qty": 4,
+          "order_qty": 4,
+          "unit": "7.87",
+          "total": "31.48",
+          "vendor": "mouser",
+          "vendor_pn": "305-524265-E"
+        },
+        {
+          "pn": "HW-C2-HW-971150581-A",
+          "description": "971150581",
+          "qty": 13,
+          "order_qty": 13,
+          "unit": "0.60",
+          "total": "7.80",
+          "vendor": "mouser",
+          "vendor_pn": "710-971150581"
+        },
+        {
+          "pn": "HW-C2-HW-BAT54WS-7-F-A",
+          "description": "BAT54WS-7-F",
+          "qty": 18,
+          "order_qty": 18,
+          "unit": "0.12",
+          "total": "2.23",
+          "vendor": "mouser",
+          "vendor_pn": "621-BAT54WS-F"
+        },
+        {
+          "pn": "HW-C2-HW-BTS462TATMA1-A",
+          "description": "BTS462TATMA1",
+          "qty": 2,
+          "order_qty": 2,
+          "unit": "2.66",
+          "total": "5.32",
+          "vendor": "mouser",
+          "vendor_pn": "726-BTS462TATMA1"
+        },
+        {
+          "pn": "HW-C2-HW-LTST-C230CKT-A",
+          "description": "LTST-C230CKT",
+          "qty": 3,
+          "order_qty": 3,
+          "unit": "0.41",
+          "total": "1.23",
+          "vendor": "mouser",
+          "vendor_pn": "859-LTST-C230CKT"
+        },
+        {
+          "pn": "HW-C2-HW-LTST-C230GKT-A",
+          "description": "LTST-C230GKT",
+          "qty": 2,
+          "order_qty": 2,
+          "unit": "0.36",
+          "total": "0.72",
+          "vendor": "mouser",
+          "vendor_pn": "859-LTST-C230GKT"
+        },
+        {
+          "pn": "HW-C2-HW-MGJ2D121509MPC-R7-A",
+          "description": "MGJ2D121509MPC-R7",
+          "qty": 7,
+          "order_qty": 7,
+          "unit": "6.77",
+          "total": "47.39",
+          "vendor": "mouser",
+          "vendor_pn": "580-MGJ2D121509MPCR7"
+        },
+        {
+          "pn": "HW-C2-HW-MM3Z3V0ST1G-A",
+          "description": "MM3Z3V0ST1G",
+          "qty": 4,
+          "order_qty": 4,
+          "unit": "0.17",
+          "total": "0.68",
+          "vendor": "mouser",
+          "vendor_pn": "863-MM3Z3V0ST1G"
+        },
+        {
+          "pn": "HW-C2-IC-NCV57100DWR2G-A",
+          "description": "NCV57100DWR2G",
+          "qty": 7,
+          "order_qty": 7,
+          "unit": "2.98",
+          "total": "20.86",
+          "vendor": "mouser",
+          "vendor_pn": "863-NCV57100DWR2G"
+        },
+        {
+          "pn": "HW-C2-CONN-SSW-110-01-F-D-A",
+          "description": "SSW-110-01-F-D",
+          "qty": 2,
+          "order_qty": 2,
+          "unit": "2.41",
+          "total": "4.82",
+          "vendor": "mouser",
+          "vendor_pn": "200-SSW11001FD"
+        },
+        {
+          "pn": "HW-C2-HW-STTH112A-A",
+          "description": "STTH112A",
+          "qty": 11,
+          "order_qty": 11,
+          "unit": "0.59",
+          "total": "6.49",
+          "vendor": "mouser",
+          "vendor_pn": "511-STTH112A"
+        },
+        {
+          "pn": "HW-C2-HW-TESTPOINT-TH-RED-A",
+          "description": "Testpoint TH, RED",
+          "qty": 24,
+          "order_qty": 24,
+          "unit": "0.29",
+          "total": "7.03",
+          "vendor": "mouser",
+          "vendor_pn": "534-5000"
+        },
+        {
+          "pn": "HW-C2-PCB-GD-A",
+          "description": "GateDriver",
+          "qty": 2,
+          "order_qty": 2,
+          "unit": "11.66",
+          "total": "23.32",
+          "vendor": "pcb",
+          "vendor_pn": "GateDriver"
+        }
+      ]
+    },
+    "io-board-automotive": {
+      "name": "IO Board-Automotive",
+      "total": "130.89",
+      "vendors": {
+        "mouser": "130.89",
+        "pcb": "0.00"
+      },
+      "lines": [
+        {
+          "pn": "HW-C2-CAP-100N-A",
+          "description": "100nF 100V",
+          "qty": 3,
+          "order_qty": 3,
+          "unit": "0.16",
+          "total": "0.48",
+          "vendor": "mouser",
+          "vendor_pn": "80-C1210C104K1RAC"
+        },
+        {
+          "pn": "HW-C2-HW-776231-1-A",
+          "description": "776231-1",
+          "qty": 2,
+          "order_qty": 2,
+          "unit": "16.69",
+          "total": "33.38",
+          "vendor": "mouser",
+          "vendor_pn": "571-776231-1"
+        },
+        {
+          "pn": "HW-C2-HW-971250581-A",
+          "description": "971250581",
+          "qty": 9,
+          "order_qty": 9,
+          "unit": "1.10",
+          "total": "9.90",
+          "vendor": "mouser",
+          "vendor_pn": "710-971250581"
+        },
+        {
+          "pn": "HW-C2-HW-AWHSH105D00G-A",
+          "description": "AWHSH105D00G",
+          "qty": 3,
+          "order_qty": 3,
+          "unit": "1.11",
+          "total": "3.33",
+          "vendor": "mouser",
+          "vendor_pn": "523-AWHSH105D00G"
+        },
+        {
+          "pn": "HW-C2-HW-BTS462TATMA1-A",
+          "description": "BTS462TATMA1",
+          "qty": 1,
+          "order_qty": 1,
+          "unit": "2.66",
+          "total": "2.66",
+          "vendor": "mouser",
+          "vendor_pn": "726-BTS462TATMA1"
+        },
+        {
+          "pn": "HW-C2-HW-DRDNB21D-7-A",
+          "description": "DRDNB21D-7",
+          "qty": 6,
+          "order_qty": 6,
+          "unit": "0.56",
+          "total": "3.36",
+          "vendor": "mouser",
+          "vendor_pn": "621-DRDNB21D-7"
+        },
+        {
+          "pn": "HW-C2-HW-EC7BW-110S12-A",
+          "description": "EC7BW-110S12",
+          "qty": 1,
+          "order_qty": 1,
+          "unit": "48.86",
+          "total": "48.86",
+          "vendor": "mouser",
+          "vendor_pn": "418-EC7BW-110S12"
+        },
+        {
+          "pn": "HW-C2-HW-MF-RHT200_32-2-A",
+          "description": "MF-RHT200_32-2",
+          "qty": 6,
+          "order_qty": 6,
+          "unit": "0.61",
+          "total": "3.66",
+          "vendor": "mouser",
+          "vendor_pn": "652-MF-RHT200/32-2"
+        },
+        {
+          "pn": "HW-C2-HW-S3N-A",
+          "description": "S3N",
+          "qty": 7,
+          "order_qty": 7,
+          "unit": "0.67",
+          "total": "4.69",
+          "vendor": "mouser",
+          "vendor_pn": "512-S3N"
+        },
+        {
+          "pn": "HW-C2-HW-SSW-104-01-L-D-A",
+          "description": "SSW-104-01-L-D",
+          "qty": 2,
+          "order_qty": 2,
+          "unit": "1.69",
+          "total": "3.38",
+          "vendor": "mouser",
+          "vendor_pn": "200-SSW10401LD"
+        },
+        {
+          "pn": "HW-C2-HW-TSW-103-18-G-D-A",
+          "description": "TSW-103-18-G-D",
+          "qty": 3,
+          "order_qty": 3,
+          "unit": "1.01",
+          "total": "3.03",
+          "vendor": "mouser",
+          "vendor_pn": "200-TSW10318GD"
+        },
+        {
+          "pn": "HW-C2-HW-TSW-108-18-F-D-A",
+          "description": "TSW-108-18-F-D",
+          "qty": 3,
+          "order_qty": 3,
+          "unit": "1.45",
+          "total": "4.35",
+          "vendor": "mouser",
+          "vendor_pn": "200-TSW10818FD"
+        },
+        {
+          "pn": "HW-C2-HW-TSW-110-18-T-D-A",
+          "description": "TSW-110-18-T-D",
+          "qty": 2,
+          "order_qty": 2,
+          "unit": "1.58",
+          "total": "3.16",
+          "vendor": "mouser",
+          "vendor_pn": "200-TSW11018TD"
+        },
+        {
+          "pn": "HW-C2-HW-UCM1H101MCL1GS-A",
+          "description": "UCM1H101MCL1GS",
+          "qty": 10,
+          "order_qty": 10,
+          "unit": "0.33",
+          "total": "3.25",
+          "vendor": "mouser",
+          "vendor_pn": "647-UCM1H101MCL1GS"
+        },
+        {
+          "pn": "HW-C2-HW-UJ2-B-HR-G-V-A",
+          "description": "UJ2-B-HR-G-V",
+          "qty": 2,
+          "order_qty": 2,
+          "unit": "1.70",
+          "total": "3.40",
+          "vendor": "mouser",
+          "vendor_pn": "179-UJ2-B-HR-G-V"
+        },
+        {
+          "pn": "HW-C2-PCB-IOA-A",
+          "description": "IOBoard-Automotive",
+          "qty": 6,
+          "order_qty": 6,
+          "unit": null,
+          "total": "0.00",
+          "vendor": "pcb",
+          "vendor_pn": "IOBoard-Automotive"
+        }
+      ]
+    },
+    "mechanical-hardware": {
+      "name": "Mechanical Hardware",
+      "total": "738.75",
+      "vendors": {
+        "mcmaster": "702.27",
+        "mouser": "36.48"
+      },
+      "lines": [
+        {
+          "pn": "HW-C2-MECH-1568A52-A",
+          "description": "1568A52",
+          "qty": 7,
+          "order_qty": 7,
+          "unit": null,
+          "total": "0.00",
+          "vendor": "mcmaster",
+          "vendor_pn": "1568A52"
+        },
+        {
+          "pn": "HW-C2-MECH-1821A55-A",
+          "description": "1821A55",
+          "qty": 2,
+          "order_qty": 2,
+          "unit": "7.13",
+          "total": "14.26",
+          "vendor": "mcmaster",
+          "vendor_pn": "1821A55"
+        },
+        {
+          "pn": "HW-C2-MECH-5891T56-A",
+          "description": "5891T56",
+          "qty": 6,
+          "order_qty": 6,
+          "unit": null,
+          "total": "0.00",
+          "vendor": "mcmaster",
+          "vendor_pn": "5891T56"
+        },
+        {
+          "pn": "HW-C2-MECH-6926K352-A",
+          "description": "6926K352",
+          "qty": 9,
+          "order_qty": 9,
+          "unit": "14.86",
+          "total": "133.74",
+          "vendor": "mcmaster",
+          "vendor_pn": "6926K352"
+        },
+        {
+          "pn": "HW-C2-MECH-6926K56-A",
+          "description": "6926K56",
+          "qty": 6,
+          "order_qty": 6,
+          "unit": "7.00",
+          "total": "42.00",
+          "vendor": "mcmaster",
+          "vendor_pn": "6926K56"
+        },
+        {
+          "pn": "HW-C2-MECH-7381K23-A",
+          "description": "7381K23",
+          "qty": 2,
+          "order_qty": 2,
+          "unit": "3.35",
+          "total": "6.70",
+          "vendor": "mcmaster",
+          "vendor_pn": "7381K23"
+        },
+        {
+          "pn": "HW-C2-MECH-90128A232-A",
+          "description": "90128A232",
+          "qty": 13,
+          "order_qty": 100,
+          "unit": "0.11",
+          "total": "10.55",
+          "vendor": "mcmaster",
+          "vendor_pn": "90128A232"
+        },
+        {
+          "pn": "HW-C2-MECH-90166A718-A",
+          "description": "90166A718",
+          "qty": 11,
+          "order_qty": 11,
+          "unit": null,
+          "total": "0.00",
+          "vendor": "mcmaster",
+          "vendor_pn": "90166A718"
+        },
+        {
+          "pn": "HW-C2-MECH-90225A102-A",
+          "description": "90225A102",
+          "qty": 10,
+          "order_qty": 50,
+          "unit": "0.26",
+          "total": "12.80",
+          "vendor": "mcmaster",
+          "vendor_pn": "90225A102"
+        },
+        {
+          "pn": "HW-C2-MECH-90720A550-A",
+          "description": "90720A550",
+          "qty": 21,
+          "order_qty": 21,
+          "unit": null,
+          "total": "0.00",
+          "vendor": "mcmaster",
+          "vendor_pn": "90720A550"
+        },
+        {
+          "pn": "HW-C2-MECH-91292A108-A",
+          "description": "91292A108",
+          "qty": 5,
+          "order_qty": 5,
+          "unit": "9.69",
+          "total": "48.45",
+          "vendor": "mcmaster",
+          "vendor_pn": "91292A108"
+        },
+        {
+          "pn": "HW-C2-MECH-91292A117-A",
+          "description": "91292A117",
+          "qty": 6,
+          "order_qty": 6,
+          "unit": null,
+          "total": "0.00",
+          "vendor": "mcmaster",
+          "vendor_pn": "91292A117"
+        },
+        {
+          "pn": "HW-C2-MECH-91292A134-A",
+          "description": "91292A134",
+          "qty": 27,
+          "order_qty": 50,
+          "unit": "0.23",
+          "total": "11.72",
+          "vendor": "mcmaster",
+          "vendor_pn": "91292A134"
+        },
+        {
+          "pn": "HW-C2-MECH-91458A112-A",
+          "description": "91458A112",
+          "qty": 2,
+          "order_qty": 2,
+          "unit": "18.80",
+          "total": "37.60",
+          "vendor": "mcmaster",
+          "vendor_pn": "91458A112"
+        },
+        {
+          "pn": "HW-C2-MECH-91477A141-A",
+          "description": "91477A141",
+          "qty": 6,
+          "order_qty": 6,
+          "unit": null,
+          "total": "0.00",
+          "vendor": "mcmaster",
+          "vendor_pn": "91477A141"
+        },
+        {
+          "pn": "HW-C2-MECH-91502A180-A",
+          "description": "91502A180",
+          "qty": 11,
+          "order_qty": 25,
+          "unit": "0.79",
+          "total": "19.65",
+          "vendor": "mcmaster",
+          "vendor_pn": "91502A180"
+        },
+        {
+          "pn": "HW-C2-MECH-91502A183-A",
+          "description": "91502A183",
+          "qty": 7,
+          "order_qty": 10,
+          "unit": "1.73",
+          "total": "17.27",
+          "vendor": "mcmaster",
+          "vendor_pn": "91502A183"
+        },
+        {
+          "pn": "HW-C2-MECH-92125A228-A",
+          "description": "92125A228",
+          "qty": 5,
+          "order_qty": 5,
+          "unit": "16.69",
+          "total": "83.45",
+          "vendor": "mcmaster",
+          "vendor_pn": "92125A228"
+        },
+        {
+          "pn": "HW-C2-MECH-94180A351-A",
+          "description": "94180A351",
+          "qty": 5,
+          "order_qty": 5,
+          "unit": "21.82",
+          "total": "109.10",
+          "vendor": "mcmaster",
+          "vendor_pn": "94180A351"
+        },
+        {
+          "pn": "HW-C2-MECH-94669A190-A",
+          "description": "94669A190",
+          "qty": 7,
+          "order_qty": 7,
+          "unit": "1.39",
+          "total": "9.73",
+          "vendor": "mcmaster",
+          "vendor_pn": "94669A190"
+        },
+        {
+          "pn": "HW-C2-MECH-94669A196-A",
+          "description": "94669A196",
+          "qty": 7,
+          "order_qty": 7,
+          "unit": "2.96",
+          "total": "20.72",
+          "vendor": "mcmaster",
+          "vendor_pn": "94669A196"
+        },
+        {
+          "pn": "HW-C2-MECH-94669A199-A",
+          "description": "94669A199",
+          "qty": 13,
+          "order_qty": 13,
+          "unit": "3.10",
+          "total": "40.30",
+          "vendor": "mcmaster",
+          "vendor_pn": "94669A199"
+        },
+        {
+          "pn": "HW-C2-MECH-96738A257-A",
+          "description": "96738A257",
+          "qty": 13,
+          "order_qty": 13,
+          "unit": "4.19",
+          "total": "54.47",
+          "vendor": "mcmaster",
+          "vendor_pn": "96738A257"
+        },
+        {
+          "pn": "HW-C2-MECH-98044A224-A",
+          "description": "98044A224",
+          "qty": 38,
+          "order_qty": 50,
+          "unit": "0.60",
+          "total": "29.76",
+          "vendor": "mcmaster",
+          "vendor_pn": "98044A224"
+        },
+        {
+          "pn": "HW-C2-HW-BERGQUIST-GP1500-THERMAL-A",
+          "description": "Bergquist GP1500 thermal gap pad, 80x80mm",
+          "qty": 1,
+          "order_qty": 1,
+          "unit": "36.48",
+          "total": "36.48",
+          "vendor": "mouser",
+          "vendor_pn": "951-GP1500-080-02"
+        },
+        {
+          "pn": "HW-C2-HW-CM600DY-24T-A",
+          "description": "CM600DY-24T",
+          "qty": 8,
+          "order_qty": 8,
+          "unit": null,
+          "total": "0.00",
+          "vendor": "mouser",
+          "vendor_pn": "CM600DY-24T"
+        }
+      ]
+    },
+    "wiring-harnesses": {
+      "name": "Wiring Harnesses",
+      "total": "134.28",
+      "vendors": {
+        "assembly": "0.00",
+        "mouser": "134.28"
+      },
+      "lines": [
+        {
+          "pn": "HW-C2-WH-TSBCM-A",
+          "description": "CapacitorTempSenseHarness",
+          "qty": 1,
+          "order_qty": 1,
+          "unit": null,
+          "total": "0.00",
+          "vendor": "assembly",
+          "vendor_pn": ""
+        },
+        {
+          "pn": "HW-C2-WH-CS-A",
+          "description": "CurrentSenseHarness",
+          "qty": 4,
+          "order_qty": 4,
+          "unit": null,
+          "total": "0.00",
+          "vendor": "assembly",
+          "vendor_pn": ""
+        },
+        {
+          "pn": "HW-C2-WH-GDVS-A",
+          "description": "GDVSHarness",
+          "qty": 1,
+          "order_qty": 1,
+          "unit": null,
+          "total": "0.00",
+          "vendor": "assembly",
+          "vendor_pn": ""
+        },
+        {
+          "pn": "HW-C2-WH-TSIGBT-A",
+          "description": "TempSenseHarness",
+          "qty": 2,
+          "order_qty": 2,
+          "unit": null,
+          "total": "0.00",
+          "vendor": "assembly",
+          "vendor_pn": ""
+        },
+        {
+          "pn": "HW-C2-HW-0022011042-A",
+          "description": "0022011042",
+          "qty": 13,
+          "order_qty": 13,
+          "unit": null,
+          "total": "0.00",
+          "vendor": "mouser",
+          "vendor_pn": ""
+        },
+        {
+          "pn": "HW-C2-HW-08-50-0113-A",
+          "description": "08-50-0113",
+          "qty": 48,
+          "order_qty": 48,
+          "unit": null,
+          "total": "0.00",
+          "vendor": "mouser",
+          "vendor_pn": ""
+        },
+        {
+          "pn": "HW-C2-HW-455-2266-ND-A",
+          "description": "455-2266-ND",
+          "qty": 3,
+          "order_qty": 3,
+          "unit": "0.10",
+          "total": "0.30",
+          "vendor": "mouser",
+          "vendor_pn": "306-XHP-2"
+        },
+        {
+          "pn": "HW-C2-HW-455-2266-ND-A",
+          "description": "455-2266-ND",
+          "qty": 5,
+          "order_qty": 5,
+          "unit": "0.10",
+          "total": "0.50",
+          "vendor": "mouser",
+          "vendor_pn": "306-XHP-2"
+        },
+        {
+          "pn": "HW-C2-HW-464762-E-A",
+          "description": "464762-E",
+          "qty": 38,
+          "order_qty": 38,
+          "unit": "0.40",
+          "total": "15.09",
+          "vendor": "mouser",
+          "vendor_pn": "305-464762"
+        },
+        {
+          "pn": "HW-C2-HW-544959-E-A",
+          "description": "544959-E",
+          "qty": 10,
+          "order_qty": 10,
+          "unit": null,
+          "total": "0.00",
+          "vendor": "mouser",
+          "vendor_pn": ""
+        },
+        {
+          "pn": "HW-C2-HW-FDFNYD1-110-5-A",
+          "description": "FDFNYD1-110(5)",
+          "qty": 18,
+          "order_qty": 18,
+          "unit": "0.48",
+          "total": "8.64",
+          "vendor": "mouser",
+          "vendor_pn": "161-FDFNYD1-1105"
+        },
+        {
+          "pn": "HW-C2-HW-LA37S600S05KM-A",
+          "description": "LA37S600S05KM",
+          "qty": 5,
+          "order_qty": 5,
+          "unit": "19.96",
+          "total": "99.80",
+          "vendor": "mouser",
+          "vendor_pn": "838-LA37S600S05KM"
+        },
+        {
+          "pn": "HW-C2-HW-NXFT15XH103FEAB021-A",
+          "description": "NXFT15XH103FEAB021",
+          "qty": 6,
+          "order_qty": 6,
+          "unit": "0.34",
+          "total": "2.04",
+          "vendor": "mouser",
+          "vendor_pn": "81-NXFT15XH103FEAB21"
+        },
+        {
+          "pn": "HW-C2-HW-RTS103C1R2M6L201-A",
+          "description": "RTS103C1R2M6L201",
+          "qty": 3,
+          "order_qty": 3,
+          "unit": "2.27",
+          "total": "6.81",
+          "vendor": "mouser",
+          "vendor_pn": "527-RTS103C1R2M6L201"
+        },
+        {
+          "pn": "HW-C2-HW-SXH-001T-P0-6-A",
+          "description": "SXH-001T-P0.6",
+          "qty": 4,
+          "order_qty": 4,
+          "unit": "0.10",
+          "total": "0.40",
+          "vendor": "mouser",
+          "vendor_pn": "306-SXH-001T-P0.6"
+        },
+        {
+          "pn": "HW-C2-HW-SXH-001T-P0-6-A",
+          "description": "SXH-001T-P0.6",
+          "qty": 7,
+          "order_qty": 7,
+          "unit": "0.10",
+          "total": "0.70",
+          "vendor": "mouser",
+          "vendor_pn": "306-SXH-001T-P0.6"
+        }
+      ]
+    }
+  },
+  "total": "2445.98",
+  "unpriced": 22
+}

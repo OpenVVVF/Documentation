@@ -2980,5 +2980,226 @@
         "note": "created"
       }
     ]
+  },
+  "c2|capacitor|c_1210_3225metric_pad1.33x2.70mm_handsolder|18nf": {
+    "part_number": "HW-C2-CAP-18N-A",
+    "category": "capacitor",
+    "category_prefix": "CAP",
+    "descriptor": "18N",
+    "revision": "A",
+    "description": "18nF",
+    "key": "c2|capacitor|c_1210_3225metric_pad1.33x2.70mm_handsolder|18nf",
+    "chassis": "C2",
+    "history": [
+      {
+        "rev": "A",
+        "date": "2026-12-17",
+        "note": "created"
+      }
+    ]
+  },
+  "c2|chip|soic-8_3.9x4.9mm_p1.27mm|tl081cdr": {
+    "part_number": "HW-C2-IC-TL081CDR-A",
+    "category": "ic",
+    "category_prefix": "IC",
+    "descriptor": "TL081CDR",
+    "revision": "A",
+    "description": "TL081CDR",
+    "key": "c2|chip|soic-8_3.9x4.9mm_p1.27mm|tl081cdr",
+    "chassis": "C2",
+    "history": [
+      {
+        "rev": "A",
+        "date": "2026-12-17",
+        "note": "created"
+      }
+    ]
+  },
+  "c2|other|msop-10_3x3mm_p0.5mm|ad8475armz-r7": {
+    "part_number": "HW-C2-HW-AD8475ARMZ-R7-A",
+    "category": "other",
+    "category_prefix": "HW",
+    "descriptor": "AD8475ARMZ-R7",
+    "revision": "A",
+    "description": "AD8475ARMZ-R7",
+    "key": "c2|other|msop-10_3x3mm_p0.5mm|ad8475armz-r7",
+    "chassis": "C2",
+    "history": [
+      {
+        "rev": "A",
+        "date": "2026-12-17",
+        "note": "created"
+      }
+    ]
+  },
+  "c2|other|to-263-2|lm317bd2tr4g": {
+    "part_number": "HW-C2-HW-LM317BD2TR4G-A",
+    "category": "other",
+    "category_prefix": "HW",
+    "descriptor": "LM317BD2TR4G",
+    "revision": "A",
+    "description": "LM317BD2TR4G",
+    "key": "c2|other|to-263-2|lm317bd2tr4g",
+    "chassis": "C2",
+    "history": [
+      {
+        "rev": "A",
+        "date": "2026-12-17",
+        "note": "created"
+      }
+    ]
+  },
+  "c2|other|to-263-2|lm337bd2tr4g": {
+    "part_number": "HW-C2-HW-LM337BD2TR4G-A",
+    "category": "other",
+    "category_prefix": "HW",
+    "descriptor": "LM337BD2TR4G",
+    "revision": "A",
+    "description": "LM337BD2TR4G",
+    "key": "c2|other|to-263-2|lm337bd2tr4g",
+    "chassis": "C2",
+    "history": [
+      {
+        "rev": "A",
+        "date": "2026-12-17",
+        "note": "created"
+      }
+    ]
+  },
+  "c2|other|rec30k-z|rec30k-4824sz": {
+    "part_number": "HW-C2-HW-REC30K-4824SZ-A",
+    "category": "other",
+    "category_prefix": "HW",
+    "descriptor": "REC30K-4824SZ",
+    "revision": "A",
+    "description": "REC30K-4824SZ",
+    "key": "c2|other|rec30k-z|rec30k-4824sz",
+    "chassis": "C2",
+    "history": [
+      {
+        "rev": "A",
+        "date": "2026-12-17",
+        "note": "created"
+      }
+    ]
+  },
+  "c2|other|tbp02r2w38103be|tbp02p1w-381-03be": {
+    "part_number": "HW-C2-HW-TBP02P1W-381-03BE-A",
+    "category": "other",
+    "category_prefix": "HW",
+    "descriptor": "TBP02P1W-381-03BE",
+    "revision": "A",
+    "description": "TBP02P1W-381-03BE",
+    "key": "c2|other|tbp02r2w38103be|tbp02p1w-381-03be",
+    "chassis": "C2",
+    "history": [
+      {
+        "rev": "A",
+        "date": "2026-12-17",
+        "note": "created"
+      }
+    ]
+  },
+  "c2|resistor|r_1210_3225metric_pad1.30x2.65mm_handsolder|160k": {
+    "part_number": "HW-C2-RES-160K-A",
+    "category": "resistor",
+    "category_prefix": "RES",
+    "descriptor": "160K",
+    "revision": "A",
+    "description": "160k",
+    "key": "c2|resistor|r_1210_3225metric_pad1.30x2.65mm_handsolder|160k",
+    "chassis": "C2",
+    "history": [
+      {
+        "rev": "A",
+        "date": "2026-12-17",
+        "note": "created"
+      }
+    ]
+  },
+  "c2|resistor|r_1210_3225metric_pad1.30x2.65mm_handsolder|2.61k,0.1%": {
+    "part_number": "HW-C2-RES-2R61K-0R1-A",
+    "category": "resistor",
+    "category_prefix": "RES",
+    "descriptor": "2R61K-0R1",
+    "revision": "A",
+    "description": "2.61k, 0.1%",
+    "key": "c2|resistor|r_1210_3225metric_pad1.30x2.65mm_handsolder|2.61k,0.1%",
+    "chassis": "C2",
+    "history": [
+      {
+        "rev": "A",
+        "date": "2026-12-17",
+        "note": "created"
+      }
+    ]
+  },
+  "c2|resistor|r_1210_3225metric_pad1.30x2.65mm_handsolder|20,0.1%": {
+    "part_number": "HW-C2-RES-20-0R1-A",
+    "category": "resistor",
+    "category_prefix": "RES",
+    "descriptor": "20-0R1",
+    "revision": "A",
+    "description": "20, 0.1%",
+    "key": "c2|resistor|r_1210_3225metric_pad1.30x2.65mm_handsolder|20,0.1%",
+    "chassis": "C2",
+    "history": [
+      {
+        "rev": "A",
+        "date": "2026-12-17",
+        "note": "created"
+      }
+    ]
+  },
+  "c2|resistor|r_1210_3225metric_pad1.30x2.65mm_handsolder|240": {
+    "part_number": "HW-C2-RES-240-A",
+    "category": "resistor",
+    "category_prefix": "RES",
+    "descriptor": "240",
+    "revision": "A",
+    "description": "240",
+    "key": "c2|resistor|r_1210_3225metric_pad1.30x2.65mm_handsolder|240",
+    "chassis": "C2",
+    "history": [
+      {
+        "rev": "A",
+        "date": "2026-12-17",
+        "note": "created"
+      }
+    ]
+  },
+  "c2|resistor|r_1210_3225metric_pad1.30x2.65mm_handsolder|240,1%": {
+    "part_number": "HW-C2-RES-240-1-A",
+    "category": "resistor",
+    "category_prefix": "RES",
+    "descriptor": "240-1",
+    "revision": "A",
+    "description": "240, 1%",
+    "key": "c2|resistor|r_1210_3225metric_pad1.30x2.65mm_handsolder|240,1%",
+    "chassis": "C2",
+    "history": [
+      {
+        "rev": "A",
+        "date": "2026-12-17",
+        "note": "created"
+      }
+    ]
+  },
+  "c2|resistor|r_1210_3225metric_pad1.30x2.65mm_handsolder|3.2k,1%": {
+    "part_number": "HW-C2-RES-3K2-1-A",
+    "category": "resistor",
+    "category_prefix": "RES",
+    "descriptor": "3K2-1",
+    "revision": "A",
+    "description": "3.2k, 1%",
+    "key": "c2|resistor|r_1210_3225metric_pad1.30x2.65mm_handsolder|3.2k,1%",
+    "chassis": "C2",
+    "history": [
+      {
+        "rev": "A",
+        "date": "2026-12-17",
+        "note": "created"
+      }
+    ]
   }
 }

@@ -54,6 +54,7 @@ optional_extras:
     available: true
     board: BipolarCurrentSensorAddOn
     code: BIPCS
+    build_suffix: bipcs
     part_number: HW-C2-PCB-BIPCS-A
     compatible_scopes: [control]
     description: Driver for common closed-loop sensors in a two-control-module ABB ACS800 retrofit kit; incompatible with the native C2 power stage. Test evidence will be attached after design, fabrication, and validation.
